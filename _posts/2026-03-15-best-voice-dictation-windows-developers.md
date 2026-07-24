@@ -2,6 +2,7 @@
 title: "Best Voice Dictation for Windows Developers (2026)"
 date: 2026-03-15
 author: Zach Roth
+topic: comparisons
 layout: post
 excerpt: "I tested every voice dictation tool I could find on my Windows dev machine. Most of them are built for Mac users writing emails. Here's what actually works for coding."
 og_image: og-image.png

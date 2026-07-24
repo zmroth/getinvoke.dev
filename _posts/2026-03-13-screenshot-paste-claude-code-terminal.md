@@ -2,6 +2,7 @@
 title: "How to Paste Screenshots into Claude Code from Any Terminal"
 date: 2026-03-13
 author: Zach Roth
+topic: voice-coding
 layout: post
 excerpt: "Terminal emulators like Hyper, Wezterm, and Windows Terminal can't paste images into Claude Code. Invoke's screenshot-to-path feature fixes that with one hotkey."
 og_image: og-image.png

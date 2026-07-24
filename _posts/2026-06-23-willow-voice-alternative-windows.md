@@ -2,6 +2,7 @@
 title: "Willow Voice Alternative for Windows (Local, One-Time Price)"
 date: 2026-06-23
 author: Zach Roth
+topic: comparisons
 layout: post
 excerpt: "Willow is cloud-based voice dictation on a monthly subscription. If you want the same push-to-talk feel but local, private, and paid once, here's the Windows alternative I built."
 og_image: og-image.png

@@ -12,6 +12,16 @@ exclude:
 # Permalink style for posts
 permalink: /learn/:title/
 
+# Topic hubs. Key = slug (hub lives at /learn/<slug>/, posts reference it via
+# `topic:` front matter), value = label shown on the pill bar. `topic` is a
+# custom key on purpose — Jekyll's native `categories` can rewrite post URLs;
+# this never touches them. Adding a topic = add a line here + a stub page at
+# learn/<slug>/index.html.
+topics:
+  voice-coding: "Voice coding"
+  whisper: "Whisper & local AI"
+  comparisons: "Alternatives & comparisons"
+
 # Collections (future use)
 defaults:
   - scope:

@@ -2,6 +2,7 @@
 title: "faster-whisper: Why It's Faster and When to Use It"
 date: 2026-07-21
 author: Zach Roth
+topic: whisper
 layout: post
 excerpt: "faster-whisper runs the same Whisper weights about four times faster on less memory. Here's the actual reason why, which settings matter, and what I learned shipping it in a production app."
 og_image: og-image.png

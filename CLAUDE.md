@@ -115,11 +115,13 @@ The site can be screenshotted via the headless Chromium on port 18800 for verifi
   date: 2026-03-15
   author: Zach Roth
   layout: post
+  topic: whisper        # REQUIRED — one of: voice-coding | whisper | comparisons
   excerpt: "One-line summary for listing page."
   ---
   ```
 - **Post layout:** `_layouts/post.html` — full dark-theme page matching site aesthetic
-- **Listing page:** `learn/index.html` — loops through `site.posts`, shows date/title/excerpt
+- **Listing pages:** all use `_layouts/listing.html`. `learn/index.html` = all posts; `learn/<topic>/index.html` = one hub per topic (filters `site.posts | where: "topic"`). Pill bar + `#topic` chips link them together.
+- **Topics:** defined in `_config.yml` `topics:` map (slug → pill label). `topic:` is a CUSTOM front-matter key, NOT Jekyll's `categories` — native categories can rewrite post URLs, this never does. Post URLs stay `/learn/:title/` forever. Adding a topic = `_config.yml` line + `learn/<slug>/index.html` stub + sitemap entry. Never slug a topic the same as a post title.
 - **Empty state:** When no posts, shows ">_" icon + "Posts coming soon"
 
 ## SEO Keywords (Target)

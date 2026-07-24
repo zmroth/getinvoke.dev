@@ -2,6 +2,7 @@
 title: "Voice to Text for Claude Code"
 date: 2026-06-23
 author: Zach Roth
+topic: voice-coding
 layout: post
 excerpt: "Claude Code takes natural-language prompts all day, and typing them is the bottleneck. Here's how I dictate prompts straight into Claude Code with local, GPU-fast voice-to-text."
 og_image: og-image.png

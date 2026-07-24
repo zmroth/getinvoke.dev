@@ -2,6 +2,7 @@
 title: "How I Dictate Code All Day: My Voice-First Dev Workflow"
 date: 2026-06-23
 author: Zach Roth
+topic: voice-coding
 layout: post
 excerpt: "I write most of my prompts by voice now, into Claude Code, Cursor, the terminal. Here's the actual setup, the hotkeys, and why it turned out faster than typing."
 og_image: og-image.png

@@ -2,6 +2,7 @@
 title: "Voice-to-Text for Developers That Doesn't Require a Subscription (2026)"
 date: 2026-03-15
 author: Zach Roth
+topic: comparisons
 layout: post
 excerpt: "Wispr Flow is $144/year. Voicy is $102/year. Here's what you can use instead for a one-time payment, or free."
 og_image: og-image.png

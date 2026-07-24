@@ -2,6 +2,7 @@
 title: "Best Free Dictation Software (2026)"
 date: 2026-07-21
 author: Zach Roth
+topic: comparisons
 layout: post
 excerpt: "There are genuinely good free dictation tools, and for most people one of them is enough. Here's an honest ranking of what's free, what each one costs you in other ways, and when paying starts to make sense."
 og_image: og-image.png

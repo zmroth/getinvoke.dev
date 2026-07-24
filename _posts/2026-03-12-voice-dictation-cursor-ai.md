@@ -2,6 +2,7 @@
 title: "How to Use Voice Dictation with Cursor AI"
 date: 2026-03-12
 author: Zach Roth
+topic: voice-coding
 layout: post
 excerpt: "You can dictate prompts directly into Cursor's chat and composer. Here's how to set it up with local Whisper transcription."
 og_image: og-voice-dictation-cursor.png

@@ -2,6 +2,7 @@
 title: "Vibe Coding with Voice: Why Speaking Your Prompts Beats Typing Them"
 date: 2026-03-15
 author: Zach Roth
+topic: voice-coding
 layout: post
 excerpt: "Everyone talks about 150 WPM vs 40 WPM. Speed isn't the real win. The real win is that spoken prompts are actually better than typed ones."
 og_image: og-image.png

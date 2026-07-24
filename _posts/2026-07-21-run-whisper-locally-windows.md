@@ -2,6 +2,7 @@
 title: "How to Run Whisper Locally on Windows"
 date: 2026-07-21
 author: Zach Roth
+topic: whisper
 layout: post
 excerpt: "Whisper runs entirely on your own machine, no API key and no internet. Here's how to get it running on Windows, which runtime to pick, and how to fix the CUDA errors everyone hits."
 og_image: og-image.png

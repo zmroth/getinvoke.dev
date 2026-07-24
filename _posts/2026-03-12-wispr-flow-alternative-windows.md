@@ -2,6 +2,7 @@
 title: "Best Wispr Flow Alternative for Windows (2026)"
 date: 2026-03-12
 author: Zach Roth
+topic: comparisons
 layout: post
 excerpt: "Wispr Flow is great, if you're on Mac, want a subscription, and don't mind cloud transcription. Here's what I built instead."
 og_image: og-wispr-flow-alternative.png

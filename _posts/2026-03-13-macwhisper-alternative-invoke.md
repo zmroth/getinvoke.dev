@@ -2,6 +2,7 @@
 title: "MacWhisper vs Invoke: Which Local Whisper App Is Right for You"
 date: 2026-03-13
 author: Zach Roth
+topic: comparisons
 layout: post
 excerpt: "MacWhisper is a clean Mac transcription app. Invoke is a developer-focused dictation tool with push-to-talk and AI reformatting. Here's how they compare."
 og_image: og-image.png

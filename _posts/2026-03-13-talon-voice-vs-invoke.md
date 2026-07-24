@@ -2,6 +2,7 @@
 title: "Talon Voice vs Invoke: Different Tools for Different Problems"
 date: 2026-03-13
 author: Zach Roth
+topic: comparisons
 layout: post
 excerpt: "Talon is a full voice-controlled coding environment. Invoke is push-to-talk dictation. They solve different problems and you might want both."
 og_image: og-image.png

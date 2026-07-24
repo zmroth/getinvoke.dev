@@ -2,6 +2,7 @@
 title: "The Best Whisper Desktop App for Windows (2026)"
 date: 2026-06-23
 author: Zach Roth
+topic: whisper
 layout: post
 excerpt: "OpenAI's Whisper is the best open speech-to-text model, but it ships as code, not an app. Here are the real ways to run Whisper on Windows, and the one I use every day."
 og_image: og-image.png

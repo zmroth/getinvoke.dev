@@ -2,6 +2,7 @@
 title: "whisper.cpp vs faster-whisper: Which Should You Use?"
 date: 2026-07-21
 author: Zach Roth
+topic: whisper
 layout: post
 excerpt: "Both run the same Whisper weights and produce the same text. The choice comes down to your hardware and how you plan to ship it. Here's the honest breakdown, including where each one wins."
 og_image: og-image.png

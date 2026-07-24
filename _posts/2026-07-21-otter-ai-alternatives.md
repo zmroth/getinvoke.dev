@@ -2,6 +2,7 @@
 title: "Otter.ai Alternatives for Developers (2026)"
 date: 2026-07-21
 author: Zach Roth
+topic: comparisons
 layout: post
 excerpt: "Most Otter.ai alternatives are meeting notetakers, because that's what Otter is. If you're a developer who actually wants to write by voice, you need a different category of tool. Here's both."
 og_image: og-image.png
