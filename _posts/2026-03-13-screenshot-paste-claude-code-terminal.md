@@ -8,11 +8,11 @@ excerpt: "Terminal emulators like Hyper, Wezterm, and Windows Terminal can't pas
 og_image: og-image.png
 ---
 
-> **TL;DR:** Terminals paste text, not images — so Ctrl+V can't get a screenshot into Claude Code. But Claude Code *does* accept file paths. The fix: save the snip as a file and paste its path. [Invoke](/download/) automates that to one hotkey — snip, press one key, the path lands in your terminal. Works in Hyper, Wezterm, Windows Terminal, and WSL2.
+> **TL;DR:** Terminals paste text, not images, so Ctrl+V can't get a screenshot into Claude Code. But Claude Code *does* accept file paths. The fix: save the snip as a file and paste its path. [Invoke](/download/) automates that to one hotkey: snip, press one key, the path lands in your terminal. Works in Hyper, Wezterm, Windows Terminal, and WSL2.
 
 ## The problem: Ctrl+V doesn't paste images in terminals
 
-If you've tried pasting a screenshot into Claude Code running in a terminal emulator, you know the pain. You hit Win+Shift+S, snip something, switch to your terminal, press Ctrl+V, and... nothing. Or you get "no image found in clipboard."
+If you've tried pasting a screenshot into Claude Code running in a terminal emulator, you know the pain. You hit Win+Shift+S, snip something, switch to your terminal, press Ctrl+V, and... nothing. Or you get ["no image found in clipboard"](/learn/claude-code-no-image-in-clipboard/), which has its own set of fixes.
 
 This isn't a Claude Code bug. It's a terminal limitation.
 
