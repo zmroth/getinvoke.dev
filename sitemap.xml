@@ -141,6 +141,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://getinvoke.dev/learn/cursor-paste-image-not-working/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://getinvoke.dev/learn/claude-code-ctrl-v-not-working/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://getinvoke.dev/learn/claude-code-wsl-image-paste/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://getinvoke.dev/learn/claude-code-image-too-large/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://getinvoke.dev/learn/claude-screenshot-to-code/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
