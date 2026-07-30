@@ -1,6 +1,6 @@
 ---
 title: "Ctrl+V Not Working in Claude Code: Why Paste Fails and How to Fix It"
-date: 2026-07-24
+date: 2026-07-30
 author: Zach Roth
 topic: voice-coding
 layout: post

@@ -1,6 +1,6 @@
 ---
 title: "Cursor Paste Image Not Working: Fixes That Actually Work"
-date: 2026-07-24
+date: 2026-07-30
 author: Zach Roth
 topic: voice-coding
 layout: post
