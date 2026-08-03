@@ -1,7 +1,17 @@
+{% if include.variant == "screenshot" %}
+<div class="post-cta post-cta-inline">
+  <div class="post-cta-title">&gt; Snip. Hotkey. Path pasted.</div>
+  <p class="post-cta-body">Invoke turns the clipboard image into a PNG on disk and pastes the file path into your terminal &mdash; one hotkey, works in Hyper, Wezterm, Windows Terminal, and WSL2. It's also the fastest way to dictate prompts to Claude Code. Free for 7 days, then $49 once.</p>
+  <div class="post-cta-buttons">
+    <a href="/download/" class="post-cta-btn-primary" data-loc="post_inline_screenshot" data-variant="primary">Fix this for good &rarr;</a>
+  </div>
+</div>
+{% else %}
 <div class="post-cta post-cta-inline">
   <div class="post-cta-title">&gt; Sounds interesting?</div>
   <p class="post-cta-body">Invoke is $49 once. Free 7-day trial, all features, no credit card.</p>
   <div class="post-cta-buttons">
-    <a href="/download/" class="post-cta-btn-primary" onclick="gtag('event','cta_click',{source:'blog_post',location:'mid_content'})">Try it free &rarr;</a>
+    <a href="/download/" class="post-cta-btn-primary" data-loc="post_inline" data-variant="primary">Try it free &rarr;</a>
   </div>
 </div>
+{% endif %}

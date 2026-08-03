@@ -42,6 +42,6 @@ The AI reformatter does call an LLM API (you pick which one), but it's optional 
 
 ## What's next
 
-Invoke is available on Windows. macOS and Linux coming soon.
+Invoke is available on Windows. A macOS version is in development.
 
 If you spend your day talking to AI dev tools, [try it free](/download/). 7-day trial, no credit card.

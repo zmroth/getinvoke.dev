@@ -411,7 +411,7 @@ footer .container {
       <li><a href="/learn/">Learn</a></li>
       <li><a href="/#features">Features</a></li>
       <li><a href="/#pricing">Pricing</a></li>
-      <li><a href="/download/" class="nav-cta">Download free</a></li>
+      <li><a href="/download/" class="nav-cta" data-loc="nav" data-variant="primary">Download free</a></li>
     </ul>
   </div>
 </nav>
@@ -427,8 +427,8 @@ footer .container {
     <div class="post-cta-title">&gt; Try Invoke free for 7 days</div>
     <p class="post-cta-body">Local GPU transcription. AI prompt reformatter. Auto-paste at your cursor. No credit card, no signup.</p>
     <div class="post-cta-buttons">
-      <a href="/download/" class="post-cta-btn-primary" onclick="gtag('event','cta_click',{source:'blog_post',location:'end_of_post'})">Download for Windows</a>
-      <a href="/#pricing" class="post-cta-btn-ghost" onclick="gtag('event','cta_click',{source:'blog_post',location:'end_of_post'})">See pricing &rarr;</a>
+      <a href="/download/" class="post-cta-btn-primary" data-loc="post_end" data-variant="primary">Download for Windows</a>
+      <a href="/#pricing" class="post-cta-btn-ghost" data-cta="pricing" data-loc="post_end" data-variant="ghost">See pricing &rarr;</a>
     </div>
   </div>
 
@@ -441,7 +441,8 @@ footer .container {
       <strong><img src="/icon-nav.png" alt="Invoke" style="width:16px;height:16px;border-radius:3px;vertical-align:-2px;margin-right:4px;">invoke</strong> &mdash; by <a href="https://x.com/zachroth" target="_blank" rel="noopener noreferrer">Myna Bird LLC</a>
     </div>
     <ul class="footer-links">
-      <li><a href="https://github.com/zmroth/invoke-releases/releases" target="_blank" rel="noopener noreferrer">Releases</a></li>
+      <li><a href="https://github.com/zmroth/invoke-releases/releases" target="_blank" rel="noopener noreferrer" data-loc="footer">Releases</a></li>
+      <li><a href="/faq/">FAQ</a></li>
       <li><a href="https://x.com/zachroth" target="_blank" rel="noopener noreferrer">Twitter/X</a></li>
       <li><a href="mailto:zach@scrn.co">Contact</a></li>
       <li><a href="/privacy/">Privacy</a></li>

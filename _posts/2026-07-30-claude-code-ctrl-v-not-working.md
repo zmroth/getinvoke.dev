@@ -44,7 +44,7 @@ Then snip and press **Alt+V** instead of Ctrl+V. Alt+V reads the Windows clipboa
 
 Claude Code binds paste to Ctrl+V on every platform, Mac included. Muscle memory says Cmd+V on a Mac, but outside iTerm2 that just does a plain text paste and finds nothing to paste. Press Ctrl+V and most Mac cases resolve instantly.
 
-{% include cta.html %}
+{% include cta.html variant="screenshot" %}
 
 ## Fix 4: The paste that never fails
 

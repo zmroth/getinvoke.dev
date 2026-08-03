@@ -51,7 +51,7 @@ The rules that matter:
 
 **Annotate when precision matters.** A red arrow drawn on the screenshot with "this gap should be 8px" outperforms any sentence describing where the gap is.
 
-{% include cta.html %}
+{% include cta.html variant="screenshot" %}
 
 ## It works in reverse: screenshot the bug
 

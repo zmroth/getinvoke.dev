@@ -1,8 +1,32 @@
 <!-- CSP: restrict script/style/font sources -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://www.googletagmanager.com https://*.googletagmanager.com; frame-ancestors 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://www.googletagmanager.com https://*.googletagmanager.com https://api.github.com; frame-ancestors 'none';">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6TH81W7C68"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-6TH81W7C68');
+</script>
+<!-- Funnel click tracking. Events: cta_click / download_click / begin_checkout (purchase fires on /thank-you/).
+     Links opt in via data attrs (data-loc, data-variant, data-buy, data-cta); untagged /download/ and
+     checkout links are inferred from href so body links in blog posts are covered automatically. -->
+<script>
+(function(){
+  var P={invoke:['Invoke',49],invoke_plus:['Invoke+',79]};
+  window.track=function(n,p){try{gtag('event',n,p||{})}catch(e){}};
+  document.addEventListener('click',function(e){
+    var t=e.target,a=t&&t.closest?t.closest('a[href]'):null;
+    if(!a)return;
+    var h=a.getAttribute('href')||'';
+    var loc=a.getAttribute('data-loc')||'body';
+    var v=a.getAttribute('data-variant')||'text';
+    if(a.hasAttribute('data-buy')||h.indexOf('lemonsqueezy.com/checkout')>-1){
+      var id=a.getAttribute('data-buy')||(h.indexOf('cc4c5a99')>-1?'invoke_plus':'invoke'),pr=P[id]||P.invoke;
+      track('begin_checkout',{currency:'USD',value:pr[1],product:id,location:loc,items:[{item_id:id,item_name:pr[0],price:pr[1],quantity:1}]});
+    }else if(h.indexOf('invoke-releases/releases')>-1){
+      track('download_click',{location:loc});
+    }else if(a.hasAttribute('data-cta')||h.indexOf('/download')===0){
+      track('cta_click',{location:loc,variant:v,dest:a.getAttribute('data-cta')||'download'});
+    }
+  },true);
+})();
 </script>

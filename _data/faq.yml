@@ -1,0 +1,71 @@
+# Single source of truth for the FAQ.
+# Rendered by: index.html (homepage FAQ section), faq/index.html (page + FAQPage JSON-LD).
+# Answers may contain inline HTML links — the JSON-LD strips them via strip_html.
+# Use literal em dashes (—), not &mdash; entities, so the JSON-LD text stays clean.
+
+- q: "Is there a free trial?"
+  a: >-
+    Yes. <a href="/download/">Download Invoke</a> and use every feature free for 7 days.
+    No credit card, no signup. After 7 days, enter a license key to keep using it.
+
+- q: "What happens when the trial ends?"
+  a: >-
+    After 7 days Invoke stops transcribing and shows an activation dialog. Your settings
+    and history stay on disk. Buy a license from the <a href="/download/#buy">download page</a>,
+    paste the key into the dialog, and you pick up where you left off — no reinstall.
+
+- q: "What's the difference between Invoke and Invoke+?"
+  a: >-
+    Same app, same features. Invoke ($49) includes 1 year of updates; Invoke+ ($79) adds
+    lifetime updates, priority support, and early access to new features. Either way the app
+    keeps working forever — an expired update window never locks you out.
+
+- q: "What if it doesn't work for me?"
+  a: >-
+    30-day money-back guarantee, no questions asked. Email
+    <a href="mailto:zach@scrn.co">zach@scrn.co</a> and the refund is processed in full through
+    LemonSqueezy. See the <a href="/refund/">refund policy</a>.
+
+- q: "Does it work without a GPU?"
+  a: >-
+    Yes. CPU mode is included and works out of the box — it's just slower (a few seconds
+    instead of sub-second). A CUDA-capable GPU makes transcription near-instant.
+
+- q: "What languages does it support?"
+  a: >-
+    All 99+ languages that Whisper supports. English is the default, but you can configure
+    any language or enable auto-detection.
+
+- q: "Does the AI reformatter send my code to the cloud?"
+  a: >-
+    Your audio always stays local. The reformatter calls an LLM API to clean up the
+    transcript — you choose which provider (OpenRouter, Claude, etc.). For fully local
+    operation, use Ollama or LM Studio, or turn on privacy mode to lock everything local
+    with one click. No code files are ever uploaded.
+
+- q: "How is this different from just running Whisper myself?"
+  a: >-
+    Running Whisper gives you a transcript. Invoke wraps that in a workflow — push-to-talk
+    hotkey, auto-paste at your cursor, LLM reformatting that reads your project context,
+    prompt modes for Claude Code / Cursor / Windsurf / Copilot / Codex, custom vocabulary,
+    and dictation history. Whisper is the engine; Invoke is the car.
+
+- q: "What are the system requirements?"
+  a: >-
+    For the Windows installer: Windows 10/11 (64-bit), 4 GB RAM, and a microphone. An NVIDIA
+    GPU with CUDA 12.x is recommended but not required — CPU mode works out of the box.
+    Internet needed for license activation and AI reformatter (unless you use Ollama or
+    LM Studio). See <a href="/download/">full requirements</a>.
+
+- q: "What is screenshot-to-path?"
+  a: >-
+    Press a hotkey when you have an image on your clipboard (e.g., after Win+Shift+S).
+    Invoke saves it as a PNG and pastes the file path into your terminal. This lets you
+    share screenshots with Claude Code and other AI tools that accept image paths — no
+    manual saving or typing file paths.
+
+- q: "What platforms does Invoke support?"
+  a: >-
+    Invoke runs on Windows 10/11 (64-bit). An NVIDIA GPU is recommended for fastest
+    transcription but not required — CPU mode works on any machine. A macOS version is
+    in development.

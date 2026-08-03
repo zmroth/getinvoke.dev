@@ -38,7 +38,7 @@ Here's the one that confuses everyone. If you run Claude Code, Codex, or any age
 
 This isn't fixable with a shortcut. The image has to reach the CLI as a file path. That's fix 5.
 
-{% include cta.html %}
+{% include cta.html variant="screenshot" %}
 
 ## Fix 4: Attach with the file reference
 

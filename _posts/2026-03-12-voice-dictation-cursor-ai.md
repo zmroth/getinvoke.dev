@@ -38,7 +38,7 @@ Where this really pays off is complex prompts. The ones where you're describing 
 
 ### 1. Download Invoke
 
-Grab it from [getinvoke.dev/download](/download/). Windows. Free 7-day trial. macOS & Linux coming soon.
+Grab it from [getinvoke.dev/download](/download/). Windows. Free 7-day trial. macOS in development.
 
 ### 2. Pick your push-to-talk key
 

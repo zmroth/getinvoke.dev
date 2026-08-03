@@ -43,7 +43,7 @@ Invoke has a dedicated hotkey for this. Here's the workflow:
 
 Claude Code receives something like `/home/you/.screenshots/clip_20260313_143022.png` and renders the image inline.
 
-{% include cta.html %}
+{% include cta.html variant="screenshot" %}
 
 ## How it works under the hood
 

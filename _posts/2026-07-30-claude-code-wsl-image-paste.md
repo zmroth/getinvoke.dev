@@ -34,7 +34,7 @@ If you save the screenshot to a file first, then copy *that file* in Windows Exp
 
 It's fiddly, but it's a known working path when Alt+V isn't available.
 
-{% include cta.html %}
+{% include cta.html variant="screenshot" %}
 
 ## Fix 3: The file path always works
 

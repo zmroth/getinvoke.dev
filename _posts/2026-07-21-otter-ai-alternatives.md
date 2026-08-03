@@ -62,7 +62,7 @@ That's the category I build in. [Invoke](/download/) is push to talk dictation a
 
 **It's one payment.** $49 once rather than a monthly seat. No minutes to run out of, because there's no server metering you.
 
-The honest caveat: Invoke is Windows right now, with Mac and Linux coming. Otter runs anywhere there's a browser. If you're on a Mac today, that's a real reason to look at [MacWhisper instead](/learn/macwhisper-alternative-invoke/).
+The honest caveat: Invoke is Windows right now, with macOS in development. Otter runs anywhere there's a browser. If you're on a Mac today, that's a real reason to look at [MacWhisper instead](/learn/macwhisper-alternative-invoke/).
 
 ## What about Otter versus Whisper
 

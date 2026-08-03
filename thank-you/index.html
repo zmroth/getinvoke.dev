@@ -93,7 +93,7 @@ footer .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; display:
       <li><a href="/learn/">Learn</a></li>
       <li><a href="/#features">Features</a></li>
       <li><a href="/#pricing">Pricing</a></li>
-      <li><a href="/download/" class="nav-cta">Download</a></li>
+      <li><a href="/download/" class="nav-cta" data-loc="nav" data-variant="primary">Download</a></li>
     </ul>
   </div>
 </nav>
@@ -101,7 +101,7 @@ footer .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; display:
 <div class="thanks">
   <div class="thanks-icon">&gt;_</div>
   <h1 class="thanks-title">You're in.</h1>
-  <p class="thanks-sub">Thanks for buying Invoke. Here's how to get set up.</p>
+  <p class="thanks-sub" id="thanks-sub">Thanks for buying Invoke. Here's how to get set up.</p>
 
   <div class="steps">
     <div class="step">
@@ -110,7 +110,7 @@ footer .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; display:
     </div>
     <div class="step">
       <div class="step-num">Step 2</div>
-      <div class="step-text">Download the installer from the <a href="/download/">download page</a>.</div>
+      <div class="step-text">Coming from the trial? The app you already installed is all you need &mdash; skip to step 3. Otherwise grab the installer from the <a href="/download/">download page</a>.</div>
     </div>
     <div class="step">
       <div class="step-num">Step 3</div>
@@ -131,7 +131,8 @@ footer .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; display:
       <strong><img src="/icon-nav.png" alt="Invoke" style="width:16px;height:16px;border-radius:3px;vertical-align:-2px;margin-right:4px;">invoke</strong> &mdash; by <a href="https://x.com/zachroth" target="_blank" rel="noopener noreferrer">Myna Bird LLC</a>
     </div>
     <ul class="footer-links">
-      <li><a href="https://github.com/zmroth/invoke-releases/releases" target="_blank" rel="noopener noreferrer">Releases</a></li>
+      <li><a href="https://github.com/zmroth/invoke-releases/releases" target="_blank" rel="noopener noreferrer" data-loc="footer">Releases</a></li>
+      <li><a href="/faq/">FAQ</a></li>
       <li><a href="https://x.com/zachroth" target="_blank" rel="noopener noreferrer">Twitter/X</a></li>
       <li><a href="mailto:zach@scrn.co">Contact</a></li>
       <li><a href="/privacy/">Privacy</a></li>
@@ -141,12 +142,28 @@ footer .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; display:
   </div>
 </footer>
 
-<!-- GA4 purchase conversion event (fires once per session) -->
+<!-- GA4 purchase conversion. LemonSqueezy per-product redirects append ?p=invoke|invoke_plus
+     (and optionally &o=<order_id>). Dedup via localStorage so revisits never double-count. -->
 <script>
-if(typeof gtag==='function' && !sessionStorage.getItem('invoke_purchase_tracked')){
-  gtag('event','purchase',{transaction_id:'thankyou_'+Date.now(),value:49,currency:'USD'});
-  sessionStorage.setItem('invoke_purchase_tracked','1');
-}
+(function(){
+  var q=new URLSearchParams(location.search);
+  var p=q.get('p')==='invoke_plus'?'invoke_plus':'invoke';
+  var pr=p==='invoke_plus'?{n:'Invoke+',v:79}:{n:'Invoke',v:49};
+  var el=document.getElementById('thanks-sub');
+  if(el&&q.get('p'))el.textContent='Thanks for buying '+pr.n+". Here's how to get set up.";
+  var oid=q.get('o')||'';
+  var key='invoke_purchase_'+(oid||p);
+  try{
+    if(localStorage.getItem(key))return;
+    localStorage.setItem(key,String(Date.now()));
+  }catch(e){
+    try{
+      if(sessionStorage.getItem('invoke_purchase_tracked'))return;
+      sessionStorage.setItem('invoke_purchase_tracked','1');
+    }catch(e2){}
+  }
+  track('purchase',{transaction_id:oid||('ty_'+p+'_'+Date.now()),value:pr.v,currency:'USD',product:p,items:[{item_id:p,item_name:pr.n,price:pr.v,quantity:1}]});
+})();
 </script>
 
 </body>

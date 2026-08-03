@@ -6,7 +6,7 @@ layout: null
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Invoke — Voice to Text for Developers | Local GPU Dictation</title>
+<title>Invoke — Voice to Text for Developers | $49 Once, No Subscription</title>
 {% include ga4-consent-head.html %}
 <meta name="description" content="Voice dictation for developers. GPU-accelerated local Whisper transcription, sub-second speed, auto-paste at cursor, AI prompt reformatter. Free 7-day trial. $49 once — no subscription.">
 <link rel="canonical" href="https://getinvoke.dev/">
@@ -1080,7 +1080,7 @@ footer .container {
       <li><a href="#features">Features</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="/learn/">Learn</a></li>
-      <li><a href="/download/" class="nav-cta">Download free</a></li>
+      <li><a href="/download/" class="nav-cta" data-loc="home_nav" data-variant="primary">Download free</a></li>
     </ul>
   </div>
 </nav>
@@ -1095,8 +1095,8 @@ footer .container {
       <p class="hero-sub">Fast local transcription on GPU or CPU. AI reformatter can read your project context and write the prompt you meant. No cloud, no subscription.</p>
 
       <div class="hero-cta-row">
-        <a href="/download/" class="hero-btn-primary">Download free</a>
-        <a href="#pricing" class="hero-btn-ghost">See pricing</a>
+        <a href="/download/" class="hero-btn-primary" data-loc="home_hero" data-variant="primary">Download free</a>
+        <a href="#pricing" class="hero-btn-ghost" data-cta="pricing" data-loc="home_hero" data-variant="ghost">See pricing</a>
       </div>
 
       <p class="hero-note"><span>Free for 7 days.</span> Then $49 once &mdash; not $12/month. No credit card to start, no subscription ever.</p>
@@ -1336,9 +1336,9 @@ footer .container {
           <li>Custom vocabulary</li>
           <li>Dictation history + search</li>
         </ul>
-        <a href="https://getinvoke.lemonsqueezy.com/checkout/buy/0543f805-8881-462b-b7f7-5c99d56e19c5" class="price-btn price-btn-primary" onclick="gtag('event','begin_checkout',{item:'invoke',value:49,currency:'USD'})">Buy now</a>
+        <a href="https://getinvoke.lemonsqueezy.com/checkout/buy/0543f805-8881-462b-b7f7-5c99d56e19c5" class="price-btn price-btn-primary" data-buy="invoke" data-loc="home_pricing" data-variant="primary">Buy now</a>
         <p class="price-guarantee">30-day money-back guarantee</p>
-        <p class="price-trial">or <a href="/download/">try free for 7 days</a></p>
+        <p class="price-trial">or <a href="/download/" data-loc="home_pricing_trial">try free for 7 days</a></p>
       </div>
 
       <!-- Pro+ -->
@@ -1353,9 +1353,9 @@ footer .container {
           <li>Early access to new features (IDE plugins, new modes)</li>
           <li>Shape the roadmap</li>
         </ul>
-        <a href="https://getinvoke.lemonsqueezy.com/checkout/buy/cc4c5a99-b4fa-4a22-bb3d-35c64249b12f" class="price-btn price-btn-ghost" onclick="gtag('event','begin_checkout',{item:'invoke_plus',value:79,currency:'USD'})">Buy now</a>
+        <a href="https://getinvoke.lemonsqueezy.com/checkout/buy/cc4c5a99-b4fa-4a22-bb3d-35c64249b12f" class="price-btn price-btn-ghost" data-buy="invoke_plus" data-loc="home_pricing" data-variant="ghost">Buy now</a>
         <p class="price-guarantee">30-day money-back guarantee</p>
-        <p class="price-trial">or <a href="/download/">try free for 7 days</a></p>
+        <p class="price-trial">or <a href="/download/" data-loc="home_pricing_trial">try free for 7 days</a></p>
       </div>
     </div>
 
@@ -1371,39 +1371,15 @@ footer .container {
     <div class="section-title reveal">Common questions.</div>
 
     <div class="faq-list">
+      {% for item in site.data.faq %}
       <details class="faq-item reveal">
-        <summary>Is there a free trial?</summary>
-        <div class="faq-answer">Yes. <a href="/download/">Download Invoke</a> and use every feature free for 7 days. No credit card, no signup. After 7 days, enter a license key to keep using it.</div>
+        <summary>{{ item.q }}</summary>
+        <div class="faq-answer">{{ item.a }}</div>
       </details>
-      <details class="faq-item reveal">
-        <summary>Does it work without a GPU?</summary>
-        <div class="faq-answer">Yes. CPU mode is included and works out of the box&mdash;it's just slower (a few seconds instead of sub-second). A CUDA-capable GPU makes transcription near-instant.</div>
-      </details>
-      <details class="faq-item reveal">
-        <summary>What languages does it support?</summary>
-        <div class="faq-answer">All 99+ languages that Whisper supports. English is the default, but you can configure any language or enable auto-detection.</div>
-      </details>
-      <details class="faq-item reveal">
-        <summary>Does the AI reformatter send my code to the cloud?</summary>
-        <div class="faq-answer">Your audio always stays local. The reformatter calls an LLM API to clean up the transcript&mdash;you choose which provider (OpenRouter, Claude, etc.). For fully local operation, use Ollama or LM Studio, or turn on privacy mode to lock everything local with one click. No code files are ever uploaded.</div>
-      </details>
-      <details class="faq-item reveal">
-        <summary>How is this different from just running Whisper myself?</summary>
-        <div class="faq-answer">Running Whisper gives you a transcript. Invoke wraps that in a workflow &mdash; push-to-talk hotkey, auto-paste at your cursor, LLM reformatting that reads your project context, prompt modes for Claude Code / Cursor / Windsurf / Copilot / Codex, custom vocabulary, and dictation history. Whisper is the engine; Invoke is the car.</div>
-      </details>
-      <details class="faq-item reveal">
-        <summary>What are the system requirements?</summary>
-        <div class="faq-answer">For the Windows installer: Windows 10/11 (64-bit), 4 GB RAM, and a microphone. An NVIDIA GPU with CUDA 12.x is recommended but not required &mdash; CPU mode works out of the box. Internet needed for license activation and AI reformatter (unless you use Ollama or LM Studio). See <a href="/download/">full requirements</a>.</div>
-      </details>
-      <details class="faq-item reveal">
-        <summary>What is screenshot-to-path?</summary>
-        <div class="faq-answer">Press a hotkey when you have an image on your clipboard (e.g., after Win+Shift+S). Invoke saves it as a PNG and pastes the file path into your terminal. This lets you share screenshots with Claude Code and other AI tools that accept image paths &mdash; no manual saving or typing file paths.</div>
-      </details>
-      <details class="faq-item reveal">
-        <summary>What platforms does Invoke support?</summary>
-        <div class="faq-answer">Invoke runs on Windows 10/11 (64-bit). An NVIDIA GPU is recommended for fastest transcription but not required &mdash; CPU mode works on any machine.</div>
-      </details>
+      {% endfor %}
     </div>
+
+    <p class="reveal" style="margin-top:24px;text-align:center;font-size:12px;color:var(--text-muted);font-weight:300;">Something else? See the <a href="/faq/">full FAQ</a> or email <a href="mailto:zach@scrn.co">zach@scrn.co</a>.</p>
   </div>
 </section>
 
@@ -1415,8 +1391,8 @@ footer .container {
     <p class="bottom-cta-sub reveal">Download Invoke and start dictating in under a minute. No credit card, no signup.</p>
 
     <div class="reveal" style="display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap;">
-      <a href="/download/" class="hero-btn-primary">Download free</a>
-      <a href="#pricing" class="hero-btn-ghost">See pricing</a>
+      <a href="/download/" class="hero-btn-primary" data-loc="home_bottom" data-variant="primary">Download free</a>
+      <a href="#pricing" class="hero-btn-ghost" data-cta="pricing" data-loc="home_bottom" data-variant="ghost">See pricing</a>
     </div>
 
     <p class="reveal" style="margin-top:16px;font-size:12px;color:var(--text-muted);font-weight:300;"><span style="font-size:11px;color:var(--text-muted);">Windows 10/11 &middot; NVIDIA GPU recommended</span></p>
@@ -1430,7 +1406,8 @@ footer .container {
       <strong><img src="/icon-nav.png" alt="Invoke" style="width:16px;height:16px;border-radius:3px;vertical-align:-2px;margin-right:4px;">invoke</strong> &mdash; by <a href="https://x.com/zachroth" target="_blank" rel="noopener noreferrer">Myna Bird LLC</a>
     </div>
     <ul class="footer-links">
-      <li><a href="https://github.com/zmroth/invoke-releases/releases" target="_blank" rel="noopener noreferrer">Releases</a></li>
+      <li><a href="https://github.com/zmroth/invoke-releases/releases" target="_blank" rel="noopener noreferrer" data-loc="footer">Releases</a></li>
+      <li><a href="/faq/">FAQ</a></li>
       <li><a href="https://x.com/zachroth" target="_blank" rel="noopener noreferrer">Twitter/X</a></li>
       <li><a href="mailto:zach@scrn.co">Contact</a></li>
       <li><a href="/privacy/">Privacy</a></li>
@@ -1473,7 +1450,8 @@ const sequence = [
   { delay: 150, type: 'fade', content: '<span class="term-output">  3. Update tests in tests/auth.test.ts to cover refresh flow</span>' },
   { delay: 150, type: 'fade', content: '<span class="term-dim">  Keep existing session validation logic in middleware.ts</span>' },
   { delay: 500, type: 'fade', content: '' },
-  { delay: 200, type: 'fade', content: '<span class="term-success">  Copied to clipboard</span> <span class="term-dim">(243ms)</span>' },
+  { delay: 200, type: 'fade', content: '<span class="term-success">  Pasted at cursor</span> <span class="term-dim">(243ms)</span>' },
+  { delay: 250, type: 'fade', content: '<span class="term-dim">  claude &gt;</span> <span class="term-output">Refactor auth middleware to use JWT refresh tokens: ...</span>' },
   { delay: 600, type: 'fade', content: '' },
   { delay: 200, type: 'fade', content: '<span class="term-success">  Listening...</span> <span class="term-dim">(hold</span> <span class="term-bold">mouse5</span> <span class="term-dim">to record)</span> <span class="cursor-blink"></span>' },
 ];

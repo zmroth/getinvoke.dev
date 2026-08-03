@@ -40,7 +40,7 @@ Windows Terminal grabs Ctrl+V as its own text-paste command before Claude Code e
 
 You can rebind the terminal's paste key, but honestly, don't bother. Use a file path (fix 5) or drag the image file onto the window instead.
 
-{% include cta.html %}
+{% include cta.html variant="screenshot" %}
 
 ## Fix 4: You copied a file, not an image
 

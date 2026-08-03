@@ -23,7 +23,7 @@ But the focus is different. MacWhisper is a general-purpose transcription tool t
 | | Invoke | MacWhisper |
 |---|---|---|
 | Price | $49 one-time | Free (basic) / ~$60 (Pro) |
-| Platform | Windows (Mac/Linux soon) | Mac only |
+| Platform | Windows (macOS in development) | Mac only |
 | Push-to-talk | Yes | Yes (dictation hotkey) |
 | Auto-paste at cursor | Yes | Yes (dictation mode) |
 | AI reformatter | Yes, with project context | Basic (ChatGPT/Ollama integration) |
@@ -50,7 +50,7 @@ MacWhisper's AI integration is generic text processing (grammar, tone, translati
 
 MacWhisper is Mac-only. If you're on Windows or Linux, it's not an option.
 
-Invoke is on Windows now with NVIDIA CUDA GPU support. macOS and Linux versions are in active development and coming soon.
+Invoke is on Windows now with NVIDIA CUDA GPU support. A macOS version is in active development.
 
 ## When MacWhisper is the better choice
 

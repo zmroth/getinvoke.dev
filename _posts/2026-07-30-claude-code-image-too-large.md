@@ -31,7 +31,7 @@ PNG is lossless, which is why it's large. For a screenshot of a UI or an error m
 
 Keep PNG only when you genuinely need pixel-perfect sharpness, like a tiny-text terminal capture. For most screenshots, JPG is fine.
 
-{% include cta.html %}
+{% include cta.html variant="screenshot" %}
 
 ## Fix 3: Resize the dimensions
 

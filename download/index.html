@@ -246,26 +246,25 @@ nav .container {
   font-weight: 300;
 }
 
-/* ====== macOS notice (shown when macOS detected) ====== */
-.macos-notice {
-  display: none;
-  background: var(--bg-surface);
+/* Trial-expired strip — the app's expired-trial dialog links to /download, so returning
+   buyers need a visible path to #buy without scrolling */
+.trial-strip {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 8px 16px;
   border: 1px solid var(--border);
   border-left: 3px solid var(--amber);
-  padding: 20px 24px;
-  margin-top: 20px;
-  text-align: left;
-  font-size: 13px;
+  background: var(--bg-surface);
+  font-size: 12px;
   color: var(--text-secondary);
-  font-weight: 300;
-  line-height: 1.7;
+  text-decoration: none !important;
+  transition: color 0.2s, border-color 0.2s;
 }
 
-.macos-notice.show { display: block; }
-
-.macos-notice strong {
-  color: var(--amber);
-  font-weight: 600;
+.trial-strip:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+  border-left-color: var(--amber);
 }
 
 /* Sections */
@@ -398,11 +397,19 @@ nav .container {
 
 .activation-box p:last-child { margin-bottom: 0; }
 
-/* Buy link */
+/* Buy section */
 .buy-section {
   text-align: center;
-  padding: 32px 0;
+  padding: 40px 0;
   border-top: 1px solid var(--border-subtle);
+  scroll-margin-top: 80px;
+}
+
+.buy-section h2 {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  margin-bottom: 8px;
 }
 
 .buy-section p {
@@ -412,19 +419,42 @@ nav .container {
   margin-bottom: 12px;
 }
 
-.buy-link {
+.buy-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.buy-btn {
   display: inline-block;
-  padding: 10px 24px;
+  padding: 12px 28px;
   font-family: var(--font);
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--text-secondary) !important;
-  border: 1px solid var(--border);
-  transition: color 0.2s, border-color 0.2s;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1.5;
   text-decoration: none !important;
 }
 
-.buy-link:hover { color: var(--text) !important; border-color: var(--text-muted); }
+.buy-btn span { display: block; font-size: 11px; font-weight: 400; letter-spacing: 0; }
+
+.buy-btn-primary { background: var(--green); color: var(--bg) !important; border: 1px solid var(--green); }
+.buy-btn-primary:hover { background: var(--green-dim); border-color: var(--green-dim); }
+.buy-btn-primary span { color: rgba(5, 5, 5, 0.65); }
+
+.buy-btn-ghost { background: transparent; color: var(--text-secondary) !important; border: 1px solid var(--border); }
+.buy-btn-ghost:hover { color: var(--text) !important; border-color: var(--text-muted); }
+
+.buy-reassure {
+  list-style: none;
+  margin-top: 20px;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 300;
+  line-height: 2.1;
+}
 
 /* Footer */
 footer {
@@ -547,24 +577,6 @@ footer .container {
   line-height: 2;
 }
 
-/* Linux notice */
-.linux-notice {
-  display: none;
-  background: var(--bg-surface);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--green);
-  padding: 20px 24px;
-  margin-top: 20px;
-  text-align: left;
-  font-size: 13px;
-  color: var(--text-secondary);
-  font-weight: 300;
-  line-height: 1.7;
-}
-
-.linux-notice.show { display: block; }
-.linux-notice strong { color: var(--green); font-weight: 600; }
-
 @media (max-width: 600px) {
   .nav-links li:not(:last-child) { display: none; }
   .nav-links { gap: 0; }
@@ -587,7 +599,7 @@ footer .container {
       <li><a href="/learn/">Learn</a></li>
       <li><a href="/#features">Features</a></li>
       <li><a href="/#pricing">Pricing</a></li>
-      <li><a href="/download/" class="nav-cta">Download free</a></li>
+      <li><a href="/download/" class="nav-cta" data-loc="nav" data-variant="primary">Download free</a></li>
     </ul>
   </div>
 </nav>
@@ -601,6 +613,8 @@ footer .container {
     <p class="page-sub">Free for 7 days. No credit card. No signup.</p>
     <p style="margin-top:8px;font-size:11px;color:var(--text-muted);font-weight:300;">Latest: <span id="dl-version" style="color:var(--green);font-weight:500;">v0.10.5</span></p>
 
+    <a href="#buy" class="trial-strip" data-cta="buy_section" data-loc="dl_expired_strip">Trial expired? Get your license key in 2 minutes &darr;</a>
+
     <div class="platform-grid">
       <!-- Windows -->
       <div class="platform-card" id="card-windows">
@@ -611,7 +625,7 @@ footer .container {
         </div>
         <div class="platform-name">Windows</div>
         <div class="platform-version">Windows 10/11 (64-bit)</div>
-        <a href="https://github.com/zmroth/invoke-releases/releases/latest" class="platform-btn" onclick="gtag('event','download_click',{location:'download_page_button'})">Download .exe</a>
+        <a href="https://github.com/zmroth/invoke-releases/releases/latest" class="platform-btn" data-loc="dl_hero" data-variant="primary">Download .exe</a>
         <div class="platform-meta">
           <span>64-bit</span> <span id="dl-size">~540 MB</span> <span>NVIDIA GPU optional</span>
         </div>
@@ -624,13 +638,18 @@ footer .container {
   </div>
 
   <!-- Buy -->
-  <div class="buy-section">
-    <p>Ready to buy? Skip the trial and get your license key now.</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px;">
-      <a href="https://getinvoke.lemonsqueezy.com/checkout/buy/0543f805-8881-462b-b7f7-5c99d56e19c5" class="buy-link" style="background:var(--green);color:var(--bg)!important;border-color:var(--green);font-weight:700;">Invoke &mdash; $49</a>
-      <a href="https://getinvoke.lemonsqueezy.com/checkout/buy/cc4c5a99-b4fa-4a22-bb3d-35c64249b12f" class="buy-link">Invoke+ &mdash; $79 (lifetime updates)</a>
+  <div class="buy-section" id="buy">
+    <h2>Buy a license</h2>
+    <p>Trial over, or skipping it? Same app, all features &mdash; the difference is how long you get updates.</p>
+    <div class="buy-buttons">
+      <a href="https://getinvoke.lemonsqueezy.com/checkout/buy/0543f805-8881-462b-b7f7-5c99d56e19c5" class="buy-btn buy-btn-primary" data-buy="invoke" data-loc="dl_buy" data-variant="primary">Invoke &mdash; $49<span>one-time &middot; 1 year of updates</span></a>
+      <a href="https://getinvoke.lemonsqueezy.com/checkout/buy/cc4c5a99-b4fa-4a22-bb3d-35c64249b12f" class="buy-btn buy-btn-ghost" data-buy="invoke_plus" data-loc="dl_buy" data-variant="ghost">Invoke+ &mdash; $79<span>one-time &middot; lifetime updates</span></a>
     </div>
-    <p style="margin-top:12px;font-size:11px;color:var(--text-muted);font-weight:300;">30-day money-back guarantee. Secure checkout via LemonSqueezy.</p>
+    <ul class="buy-reassure">
+      <li>License key emailed within minutes &mdash; it activates the install you already have</li>
+      <li>No reinstall. Settings, history, and hotkeys carry over.</li>
+      <li>30-day money-back guarantee. Secure checkout via LemonSqueezy.</li>
+    </ul>
   </div>
 
   <!-- Already purchased -->
@@ -645,7 +664,7 @@ footer .container {
     <h2 class="dl-section-title">Getting started</h2>
 
     <ol class="steps-list">
-      <li>Download the <code>.exe</code> from <a href="https://github.com/zmroth/invoke-releases/releases/latest" onclick="gtag('event','download_click',{location:'download_page_steps'})">GitHub Releases</a></li>
+      <li>Download the <code>.exe</code> from <a href="https://github.com/zmroth/invoke-releases/releases/latest" data-loc="dl_steps">GitHub Releases</a></li>
       <li>Run the installer. Windows may show a SmartScreen warning &mdash; click "More info" then "Run anyway."</li>
       <li>Follow the setup wizard: audio device, reformatter backend, hotkey.</li>
       <li>Hold your hotkey, speak, release. Free for 7 days.</li>
@@ -670,7 +689,8 @@ footer .container {
       <strong><img src="/icon-nav.png" alt="Invoke" style="width:16px;height:16px;border-radius:3px;vertical-align:-2px;margin-right:4px;">invoke</strong> &mdash; by <a href="https://x.com/zachroth" target="_blank" rel="noopener noreferrer">Myna Bird LLC</a>
     </div>
     <ul class="footer-links">
-      <li><a href="https://github.com/zmroth/invoke-releases/releases" target="_blank" rel="noopener noreferrer">Releases</a></li>
+      <li><a href="https://github.com/zmroth/invoke-releases/releases" target="_blank" rel="noopener noreferrer" data-loc="footer">Releases</a></li>
+      <li><a href="/faq/">FAQ</a></li>
       <li><a href="https://x.com/zachroth" target="_blank" rel="noopener noreferrer">Twitter/X</a></li>
       <li><a href="mailto:zach@scrn.co">Contact</a></li>
       <li><a href="/privacy/">Privacy</a></li>
