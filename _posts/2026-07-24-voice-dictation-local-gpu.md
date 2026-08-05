@@ -63,4 +63,4 @@ The deeper reasons a local GPU beats cloud transcription for developers (latency
 
 If you bought a gaming or workstation NVIDIA card any time since about 2016, you already own dictation hardware. The model is small, the clips are short, and the GPU spends 99% of its day idle waiting for you to talk.
 
-[Invoke](/download/) sets this up without the CUDA scavenger hunt: the libraries ship in the installer, the model loads warm at startup, and you find out in the first minute whether your card is up to it, because the trial is the full app. $49 once if it sticks. [Free 7 days here](/download/).
+[Invoke](/download/) sets this up without the CUDA scavenger hunt: the libraries ship in the installer, the model loads warm at startup, and you find out in the first minute whether your card is up to it, because the trial is the full app. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

@@ -6,6 +6,17 @@ topic: voice-coding
 layout: post
 excerpt: "Terminal emulators like Hyper, Wezterm, and Windows Terminal can't paste images into Claude Code. Invoke's screenshot-to-path feature fixes that with one hotkey."
 og_image: og-image.png
+faq:
+  - q: "Why can't I paste a screenshot into Claude Code with Ctrl+V?"
+    a: "Terminals like Hyper, Wezterm, and Windows Terminal treat Ctrl+V as a text paste. When the clipboard holds an image, the terminal either ignores it or passes nothing through, so Claude Code never sees the image data."
+  - q: "Is this a Claude Code bug?"
+    a: "No, it's a terminal limitation. Claude Code reads images fine once they reach it; the terminal is what drops them on the way in."
+  - q: "Why is image paste worse in WSL2?"
+    a: "The WSLg Wayland clipboard bridge is unreliable, and tools like `xclip` and `wl-paste` often can't connect to the Wayland socket, so the plumbing between Windows and WSL2 isn't there even if your terminal wanted to forward the image."
+  - q: "Does Claude Code accept a file path instead?"
+    a: "Yes, and that's the fix. Save the snip as a file and put its path in your prompt, and Claude Code reads the image off disk and renders it inline."
+  - q: "Where does Invoke save the screenshots?"
+    a: "As timestamped PNGs in `~/.screenshots/`, which auto-clean after 30 days. The default image hotkey is middle click and it's configurable in Settings."
 ---
 
 > **TL;DR:** Terminals paste text, not images, so Ctrl+V can't get a screenshot into Claude Code. But Claude Code *does* accept file paths. The fix: save the snip as a file and paste its path. [Invoke](/download/) automates that to one hotkey: snip, press one key, the path lands in your terminal. Works in Hyper, Wezterm, Windows Terminal, and WSL2.
@@ -85,8 +96,10 @@ This pairs well with Invoke's voice dictation. A typical workflow:
 
 Voice plus a screenshot in two hotkey presses. I use this workflow constantly now.
 
+{% include quick-answers.html %}
+
 ## Not just dictation anymore
 
 Invoke started as a [voice-to-text tool](/learn/whisper-desktop-app-windows/). Screenshot-to-path was the second thing I added because I kept hitting the same wall. I'd snip a bug, then waste 30 seconds saving and typing a file path. Now it's one button.
 
-$49 once. [Free 7-day trial](/download/).
+Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

@@ -6,6 +6,19 @@ topic: voice-coding
 layout: post
 excerpt: "Half the tools in old voice coding articles are dead. A maintained map of the landscape: what still works, what stalled, what shut down, and what to use instead."
 og_image: og-image.png
+faq:
+  - q: "Is Mozilla DeepSpeech still maintained?"
+    a: "No. Mozilla stopped active development in 2021 and the repo was later archived. Use the Whisper family instead: whisper.cpp for embedding, [faster-whisper](/learn/faster-whisper/) for GPU speed, Vosk for tiny devices."
+  - q: "What replaced Coqui STT?"
+    a: "Whisper. Coqui announced its shutdown in late 2023 and went offline in January 2024, and the STT repo was archived."
+  - q: "Is Serenade dead?"
+    a: "Not officially, and that's the trap. The site and repos are still up, but active development effectively ceased around 2022 and nobody is answering the issues, so don't build a 2026 workflow on it."
+  - q: "Is GitHub Copilot Voice still available?"
+    a: "No. GitHub ended the Hey GitHub technical preview on April 3, 2024 and said it would not become a product. The work was folded into Microsoft's VS Code Speech extension."
+  - q: "Can I still buy Dragon for Mac?"
+    a: "No. Nuance discontinued the Mac product line in 2018 and ended support in 2021. Dragon is Windows-only now; on a Mac use SuperWhisper or MacWhisper."
+  - q: "Is Windows Speech Recognition still supported?"
+    a: "No. Microsoft deprecated WSR in December 2023 and Voice Access replaces it on Windows 11. For dictating prose and prompts, anything Whisper-based is far more accurate."
 ---
 
 > **TL;DR:** The voice coding landscape turned over almost completely between 2021 and 2024. VoiceCode, GitHub Copilot Voice, Mozilla DeepSpeech, Coqui, Dragon for Mac, and Windows Speech Recognition are all dead or deprecated. Serenade is stalled. What's thriving: [Talon](https://talonvoice.com/) with Cursorless for full hands-free control, the Whisper family for local transcription, and push-to-talk dictation tools for driving AI coding agents. This page is the current map, with an honest graveyard and what to use instead of each dead tool.
@@ -131,8 +144,10 @@ Each entry: what it was, what happened, and what to use instead. Dates included 
 
 **You're building software that needs speech-to-text.** faster-whisper on a GPU for accuracy and speed, whisper.cpp for portability, Vosk for tiny devices. Skip everything with a grave above, no matter how many tutorials link to it.
 
+{% include quick-answers.html %}
+
 ## Corrections
 
 I check every status on this page against the source repos and vendor sites. Last verified: August 5, 2026. If something here has died, revived, or shipped since, email [zach@scrn.co](mailto:zach@scrn.co) and I'll fix it, this page is meant to be the one that stays accurate.
 
-*Disclosure: Invoke is my product. Everything else on this page is judged on its merits, including the competitors I link to, because a resource page that hides the landscape isn't a resource page. Invoke is $49 once, runs Whisper locally on your GPU, and has a [free 7-day trial](/download/), no credit card.*
+*Disclosure: Invoke is my product. Everything else on this page is judged on its merits, including the competitors I link to, because a resource page that hides the landscape isn't a resource page. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.*

@@ -6,6 +6,19 @@ topic: voice-coding
 layout: post
 excerpt: "You copied a screenshot, hit paste in Cursor, and nothing attached. Here is why it happens and every fix that works, from the chat pane to the integrated terminal."
 og_image: og-image.png
+faq:
+  - q: "Why won't an image paste into the Cursor chat pane?"
+    a: "You probably copied a file reference rather than image pixels, or the image is in a clipboard format Cursor can't read. Re-snip with Win+Shift+S on Windows or Cmd+Ctrl+Shift+4 on Mac and paste the fresh pixels."
+  - q: "Can I paste a screenshot into Cursor's integrated terminal?"
+    a: "No. Terminals handle paste as a text operation, so when the clipboard holds an image there's nothing to hand over. No keybinding fixes it; the image has to reach the CLI as a file path."
+  - q: "What's the difference between copying a file and snipping?"
+    a: "Right-clicking an image and choosing Copy puts a reference to the file on the clipboard, while snipping a region puts actual pixels there. Cursor's chat pane wants pixels."
+  - q: "Does drag and drop work in Cursor?"
+    a: "Yes. The chat pane accepts drag and drop, so dragging the image file from your file explorer onto the chat input sidesteps the clipboard entirely."
+  - q: "How do I attach an image without pasting?"
+    a: "Type `@` in the chat and point it at the image file, or use the attach button. That reads the file off disk, so clipboard format never matters."
+  - q: "Why does paste fail on WSL or over SSH?"
+    a: "The clipboard doesn't cross those boundaries cleanly. Use a file path on the machine where Cursor is actually reading files."
 ---
 
 > **TL;DR:** If paste fails in the Cursor chat pane, you probably copied a file reference instead of image pixels, or the image is in a clipboard format Cursor can't read. Snip fresh with Win+Shift+S (or Cmd+Shift+4 on Mac) and paste again. If you're pasting into the integrated terminal, that won't work at all: terminals paste text, not images. The fix that never fails is to save the image and give Cursor the file path. [Invoke](/download/) does that in one hotkey.
@@ -63,6 +76,8 @@ That friction is exactly why I added a screenshot hotkey to [Invoke](/download/)
 
 For the Claude Code version of this same problem, see [no image found in clipboard: every fix](/learn/claude-code-no-image-in-clipboard/).
 
+{% include quick-answers.html %}
+
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a dictation app for developers that also kills the screenshot-paste problem. Snip, one hotkey, path in place. Then add voice: hold a key, describe what's wrong with what you snipped, release, and the whole prompt lands in Cursor. $49 once. [Free 7-day trial](/download/).
+[Invoke](/download/) is a dictation app for developers that also kills the screenshot-paste problem. Snip, one hotkey, path in place. Then add voice: hold a key, describe what's wrong with what you snipped, release, and the whole prompt lands in Cursor. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

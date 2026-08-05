@@ -6,6 +6,19 @@ topic: whisper
 layout: post
 excerpt: "Whisper ships as code, not an app, so 'Whisper for Windows' means seven different tools depending on what you're doing. Here is every real option: const-me's WhisperDesktop, Whisper-Standalone-Win, whisper.cpp, Buzz, and the dictation apps."
 og_image: og-image.png
+faq:
+  - q: "Is there an official Whisper desktop app for Windows?"
+    a: "No. Whisper ships as a model and a Python library, so every Windows desktop app is a third-party wrapper around it."
+  - q: "What's the best free Whisper GUI for Windows?"
+    a: "Buzz. Open source, drag a file in, pick a model, get text or subtitles out, and it can record from a microphone too."
+  - q: "Is const-me's WhisperDesktop still maintained?"
+    a: "No, development went quiet years ago and it's stuck on older GGML models. It still runs, and its DirectCompute GPU support is useful on AMD and Intel cards."
+  - q: "What's the fastest way to transcribe files on Windows?"
+    a: "Whisper-Standalone-Win, Purfview's faster-whisper builds packaged as standalone executables with CUDA. CLI only, and no Python environment needed."
+  - q: "Can Whisper do live dictation on Windows?"
+    a: "Not on its own. Transcription is only half the job; the hotkey and auto-paste at your cursor are the other half, which is the thin part of the Windows landscape and why I built [Invoke](/download/)."
+  - q: "Do I need a GPU to run Whisper?"
+    a: "No. Accuracy is the same on CPU, but speed isn't close, and for dictation that lag breaks the flow. For file transcription it doesn't matter."
 ---
 
 > **TL;DR:** "Whisper desktop app" means two different things. If you're transcribing *files* (recordings, podcasts, subtitles), grab **Buzz** for a free GUI or **Whisper-Standalone-Win** for the fastest CLI. If you want *live dictation* (hold a key, talk, text appears at your cursor), the Windows options are thin: that's what [Invoke](/download/) is. Everything below is local and offline; the difference is packaging.
@@ -77,6 +90,8 @@ On top of transcription it can reformat what you said into a clean prompt using 
 This is the thing people miss. Whisper's accuracy is the same on CPU and GPU, but the *speed* isn't close. On CPU, a few seconds of speech takes a few seconds to transcribe, and that lag breaks the flow. For file transcription, who cares, let it run. For dictation, it's the difference between a tool you use and a tool you uninstall.
 
 Invoke ships the CUDA runtime bundled, so if you have an NVIDIA card it just uses it, with no separate CUDA install. No GPU? It falls back to CPU and still works, just slower. More on the local-GPU setup in [local voice to text for coding](/learn/local-voice-to-text-coding/).
+
+{% include quick-answers.html %}
 
 ## Try it
 

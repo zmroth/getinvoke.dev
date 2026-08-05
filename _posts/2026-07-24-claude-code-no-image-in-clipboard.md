@@ -6,6 +6,19 @@ topic: voice-coding
 layout: post
 excerpt: "You copied a screenshot, pressed Ctrl+V in Claude Code, and got no image found in clipboard. The image is right there. Here is why Claude Code can't see it and the fixes, ranked."
 og_image: og-image.png
+faq:
+  - q: "Why does Claude Code say no image found in clipboard when the image is right there?"
+    a: "Because Claude Code is reading a different clipboard than the one holding your screenshot, or your terminal ate the paste first. WSL, tmux, and SSH each keep their own clipboard, and none of them is the Windows or macOS one you snipped into."
+  - q: "What is Alt+V in Claude Code?"
+    a: "Alt+V reads the Windows clipboard image directly on WSL, added in the v2.1.157 release. Run `claude update` first, then snip and press Alt+V instead of Ctrl+V."
+  - q: "Why doesn't Cmd+V work on Mac?"
+    a: "Claude Code binds image paste to Ctrl+V on every platform, Mac included. Cmd+V only works in iTerm2; everywhere else it does a plain text paste and you get the error or nothing."
+  - q: "What does 'Failed to paste image: No image on clipboard' mean?"
+    a: "Same failure as the short 'No image found in clipboard' wording, just a longer version string. The fixes are identical."
+  - q: "How do I get a screenshot into Claude Code when nothing pastes?"
+    a: "Save the image and put its path in the prompt, like `Look at C:\\Users\\zach\\Pictures\\Screenshots\\bug.png and fix the layout`. It works in WSL, over SSH, and inside tmux, and every clipboard fix is just a shortcut for it."
+  - q: "Is there a size limit on images?"
+    a: "Yes, 5 MB per image. A full 4K desktop PNG can blow past it, so crop to the relevant part, which gets you a better answer anyway."
 ---
 
 > **TL;DR:** The screenshot is on your *Windows* or *macOS* clipboard, but Claude Code is reading a different clipboard, or your terminal ate the paste before Claude Code saw it. On WSL, update Claude Code and press **Alt+V** instead of Ctrl+V. On Mac, press **Ctrl+V**, not Cmd+V. If nothing works, skip the clipboard entirely: save the image as a file and give Claude Code the path. That fix has never failed me once.
@@ -84,6 +97,8 @@ Two more things worth checking:
 
 For the full picture of every way to get an image in, including drag-and-drop and the per-terminal support table, see [how to attach images in Claude Code](/learn/claude-code-attach-image/).
 
+{% include quick-answers.html %}
+
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/) that also fixes this. Snip, one hotkey, path in terminal. Add voice on top: hold a key, say what's wrong with what you snipped, release, and the whole prompt lands in Claude Code. $49 once. [Free 7-day trial](/download/).
+[Invoke](/download/) is a [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/) that also fixes this. Snip, one hotkey, path in terminal. Add voice on top: hold a key, say what's wrong with what you snipped, release, and the whole prompt lands in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

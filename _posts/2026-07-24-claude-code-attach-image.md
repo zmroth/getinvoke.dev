@@ -6,6 +6,15 @@ topic: voice-coding
 layout: post
 excerpt: "There are four ways to get an image into Claude Code, and which one works depends entirely on your terminal. Here is the full map: paste, drag, file paths, and the one-hotkey option."
 og_image: og-image.png
+faq:
+  - q: "Can Claude Code see images at all?"
+    a: "Yes. Screenshots, diagrams, mockups, photos of a whiteboard. It reads them fine, and it's one of the most useful things about it. Full rundown of what it can and can't do in [Can Claude Code see images?](/learn/can-claude-code-see-images/)"
+  - q: "Why does Ctrl+V do nothing?"
+    a: "Your terminal is eating the keystroke or the clipboard image can't cross into your environment. See the terminal support table above, or use a file path."
+  - q: "Is there an /image command?"
+    a: "No. Paste, drag, or path."
+  - q: "Does Cmd+V work on Mac?"
+    a: "Only in iTerm2. Everywhere else it's Ctrl+V."
 ---
 
 > **TL;DR:** Claude Code accepts images four ways: Ctrl+V paste, drag-and-drop, a file path typed into the prompt, or a screenshot hotkey that pastes the path for you. Paste is the flaky one. It works in VS Code and iTerm2, fails silently in Windows Terminal and WSL (use Alt+V there), and never survives SSH. The file path method works everywhere, every time.
@@ -64,16 +73,8 @@ Two keystrokes and the image is in Claude Code, in any terminal, including WSL a
 
 I wrote up the full workflow in [how to paste screenshots into Claude Code from any terminal](/learn/screenshot-paste-claude-code-terminal/).
 
-## Quick answers
-
-**Can Claude Code see images at all?** Yes. Screenshots, diagrams, mockups, photos of a whiteboard. It reads them fine, and it's one of the most useful things about it. Full rundown of what it can and can't do: [Can Claude Code see images?](/learn/can-claude-code-see-images/)
-
-**Why does Ctrl+V do nothing?** Your terminal is eating the keystroke or the clipboard image can't cross into your environment. See the table above, or use a file path.
-
-**Is there a /image command?** No. Paste, drag, or path.
-
-**Does Cmd+V work on Mac?** Only in iTerm2. Everywhere else it's Ctrl+V.
+{% include quick-answers.html %}
 
 ## Try the fast version
 
-[Invoke](/download/) is my [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/). Local Whisper transcription on your GPU, push-to-talk, and the screenshot-to-path hotkey that makes image attachment a single keypress. $49 once, free 7-day trial, no credit card.
+[Invoke](/download/) is my [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/). Local Whisper transcription on your GPU, push-to-talk, and the screenshot-to-path hotkey that makes image attachment a single keypress. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

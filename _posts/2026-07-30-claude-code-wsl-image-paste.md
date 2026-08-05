@@ -6,6 +6,19 @@ topic: voice-coding
 layout: post
 excerpt: "WSL has its own clipboard, separate from Windows, which is why screenshots won't paste into Claude Code. Here is what's happening and the fixes, from Alt+V to file paths."
 og_image: og-image.png
+faq:
+  - q: "Why won't my screenshot paste into Claude Code on WSL?"
+    a: "WSL keeps its own Linux clipboard, separate from the Windows one you snipped into. Claude Code looks at the Linux side and finds nothing useful."
+  - q: "Doesn't WSLg sync the clipboards?"
+    a: "For text, mostly. For images it has been unreliable for a long time, and the image often crosses as a BMP variant Claude Code couldn't decode."
+  - q: "What does Alt+V do on WSL?"
+    a: "Alt+V reaches across to the Windows clipboard and pulls the image directly, skipping the broken WSLg image path. Run `claude update` first, then press Alt+V instead of Ctrl+V."
+  - q: "Alt+V does nothing. Why?"
+    a: "Your Claude Code version is probably too old, since the shortcut arrived in a 2026 release. Run `claude update` and try again."
+  - q: "Should I use /mnt/c or a Windows-style path?"
+    a: "Either format usually works from inside WSL, so pick one and be consistent. Remember a file saved by a Windows tool lives under `/mnt/c/...` from WSL's view."
+  - q: "Does this work if Claude Code is running over SSH?"
+    a: "No. A remote machine can't see your local clipboard at all, so save and reference the file on the remote machine instead."
 ---
 
 > **TL;DR:** WSL runs a Linux clipboard that is separate from your Windows clipboard, so a screenshot you snipped in Windows isn't where Claude Code is looking. Update Claude Code and press **Alt+V**, which reads the Windows clipboard directly. If that's not available, save the image and pass Claude Code the file path using a `/mnt/c/...` or Windows-style path. [Invoke](/download/) automates the file-path route in one hotkey.
@@ -63,6 +76,8 @@ The downside is the routine: snip, save, hunt for the file, copy its path, paste
 - [No image found in clipboard: every fix that works](/learn/claude-code-no-image-in-clipboard/)
 - [Ctrl+V not working in Claude Code](/learn/claude-code-ctrl-v-not-working/)
 
+{% include quick-answers.html %}
+
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a dictation app for developers, built on Windows and WSL first. It fixes the screenshot problem, then adds voice on top: hold a key, describe the bug out loud, release, and the prompt lands in Claude Code. $49 once. [Free 7-day trial](/download/).
+[Invoke](/download/) is a dictation app for developers, built on Windows and WSL first. It fixes the screenshot problem, then adds voice on top: hold a key, describe the bug out loud, release, and the prompt lands in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

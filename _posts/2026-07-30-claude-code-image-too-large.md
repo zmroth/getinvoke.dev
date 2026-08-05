@@ -6,6 +6,19 @@ topic: voice-coding
 layout: post
 excerpt: "Claude Code rejects images over 5 MB, and a full-resolution screenshot blows past that easily. Here is how to shrink it fast without losing the detail that matters."
 og_image: og-image.png
+faq:
+  - q: "What is the max image size in Claude Code?"
+    a: "5 MB per image. A full-resolution PNG of a busy 4K screen can run 6 to 12 MB, which is why you're hitting it."
+  - q: "Why is my screenshot over 5 MB?"
+    a: "PNG stores every pixel losslessly, and a detailed high-resolution desktop has a lot of pixels. It's raw file size, not anything about how the image looks."
+  - q: "What is the fastest way to get under the limit?"
+    a: "Snip only the region you care about instead of the whole screen: Win+Shift+S on Windows, Cmd+Shift+4 on Mac. A cropped region is a fraction of the size and gets you a better answer."
+  - q: "Should I use JPG or PNG for screenshots?"
+    a: "JPG at high quality looks identical to the eye for UI and error-message screenshots and is often a quarter of the size. Keep PNG only when you need pixel-perfect sharpness, like tiny-text terminal captures."
+  - q: "How small should I resize the image?"
+    a: "Around 1600 to 2000 pixels wide. File size drops sharply and text stays perfectly readable, since Claude Code doesn't need a 3840-pixel-wide image to read a screenshot."
+  - q: "Why does pasting from the clipboard make this worse?"
+    a: "Pasting gives you no chance to shrink the image, so you only find out it's too large after it fails. Point Claude Code at a file on disk and you can crop, compress, and inspect it first."
 ---
 
 > **TL;DR:** Claude Code caps images at 5 MB, and a full-screen 4K PNG can be double that. The fastest fix is to snip only the region you care about instead of the whole screen. If you need the whole thing, save it as JPG instead of PNG, or resize it below 2000 pixels wide. Smaller, focused images also get you better answers.
@@ -63,6 +76,8 @@ This is part of why I default to file paths, and why [Invoke](/download/) saves 
 - [No image found in clipboard: every fix that works](/learn/claude-code-no-image-in-clipboard/)
 - [How to attach images in Claude Code](/learn/claude-code-attach-image/)
 
+{% include quick-answers.html %}
+
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a dictation app for developers that also smooths out the screenshot workflow. Snip a tight region, one hotkey, path in place, no size errors. Then add voice: hold a key, say what you need, release, and the prompt lands in Claude Code. $49 once. [Free 7-day trial](/download/).
+[Invoke](/download/) is a dictation app for developers that also smooths out the screenshot workflow. Snip a tight region, one hotkey, path in place, no size errors. Then add voice: hold a key, say what you need, release, and the prompt lands in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

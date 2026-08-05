@@ -88,4 +88,4 @@ But if you're a Windows developer who wants local GPU transcription, push-to-tal
 
 ## Try it
 
-$49 once. 7-day free trial. [Download here.](/download/)
+Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

@@ -6,6 +6,17 @@ topic: voice-coding
 layout: post
 excerpt: "Claude Code reads screenshots, mockups, diagrams, and photos, and it's one of the most useful things about it. Here is what it can do with an image, what it can't, and how to get one in front of it."
 og_image: og-image.png
+faq:
+  - q: "Does Claude Code accept images?"
+    a: "Yes. JPEG, PNG, GIF, WebP, up to 5 MB each, attached by paste, drag, or file path."
+  - q: "Can Claude Code read screenshots?"
+    a: "Yes, and screenshots are the highest-value input: UI bugs, error dialogs, terminal output that won't copy cleanly."
+  - q: "Can Claude Code take a screenshot of my screen?"
+    a: "No. It reads images you give it. Snip with Win+Shift+S (or Cmd+Shift+4 on a Mac) and attach the result."
+  - q: "Can it see images over SSH?"
+    a: "Yes, but only from a path on the machine where it's running. Your local clipboard doesn't cross the wire. [Here's the SSH workflow](/learn/claude-code-paste-image-ssh/)."
+  - q: "Is there an /image command?"
+    a: "No. Paste, drag, or path."
 ---
 
 > **TL;DR:** Yes. Claude Code accepts JPEG, PNG, GIF, and WebP up to 5 MB, and it genuinely reads them: screenshots of broken UI, error dialogs, design mockups, whiteboard photos, architecture diagrams. What it can't do is take a screenshot itself or watch your screen live. You provide the image, by paste, drag-and-drop, or a file path.
@@ -50,18 +61,8 @@ The full terminal-by-terminal support table is in [how to attach images in Claud
 
 {% include cta.html variant="screenshot" %}
 
-## Quick answers
-
-**Does Claude Code accept images?** Yes. JPEG, PNG, GIF, WebP, up to 5 MB each, attached by paste, drag, or file path.
-
-**Can Claude Code read screenshots?** Yes, and screenshots are the highest-value input: UI bugs, error dialogs, terminal output that won't copy cleanly.
-
-**Can Claude Code take a screenshot of my screen?** No. It reads images you give it. Snip with Win+Shift+S (or Cmd+Shift+4 on a Mac) and attach the result.
-
-**Can it see images over SSH?** Yes, but only from a path on the machine where it's running. Your local clipboard doesn't cross the wire. [Here's the SSH workflow](/learn/claude-code-paste-image-ssh/).
-
-**Is there an /image command?** No. Paste, drag, or path.
+{% include quick-answers.html %}
 
 ## The fast version
 
-The file path method always works, so the real problem is speed: save the snip, find it, type the path, twenty times a day. [Invoke](/download/) collapses that to one hotkey. Snip with Win+Shift+S, press the image key, and the saved PNG's path lands in your terminal ready to send. Add voice on top: hold a key, describe the bug, release, and the whole prompt is in Claude Code. $49 once. [Free 7-day trial](/download/).
+The file path method always works, so the real problem is speed: save the snip, find it, type the path, twenty times a day. [Invoke](/download/) collapses that to one hotkey. Snip with Win+Shift+S, press the image key, and the saved PNG's path lands in your terminal ready to send. Add voice on top: hold a key, describe the bug, release, and the whole prompt is in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

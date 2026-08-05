@@ -6,6 +6,15 @@ topic: voice-coding
 layout: post
 excerpt: "Gemini CLI can paste clipboard images with Ctrl+V and reference files with @ syntax, but the behavior differs by platform and WSL breaks it entirely. The full map."
 og_image: og-image.png
+faq:
+  - q: "Can Gemini CLI see images?"
+    a: "Yes, it's multimodal: screenshots, mockups, diagrams, photos, attached by paste or `@` reference."
+  - q: "Where do pasted images go?"
+    a: "Into `.gemini-clipboard/` in your project. You can delete the folder freely, or gitignore it (you probably should)."
+  - q: "Paste shows text garbage instead of `[image #N]`."
+    a: "Your terminal pasted the clipboard as text before Gemini CLI saw it. Try Alt+V on Windows, or use `@`."
+  - q: 'Is this the same problem as Claude Code''s "no image found in clipboard"?'
+    a: "Same family. Terminals and clipboard boundaries fail the same way for every CLI agent; [here's the general map](/learn/claude-code-attach-image/)."
 ---
 
 > **TL;DR:** Recent Gemini CLI builds paste clipboard images with **Ctrl+V** (Windows builds also added **Alt+V**): the image is saved into `.gemini-clipboard/`, shown as `[image #N]`, and turned into a file reference on submit. When paste fails, and it does on WSL, over SSH, and on some macOS setups, the `@` file syntax always works: `@screenshots/bug.png` attaches the file directly.
@@ -40,16 +49,8 @@ Tab completion works on the path. This reads the file straight off disk, so it d
 
 {% include cta.html variant="screenshot" %}
 
-## Quick answers
-
-**Can Gemini CLI see images?** Yes, it's multimodal: screenshots, mockups, diagrams, photos, attached by paste or `@` reference.
-
-**Where do pasted images go?** Into `.gemini-clipboard/` in your project. You can delete the folder freely, or gitignore it (you probably should).
-
-**Paste shows text garbage instead of `[image #N]`.** Your terminal pasted the clipboard as text before Gemini CLI saw it. Try Alt+V on Windows, or use `@`.
-
-**Is this the same problem as Claude Code's "no image found in clipboard"?** Same family. Terminals and clipboard boundaries fail the same way for every CLI agent; [here's the general map](/learn/claude-code-attach-image/).
+{% include quick-answers.html %}
 
 ## The one-hotkey version
 
-The pattern across every platform: when in doubt, get the image on disk and reference the path. That save-and-locate step is the annoying part, so [Invoke](/download/) does it in one press: snip with Win+Shift+S, hit the image hotkey, and the PNG is saved with its path pasted into your terminal, ready for an `@` reference or any CLI agent. Add push-to-talk dictation on top and the whole prompt, words and image, takes a few seconds. $49 once, local Whisper on your GPU. [Free 7-day trial](/download/).
+The pattern across every platform: when in doubt, get the image on disk and reference the path. That save-and-locate step is the annoying part, so [Invoke](/download/) does it in one press: snip with Win+Shift+S, hit the image hotkey, and the PNG is saved with its path pasted into your terminal, ready for an `@` reference or any CLI agent. Add push-to-talk dictation on top and the whole prompt, words and image, takes a few seconds. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

@@ -6,6 +6,17 @@ topic: voice-coding
 layout: post
 excerpt: "Codex CLI takes images three ways: the -i flag, Ctrl+V in the TUI, or a file path in the prompt. Here is each one, plus the Mac paste quirk and what to do when paste fails."
 og_image: og-image.png
+faq:
+  - q: "Can Codex CLI see images at all?"
+    a: "Yes. Screenshots, mockups, diagrams, photos. Attach with `-i`, Ctrl+V, or a path."
+  - q: "Why doesn't Cmd+V work on my Mac?"
+    a: "The TUI binds image paste to Ctrl+V on every platform. Cmd+V is a text paste."
+  - q: "Paste does nothing in Windows Terminal or WSL, what now?"
+    a: "The terminal or the WSL boundary is eating it. Use the `-i` flag or a file path."
+  - q: "Can I attach multiple images?"
+    a: "Yes. Comma-separate them or repeat the flag."
+  - q: "How big can the image be?"
+    a: "Stay under about 5 MB and crop to the region you're asking about. Large captures get downscaled before the model reads them."
 ---
 
 > **TL;DR:** Three ways in: launch with `codex -i screenshot.png "fix this"`, paste in the TUI with **Ctrl+V** (Ctrl, not Cmd, even on a Mac), or put a file path in the prompt. The flag and the path always work; paste depends on your terminal and breaks in WSL and over SSH. Keep images small and cropped, big captures get downscaled.
@@ -49,16 +60,8 @@ Codex reads the file off disk. This survives every environment that kills paste,
 
 Large captures get downscaled before the model reads them, and a full 4K desktop screenshot spends most of its pixels on your wallpaper. Practical rules: stay under ~5 MB, crop to the region you're asking about, and prefer a tight snip of the error dialog over a full-screen capture. Smaller image, sharper detail, better answer.
 
-## Quick answers
-
-**Can Codex CLI see images at all?** Yes. Screenshots, mockups, diagrams, photos. Attach with `-i`, Ctrl+V, or a path.
-
-**Why doesn't Cmd+V work on my Mac?** The TUI binds image paste to Ctrl+V on every platform. Cmd+V is a text paste.
-
-**Paste does nothing in Windows Terminal / WSL.** The terminal or the WSL boundary is eating it. Use the `-i` flag or a file path.
-
-**Multiple images?** Yes: comma-separate them or repeat the flag.
+{% include quick-answers.html %}
 
 ## The two-keystroke version
 
-Whichever method you use, the slow part is the same: save the snip, find it, type the path. [Invoke](/download/) turns that into one hotkey — snip with Win+Shift+S, press the image key, and the saved PNG's path lands in your terminal ready for `codex -i` or a mid-session prompt. Hold the dictation key and speak the request itself, and the whole report takes seconds. $49 once, local Whisper on your GPU. [Free 7-day trial](/download/).
+Whichever method you use, the slow part is the same: save the snip, find it, type the path. [Invoke](/download/) turns that into one hotkey — snip with Win+Shift+S, press the image key, and the saved PNG's path lands in your terminal ready for `codex -i` or a mid-session prompt. Hold the dictation key and speak the request itself, and the whole report takes seconds. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

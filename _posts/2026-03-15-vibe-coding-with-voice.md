@@ -74,4 +74,4 @@ I've also started using it for commit messages and PR descriptions. Invoke has p
 
 If you already use AI coding tools and you're still typing every prompt, try speaking a few. You don't need Invoke to test the concept. Hold down your phone and dictate into ChatGPT. Notice how much more context you include when you don't have to type it.
 
-If you want the full workflow, push-to-talk, local Whisper, auto-paste, and reformatting, [Invoke is $49 with a 7-day free trial](/download/). The day-to-day version of all this is in [how I dictate code all day](/learn/how-i-dictate-code-all-day/).
+If you want the full workflow, push-to-talk, local Whisper, auto-paste, and reformatting, [Invoke](/download/) is local Whisper on your GPU, Windows, $49 once, with a free 7-day trial and no credit card. The day-to-day version of all this is in [how I dictate code all day](/learn/how-i-dictate-code-all-day/).

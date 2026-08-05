@@ -78,4 +78,4 @@ Not just features. Some very annoying terminal bugs got fixed in updates, includ
 
 ## While you're tuning your setup
 
-[Invoke](/download/) is the other half of my Claude Code workflow: local Whisper dictation on your GPU. Hold a key, describe what you want built, release, and a clean prompt lands at the cursor. It also pastes screenshot paths into the terminal with one hotkey. $49 once, no subscription. [Free 7-day trial](/download/).
+[Invoke](/download/) is the other half of my Claude Code workflow: local Whisper dictation on your GPU. Hold a key, describe what you want built, release, and a clean prompt lands at the cursor. It also pastes screenshot paths into the terminal with one hotkey. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

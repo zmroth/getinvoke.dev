@@ -1,0 +1,6 @@
+{% if page.faq %}
+<h2>Quick answers</h2>
+{% for item in page.faq %}
+<p><strong>{{ item.q }}</strong> {{ item.a | markdownify | remove: '<p>' | remove: '</p>' | strip_newlines }}</p>
+{% endfor %}
+{% endif %}

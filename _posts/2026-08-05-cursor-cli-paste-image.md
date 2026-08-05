@@ -6,6 +6,17 @@ topic: voice-coding
 layout: post
 excerpt: "Cursor's terminal agent accepts images, but Ctrl+V hits the same walls as every terminal AI tool. Here is what works: paths, paste, drag, and the one-hotkey version."
 og_image: og-image.png
+faq:
+  - q: "Can Cursor CLI see images at all?"
+    a: "Yes, it takes multimodal input. Screenshots of bugs, mockups to build from, diagrams. Delivery is the only hard part."
+  - q: "Why does Ctrl+V do nothing?"
+    a: "Your terminal intercepted it or your clipboard can't reach the session (WSL, SSH, tmux). Use a file path."
+  - q: "Windows snip to prompt, fastest way?"
+    a: "Win+Shift+S puts pixels on the clipboard, but the CLI wants a path. Save the snip as a file and reference it, or use the one-hotkey version below."
+  - q: "Does drag and drop work in Cursor CLI?"
+    a: "Yes. Most terminals insert the file's path as text when you drop it, which is exactly what the agent needs. Add your instruction around it and send."
+  - q: "How do I get an image to Cursor CLI over SSH?"
+    a: "The file has to exist on the machine where the agent runs, so `scp` it over and reference the remote path. [Full set of remote workflows here](/learn/claude-code-paste-image-ssh/)."
 ---
 
 > **TL;DR:** Cursor CLI (`cursor-agent`) takes image input, but getting one in from the terminal follows terminal rules, not editor rules. The reliable method is a file path in your prompt: `look at ./shots/bug.png and fix the layout`. Ctrl+V paste works or fails depending on your terminal (Windows Terminal eats it, WSL and SSH break it), and drag-and-drop usually just inserts the path for you, which is fine, because the path is what works.
@@ -51,14 +62,8 @@ Cursor CLI's headless mode makes it a natural over SSH, and SSH is exactly where
 
 {% include cta.html variant="screenshot" %}
 
-## Quick answers
-
-**Can Cursor CLI see images at all?** Yes, it takes multimodal input. Screenshots of bugs, mockups to build from, diagrams. Delivery is the only hard part.
-
-**Why does Ctrl+V do nothing?** Your terminal intercepted it or your clipboard can't reach the session (WSL, SSH, tmux). Use a file path.
-
-**Windows snip → prompt, fastest way?** Win+Shift+S puts pixels on the clipboard, but the CLI wants a path. Save the snip as a file and reference it, or use the one-hotkey version below.
+{% include quick-answers.html %}
 
 ## The one-hotkey version
 
-The path method's only cost is the save-find-type detour, and that's the part [Invoke](/download/) deletes. Snip with Win+Shift+S, press the image hotkey, and the snip is saved as a PNG with its path pasted into your terminal, ready for `cursor-agent`, Claude Code, or whatever you're driving. Then hold the dictation key and say the actual request. Local Whisper on your GPU, $49 once. [Free 7-day trial](/download/).
+The path method's only cost is the save-find-type detour, and that's the part [Invoke](/download/) deletes. Snip with Win+Shift+S, press the image hotkey, and the snip is saved as a PNG with its path pasted into your terminal, ready for `cursor-agent`, Claude Code, or whatever you're driving. Then hold the dictation key and say the actual request. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

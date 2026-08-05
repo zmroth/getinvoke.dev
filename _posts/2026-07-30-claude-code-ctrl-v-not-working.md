@@ -6,6 +6,19 @@ topic: voice-coding
 layout: post
 excerpt: "You press Ctrl+V in Claude Code and nothing happens, or you get plain text instead of your screenshot. Here is what's actually eating the paste and how to get around it."
 og_image: og-image.png
+faq:
+  - q: "Why does Ctrl+V do nothing in Claude Code?"
+    a: "Your terminal is most likely grabbing the keystroke first. Windows Terminal and other emulators bind Ctrl+V to their own paste command, so Claude Code never receives the key."
+  - q: "How do I tell if my terminal is stealing the keystroke?"
+    a: "Paste text instead of an image. If text pastes fine but images are ignored, the terminal is intercepting Ctrl+V and doing a text-only paste."
+  - q: "What do I press on WSL?"
+    a: "Alt+V. Run `claude update` first, then snip and press Alt+V, which reads the Windows clipboard image directly instead of going through the broken path."
+  - q: "Why doesn't Cmd+V work in Claude Code on a Mac?"
+    a: "Claude Code binds paste to Ctrl+V on every platform, Mac included. Outside iTerm2, Cmd+V just does a plain text paste and finds nothing to paste."
+  - q: "How do I paste a screenshot if Ctrl+V never works?"
+    a: "Don't paste it. Give Claude Code a file path, like `Look at /home/zach/screenshots/bug.png and tell me why the button is misaligned`. That works in WSL, [over SSH](/learn/claude-code-paste-image-ssh/), and inside tmux."
+  - q: "Ctrl+V won't paste plain text either. What now?"
+    a: "Try right-click or Shift+Insert, since some terminals only paste that way. Also check that the pane has focus, and break very large pastes into smaller pieces."
 ---
 
 > **TL;DR:** Ctrl+V usually fails in Claude Code because your terminal grabs the keystroke before Claude Code sees it, or because your screenshot is on a clipboard Claude Code can't reach. On WSL, update Claude Code and try **Alt+V**. On Mac, it's **Ctrl+V**, never Cmd+V. When nothing works, save the image and give Claude Code the file path. That path always works.
@@ -71,6 +84,8 @@ If plain text won't paste either, check these:
 - [No image found in clipboard: every fix that works](/learn/claude-code-no-image-in-clipboard/)
 - [How to attach images in Claude Code](/learn/claude-code-attach-image/)
 
+{% include quick-answers.html %}
+
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/) that also solves the paste problem for good. Snip, one hotkey, path in place. Then hold a key and speak your prompt: describe the bug out loud, release, and it lands in Claude Code. $49 once. [Free 7-day trial](/download/).
+[Invoke](/download/) is a [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/) that also solves the paste problem for good. Snip, one hotkey, path in place. Then hold a key and speak your prompt: describe the bug out loud, release, and it lands in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.

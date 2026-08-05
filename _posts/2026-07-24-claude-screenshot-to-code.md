@@ -78,4 +78,4 @@ Images cap at 5 MB and very large ones get downscaled before the model reads the
 
 ## Try the fast loop
 
-[Invoke](/download/) handles the tedious half of this workflow: local GPU dictation, push-to-talk, auto-paste, and the screenshot-to-path hotkey. $49 once, free 7-day trial, no credit card. [Download here](/download/).
+[Invoke](/download/) handles the tedious half of this workflow: local GPU dictation, push-to-talk, auto-paste, and the screenshot-to-path hotkey. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
