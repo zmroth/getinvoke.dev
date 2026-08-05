@@ -62,7 +62,7 @@ This is the thin part of the Windows landscape. Hold-to-talk, instant transcript
 | Talon Voice | Yes | All | Free (Patreon) | Power users |
 | Cloud dictation apps | No | Mac/Win | Subscription | No |
 
-Most of the polished local-Whisper dictation apps are Mac-first. On Windows, you're choosing between Mac apps with a half-finished Windows port, or power-user tools like Talon that have a steep learning curve. (I compared [Talon vs Invoke](/learn/talon-voice-vs-invoke/) and the [SuperWhisper Windows situation](/learn/superwhisper-alternative-windows/) separately.)
+Most of the polished local-Whisper dictation apps are Mac-first. On Windows, you're choosing between Mac apps with a half-finished Windows port, or power-user tools like Talon that have a steep learning curve. (I compared [Talon vs Invoke](/learn/talon-voice-vs-invoke/) and the [SuperWhisper Windows situation](/learn/superwhisper-alternative-windows/) separately, and if you're wondering why so many tools in this space are marked Stalled or dead, [here's the full graveyard](/learn/voice-coding-tools/).)
 
 {% include cta.html %}
 

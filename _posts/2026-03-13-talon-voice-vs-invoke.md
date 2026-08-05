@@ -48,6 +48,8 @@ Invoke takes about five minutes to set up. Download, pick a hotkey, start talkin
 
 Talon was designed in a world where coding by voice meant *producing code* by voice, which is why it needs a precise command grammar: "camel case get user token" has to come out exactly right. That world is fading. In 2026 most of what a developer says to a computer isn't code, it's *intent* aimed at Claude Code or Cursor, and intent is plain English. You don't need a grammar to say "add retry logic to the payment webhook and back off exponentially."
 
+That shift is also why most of Talon's grammar-era peers (VoiceCode, Serenade, Caster) are dead or dormant while Talon survives; I mapped the whole landscape in [voice coding tools in 2026: what's still alive](/learn/voice-coding-tools/).
+
 That's the niche Invoke sits in. The AI tool writes the syntax; you just need your sentences to arrive fast and clean. Talon still owns the "replace the keyboard entirely" problem. But if your keyboard use has already collapsed into prompt-writing, dictation covers most of the day. My [voice-to-Claude Code setup](/learn/voice-to-text-claude-code/) shows what that looks like in practice.
 
 ## You might want both
