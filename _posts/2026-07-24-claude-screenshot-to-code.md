@@ -74,7 +74,7 @@ Snip, click, speak. The entire screenshot-to-code round trip takes maybe ten sec
 
 ## Limits worth knowing
 
-Images cap at 5 MB and very large ones get downscaled before the model reads them, so small text in a full-desktop 4K capture can turn to mush. Crop first. And Claude reads the image at prompt time; it can't watch you interact with a live page, so animation and hover states still need words.
+Images cap at 5 MB and very large ones get downscaled before the model reads them, so small text in a full-desktop 4K capture can turn to mush. Crop first, or [shrink the image properly](/learn/claude-code-image-too-large/). And Claude reads the image at prompt time; it can't watch you interact with a live page, so animation and hover states still need words. The full map of what Claude Code can and can't do with images is [here](/learn/can-claude-code-see-images/).
 
 ## Try the fast loop
 

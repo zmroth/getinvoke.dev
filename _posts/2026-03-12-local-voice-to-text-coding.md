@@ -8,6 +8,8 @@ excerpt: "Cloud transcription adds latency, costs money monthly, and sends your 
 og_image: og-local-voice-to-text.png
 ---
 
+> **TL;DR:** Cloud dictation adds 1-5 seconds of network latency per utterance, charges monthly forever, and ships every prompt (including your internal API paths and service names) to someone else's servers. The same Whisper model running on the NVIDIA GPU you already own is sub-second, free to run, and never uploads a byte. For developers dictating all day, local wins on every axis except "works on a laptop with no GPU."
+
 ## Most voice-to-text sends your audio to the cloud
 
 Open any dictation app, speak into it, and your audio gets shipped to a server farm somewhere. A model you don't control transcribes it on infrastructure you don't own, then ships the text back. For casual dictation that's fine.
@@ -36,7 +38,7 @@ I don't think most developers have really thought about this. Every prompt you d
 
 ## How it works under the hood
 
-Invoke runs [faster-whisper](https://github.com/SYSTRAN/faster-whisper), a CTranslate2 port of OpenAI's Whisper model optimized for fast inference. The model (about 1.5GB) loads into your GPU's VRAM at startup and stays resident.
+Invoke runs [faster-whisper](https://github.com/SYSTRAN/faster-whisper), a CTranslate2 port of OpenAI's Whisper model optimized for fast inference ([full write-up on faster-whisper here](/learn/faster-whisper/)). The model (about 1.5GB) loads into your GPU's VRAM at startup and stays resident.
 
 When you hold your push-to-talk key and speak, Invoke records locally. When you release, the audio goes straight to the Whisper model in VRAM. No disk write, no network call. For a typical utterance, you get text back in under a second.
 
@@ -69,6 +71,8 @@ On Windows, you need an NVIDIA card with CUDA support for GPU mode. 4GB+ VRAM is
 A macOS version is in development, same local approach on Apple Silicon.
 
 If you don't have a dedicated GPU, CPU mode works. It's slower, maybe 2-4 seconds per transcription instead of sub-second, but it still runs entirely local.
+
+Want to run the model yourself before buying anything? [Here's how to run Whisper locally on Windows](/learn/run-whisper-locally-windows/) with the raw tools, and [the full roundup of Whisper apps for Windows](/learn/whisper-desktop-app-windows/) if you want it packaged.
 
 ## Try it
 

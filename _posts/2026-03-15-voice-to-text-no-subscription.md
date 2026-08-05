@@ -8,6 +8,8 @@ excerpt: "Wispr Flow is $144/year. Voicy is $102/year. Here's what you can use i
 og_image: og-image.png
 ---
 
+> **TL;DR:** Dictation is an input method, and you shouldn't rent an input method. One-time options that actually work: [Invoke](/download/) ($49, Windows, local GPU Whisper, built for devs), SuperWhisper lifetime (~$250, Mac), MacWhisper (~$60, Mac, transcription-focused), and Talon (free, all platforms, steep learning curve). A $12/month subscription costs more than Invoke by month five and $720 over five years.
+
 ## I'm not paying monthly to use my own voice
 
 That's it. That's the whole reason this article exists.
@@ -45,17 +47,17 @@ I'm obviously biased. I made this.
 
 Mac-only (they have a limited Windows version now). Runs Whisper locally on Apple Silicon. Good transcription quality. Has custom modes with external LLM support for text processing. $250 is steep but it's a one-time payment.
 
-If you're on a Mac and don't need project-aware reformatting, it works. I'd use it if I were a Mac developer who didn't need the reformatter.
+If you're on a Mac and don't need project-aware reformatting, it works. I'd use it if I were a Mac developer who didn't need the reformatter. On Windows, [the SuperWhisper port is limited](/learn/superwhisper-alternative-windows/), which is a big part of why Invoke exists.
 
 ### Talon Voice (free)
 
 Totally different kind of tool. Talon is a full voice control system, not just dictation. You learn a grammar of voice commands to navigate your editor, write code, control your computer. Steep learning curve, weeks to get comfortable. But it's free, community-driven, and runs on everything.
 
-If you have RSI or want to go fully keyboard-free, Talon is worth the investment in learning it. If you just want to speak prompts faster, it's overkill.
+If you have RSI or want to go fully keyboard-free, Talon is worth the investment in learning it. If you just want to speak prompts faster, it's overkill. I compared the two approaches in [Talon vs Invoke](/learn/talon-voice-vs-invoke/).
 
 ### MacWhisper (~$60 Pro)
 
-Mac-only transcription app. Good for transcribing meetings and audio files. Has dictation mode with push-to-talk. Not really built for developer workflow, but it works and the one-time price is reasonable.
+Mac-only transcription app. Good for transcribing meetings and audio files. Has dictation mode with push-to-talk. Not really built for developer workflow, but it works and the one-time price is reasonable. Windows users looking for the equivalent: [here's what replaces MacWhisper on Windows](/learn/macwhisper-for-windows/).
 
 {% include cta.html %}
 

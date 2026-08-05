@@ -8,6 +8,8 @@ excerpt: "You can dictate prompts directly into Cursor's chat and composer. Here
 og_image: og-voice-dictation-cursor.png
 ---
 
+> **TL;DR:** Cursor takes natural-language prompts in chat, composer, and inline edits, and all three accept dictated text. Hold a push-to-talk key, describe what you want, release, and the transcribed, reformatted prompt lands wherever your cursor is. Local GPU Whisper makes it sub-second. Five-minute setup, works in every text field, not just Cursor.
+
 ## Cursor is the best AI code editor. Typing prompts into it is the worst part.
 
 If you're using Cursor, you already know the loop. Describe what you want in chat or composer, the AI builds it. But the slow part isn't the model anymore. It's you, hunt-and-pecking a three-paragraph prompt about auth middleware.
@@ -30,7 +32,7 @@ Speak, release, prompt appears.
 
 Everyone's vibe coding now. You describe what you want, the AI writes the code. But most people are still *typing* those descriptions.
 
-When you're reasoning about architecture, you're already thinking in words and sentences. Not typed characters. Voice just gets that internal monologue into Cursor faster. You explain what you want the way you'd explain it to another developer sitting next to you, and Invoke turns that rambling into a structured prompt.
+When you're reasoning about architecture, you're already thinking in words and sentences. Not typed characters. Voice just gets that internal monologue into Cursor faster. You explain what you want the way you'd explain it to another developer sitting next to you, and Invoke turns that rambling into a structured prompt. (Why spoken prompts consistently beat typed ones deserved [its own post](/learn/vibe-coding-with-voice/).)
 
 Where this really pays off is complex prompts. The ones where you're describing behavior across multiple files, calling out edge cases, referencing patterns already in your codebase. I used to spend two or three minutes typing those out. Now I spend fifteen seconds talking.
 
@@ -70,7 +72,9 @@ You can turn the reformatter off if you just want raw transcription. I never do.
 
 Invoke is a system-level voice-to-text tool, not a Cursor plugin. It pastes into whatever text field has focus. So it works with Cursor (chat, composer, inline edits), Claude on the web or desktop app, GitHub Copilot's chat in VS Code, Windsurf, ChatGPT, Gemini, your terminal, Slack, email, docs. Anywhere you can type, you can dictate instead.
 
-I use it in Claude Code most of the time, but Cursor, VS Code, and Slack get plenty of use too.
+I use it in [Claude Code](/learn/voice-to-text-claude-code/) most of the time, but Cursor, VS Code, and Slack get plenty of use too.
+
+One more Cursor-specific note: if you also feed Cursor screenshots and paste is failing, [that's a known terminal problem with its own fixes](/learn/cursor-paste-image-not-working/).
 
 ## Try it
 

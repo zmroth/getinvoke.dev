@@ -8,6 +8,8 @@ excerpt: "MacWhisper is a clean Mac transcription app. Invoke is a developer-foc
 og_image: og-image.png
 ---
 
+> **TL;DR:** MacWhisper is a polished Mac transcription app; Invoke is a Windows dictation tool for developers. If your job is transcribing recordings and exporting subtitles on a Mac, keep MacWhisper. If your job is speaking prompts into Claude Code or Cursor fifty times a day on Windows, that's [Invoke](/download/). And if you searched this because you moved to Windows and miss MacWhisper, [there is no Windows version, here's what replaces each half](/learn/macwhisper-for-windows/).
+
 ## MacWhisper is a nice transcription app
 
 It's a straightforward Mac app that runs Whisper locally. Drop in an audio file or record something, get a transcript. Clean UI, reasonable pricing, does what it says.
@@ -44,6 +46,8 @@ The developer-specific workflow. MacWhisper's dictation mode works, but Invoke's
 
 MacWhisper's AI integration is generic text processing (grammar, tone, translation). Invoke's is "I know you're working in a TypeScript/Express project and you just said 'add auth middleware,' so here's a structured prompt for Cursor that references your existing patterns."
 
+The speed profile is different too. Both are local Whisper, but MacWhisper is tuned for throughput on long files while Invoke is tuned for latency on short utterances: the model stays loaded in VRAM so a released hotkey turns into pasted text in under a second. When you're firing off dozens of prompts an hour, that latency difference is the whole feel of the tool.
+
 {% include cta.html %}
 
 ## Platform
@@ -58,6 +62,10 @@ If you transcribe long recordings, need subtitle export, or want a general-purpo
 
 If you're a developer who wants to speak prompts into AI tools with push-to-talk and get reformatted output, that's Invoke.
 
+## The platform question, settled
+
+The decision usually isn't features, it's hardware. MacWhisper only exists on macOS, accelerated by Apple Silicon. Invoke only exists on Windows, accelerated by NVIDIA CUDA (a macOS version is in development). If you're on both platforms daily, run each natively rather than wishing either one ported. If you're Windows-only and came here hunting for [MacWhisper on Windows](/learn/macwhisper-for-windows/), that page maps every MacWhisper feature to its closest Windows equivalent, free options included. The wider field is in [the best Whisper desktop apps for Windows](/learn/whisper-desktop-app-windows/).
+
 ## Try Invoke
 
-7-day free trial. [Download here](/download/).
+7-day free trial, everything enabled, no credit card. [Download here](/download/). If your day looks like "speak prompt, get code, repeat," this is the half of the MacWhisper idea that was worth rebuilding for Windows.

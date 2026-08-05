@@ -8,6 +8,8 @@ excerpt: "I tested every voice dictation tool I could find on my Windows dev mac
 og_image: og-image.png
 ---
 
+> **TL;DR:** Most "best dictation" roundups are written for Mac users writing emails. For a Windows developer dictating prompts into AI tools, the shortlist is: [Invoke](/download/) ($49 once, local GPU Whisper, project-aware reformatter, mine), Wispr Flow ($12/mo, cloud), and Talon (free, full voice control, steep learning curve). Dragon, Win+H, and the rest fall over on technical vocabulary or workflow.
+
 ## Every dictation comparison is written for Mac users
 
 Go search "best dictation software 2026." You'll get Zapier roundups and Voicy buyer's guides that spend most of their word count on Mac-only tools. SuperWhisper, Whisper Transcription, Vibe Dictate. Mac, Mac, Mac. If you scroll down far enough you'll find a passing mention of Dragon (expensive, not for developers) and Windows Speech Recognition (bad).
@@ -50,13 +52,27 @@ $8.49/month (~$102/year). Cloud-based. Has a Mac app and web interface. I couldn
 
 One-time purchase (~$30). Offline dictation for Windows. Uses older speech models, not Whisper. Accuracy was noticeably worse than any Whisper-based tool. No developer features. Felt like it hadn't been updated in a while.
 
+## The comparison at a glance
+
+| Tool | Price | Local? | Push-to-talk | Dev vocabulary | Reformatter |
+|---|---|---|---|---|---|
+| **Invoke** | $49 once | Yes (GPU) | Yes | Whisper + custom vocab | Yes, project-aware |
+| Wispr Flow | $12/mo | No (cloud) | Yes | Good | Basic cleanup |
+| Dragon Pro | $699 once | Yes | Configurable | Weak for code | No |
+| Win+H Voice Typing | Free | No (cloud) | No | Weak | No |
+| Voicy | $8.49/mo | No (cloud) | Yes | Good | Basic |
+| JesType | ~$30 once | Yes (CPU) | Yes | Weak | No |
+| Talon Voice | Free | Yes | Command-driven | Via grammar | No |
+
+(Talon is a different animal, full voice control rather than dictation. [Compared it separately](/learn/talon-voice-vs-invoke/).)
+
 {% include cta.html %}
 
 ## What actually matters for developer dictation on Windows
 
 After looking at all of these, here's what I think matters for developer dictation on Windows.
 
-If you have a modern NVIDIA card (and most Windows devs do), you should be running Whisper locally on it. Cloud transcription adds latency you don't need, costs money every month, and sends your audio to someone else's server. Your GPU is sitting right there.
+If you have a modern NVIDIA card (and most Windows devs do), you should be running Whisper locally on it. Cloud transcription adds latency you don't need, costs money every month, and sends your audio to someone else's server. Your GPU is sitting right there. The full argument is in [why local GPU beats cloud for coding dictation](/learn/local-voice-to-text-coding/), and the [no-subscription roundup](/learn/voice-to-text-no-subscription/) runs the multi-year cost math.
 
 Technical vocabulary matters too. Can it handle "FastAPI," "JWT," "WebSocket," "PostgreSQL"? Most general dictation tools can't. Whisper is decent at this out of the box, and custom vocabulary makes it better.
 

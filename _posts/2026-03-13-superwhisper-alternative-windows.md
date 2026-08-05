@@ -8,6 +8,8 @@ excerpt: "SuperWhisper is Mac-first with a limited Windows version. If you want 
 og_image: og-image.png
 ---
 
+> **TL;DR:** SuperWhisper is a good Mac app with a limited Windows port. If you're on Windows and want the same thing done natively, that's [Invoke](/download/): local Whisper on your NVIDIA GPU, push-to-talk, auto-paste, $49 once. The modes concept maps over too, with reformatting that reads your actual project instead of a generic prompt.
+
 ## SuperWhisper is a good Mac app
 
 I want to be upfront about that. SuperWhisper runs Whisper locally, has solid transcription quality, and the lifetime pricing option means you're not locked into a subscription. If I were a Mac-only developer, I'd seriously consider it.
@@ -46,7 +48,18 @@ SuperWhisper's monthly plan is $8.49. That's $102/year. Their lifetime option is
 
 Invoke is $49 once with a year of updates, or $79 for lifetime updates. Even the lifetime tier costs less than SuperWhisper's lifetime option.
 
-I'm biased here, obviously. But the math is the math.
+I'm biased here, obviously. But the math is the math. If pricing is your main criterion, I broke down every [no-subscription dictation option](/learn/voice-to-text-no-subscription/) separately.
+
+## Switching from SuperWhisper: what maps to what
+
+If you've been using SuperWhisper on a Mac and just moved to (or back to) a Windows machine, here's the translation table:
+
+- **Push-to-talk hotkey** → same concept. Bind Mouse5 or a key combo, hold to record, release to transcribe.
+- **Custom modes** → prompt modes. Invoke ships modes for Claude Code, Cursor, Windsurf, Copilot, and Codex, plus commit-message and PR-description modes. The difference is the reformatter also reads your `CLAUDE.md`, `package.json`, and git history, so the output references your real codebase instead of applying a generic text-processing prompt.
+- **Model picker** → same idea, Whisper model sizes trade speed for accuracy. On an NVIDIA card the big models are still sub-second.
+- **Local-only guarantee** → same. Audio never leaves the machine. The optional reformatter sends text (never audio) to whichever LLM you configure, or point it at Ollama and keep the whole pipeline local.
+
+Settings live in a plain config, history is on disk, and the [7-day trial](/download/) is full-featured, so you can verify the whole workflow transfers before paying.
 
 ## When SuperWhisper is the better choice
 
@@ -54,6 +67,8 @@ If you're on a Mac with Apple Silicon and you don't need reformatting, SuperWhis
 
 If you're on Windows, or you want your dictation reformatted into actual prompts with project context, that's what Invoke does.
 
+And if you're comparing the broader field rather than these two specifically, I keep a full roundup of [every way to run Whisper on Windows](/learn/whisper-desktop-app-windows/), including the free file-transcription tools.
+
 ## Try it
 
-7-day free trial. [Download here](/download/).
+7-day free trial, all features, no credit card. [Download here](/download/).

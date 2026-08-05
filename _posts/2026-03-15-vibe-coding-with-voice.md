@@ -8,6 +8,8 @@ excerpt: "Everyone talks about 150 WPM vs 40 WPM. Speed isn't the real win. The 
 og_image: og-image.png
 ---
 
+> **TL;DR:** The 150-WPM-vs-40-WPM speed argument misses the point. Spoken prompts are *better* prompts: when you talk, you don't self-edit for brevity, so you include the edge cases, file names, and constraints you'd have trimmed while typing. A reformatter then strips the filler and structures it. Faster is the bonus; more detailed is the win.
+
 ## The speed argument is boring
 
 You've heard it. "You speak at 150 words per minute and type at 40." Cool. Math checks out. Voice is faster. Article over.
@@ -64,7 +66,7 @@ You could use raw Whisper output and paste it directly. I've done it. It works o
 
 ## It works in every AI tool
 
-I use this in Claude Code most of the time. The rest is Cursor, Copilot in VS Code, and ChatGPT for non-coding stuff. Invoke pastes into whatever text field has focus. It's not an IDE plugin, it's a system-level tool.
+I use this in Claude Code most of the time ([that setup here](/learn/voice-to-text-claude-code/)). The rest is [Cursor](/learn/voice-dictation-cursor-ai/), Copilot in VS Code, and ChatGPT for non-coding stuff. Invoke pastes into whatever text field has focus. It's not an IDE plugin, it's a system-level tool.
 
 I've also started using it for commit messages and PR descriptions. Invoke has prompt modes for those. I hold the hotkey, describe what I changed, and it formats a conventional commit message or a PR with summary and test plan. Faster than writing them by hand and the output is more detailed.
 
@@ -72,4 +74,4 @@ I've also started using it for commit messages and PR descriptions. Invoke has p
 
 If you already use AI coding tools and you're still typing every prompt, try speaking a few. You don't need Invoke to test the concept. Hold down your phone and dictate into ChatGPT. Notice how much more context you include when you don't have to type it.
 
-If you want the full workflow, push-to-talk, local Whisper, auto-paste, and reformatting, [Invoke is $49 with a 7-day free trial](/download/).
+If you want the full workflow, push-to-talk, local Whisper, auto-paste, and reformatting, [Invoke is $49 with a 7-day free trial](/download/). The day-to-day version of all this is in [how I dictate code all day](/learn/how-i-dictate-code-all-day/).

@@ -8,6 +8,8 @@ excerpt: "Talon is a full voice-controlled coding environment. Invoke is push-to
 og_image: og-image.png
 ---
 
+> **TL;DR:** Talon is a free, full voice-control system: navigate, select, edit, and write code entirely by voice, after weeks of learning its command grammar. Invoke is push-to-talk dictation: hold a key, talk normally, get a clean prompt at your cursor, five-minute setup. If typing hurts, learn Talon. If typing prompts is just slow, [Invoke](/download/). Some people run both.
+
 ## Talon and Invoke aren't really competitors
 
 I see them compared sometimes, but they're solving different problems. Talon is a voice control system. You use it to navigate your editor, select text, run commands, write code by voice. It replaces your keyboard and mouse entirely if you want it to.
@@ -42,17 +44,23 @@ Invoke takes about five minutes to set up. Download, pick a hotkey, start talkin
 
 {% include cta.html %}
 
+## The AI-tools shift changed this comparison
+
+Talon was designed in a world where coding by voice meant *producing code* by voice, which is why it needs a precise command grammar: "camel case get user token" has to come out exactly right. That world is fading. In 2026 most of what a developer says to a computer isn't code, it's *intent* aimed at Claude Code or Cursor, and intent is plain English. You don't need a grammar to say "add retry logic to the payment webhook and back off exponentially."
+
+That's the niche Invoke sits in. The AI tool writes the syntax; you just need your sentences to arrive fast and clean. Talon still owns the "replace the keyboard entirely" problem. But if your keyboard use has already collapsed into prompt-writing, dictation covers most of the day. My [voice-to-Claude Code setup](/learn/voice-to-text-claude-code/) shows what that looks like in practice.
+
 ## You might want both
 
-I could see developers using Talon for editor navigation and code editing, then switching to Invoke when they need to dictate a long prompt into an AI tool. Talon's dictation mode works, but it doesn't have project-aware reformatting. Invoke doesn't navigate your editor, but it turns messy speech into clean prompts.
+Real split I'd recommend: Talon for editor navigation, text selection, and command execution, then Invoke's hotkey when it's time to dictate a long prompt into an AI tool. Talon's dictation mode works, but it doesn't have project-aware reformatting. Invoke doesn't navigate your editor, but it turns messy speech into clean prompts.
 
-They're complementary more than they're competitive.
+They're complementary more than they're competitive, and since Talon is free and Invoke's [trial is 7 days](/download/), trying the combination costs nothing.
 
 ## When Talon is the better choice
 
-If you need full voice control of your computer, not just dictation but navigation, selection, and commands, Talon is the only serious option. It's especially valuable for developers with RSI or other physical constraints.
+If you need full voice control of your computer, not just dictation but navigation, selection, and commands, Talon is the only serious option. For developers with RSI, carpal tunnel, or other conditions that make sustained typing painful, it's not a productivity tool, it's what keeps you working, and the investment in learning it is absolutely worth making. The community around it (the Talon Slack, the shared command sets) is one of the best parts.
 
-If you just want to talk prompts into AI tools faster than typing, Invoke is simpler and faster to get started with.
+If you just want to talk prompts into AI tools faster than typing, Invoke is simpler and faster to get started with. And if you're surveying the whole field before deciding, here's [every dictation option for Windows developers](/learn/best-voice-dictation-windows-developers/) compared.
 
 ## Try Invoke
 

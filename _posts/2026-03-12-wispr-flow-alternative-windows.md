@@ -8,6 +8,8 @@ excerpt: "Wispr Flow is great, if you're on Mac, want a subscription, and don't 
 og_image: og-wispr-flow-alternative.png
 ---
 
+> **TL;DR:** Wispr Flow is a solid dictation app if you're on a Mac and fine with cloud transcription at $12/month forever. The Windows-native alternative is [Invoke](/download/): the same push-to-talk feel, but transcription runs locally on your NVIDIA GPU (faster, private, works offline) and it's $49 once. Plus a project-aware reformatter Wispr doesn't have.
+
 ## Wispr Flow is good
 
 Let me start there. Wispr Flow is a solid dictation tool and it's popular for a reason. Good transcription, clean Mac integration, active development.
@@ -50,7 +52,18 @@ Developer dictation is different. I send dozens or hundreds of prompts a day. Ev
 
 There's also the privacy angle. You're dictating variable names, API endpoints, internal architecture. With cloud transcription, all of that goes to someone else's server. Local processing means your audio never leaves your machine.
 
-And it needs to work offline. VPNs, planes, coffee shops with bad wifi. Local Whisper doesn't care about your internet connection. Voice input is like a keyboard. You shouldn't have to rent it.
+And it needs to work offline. VPNs, planes, coffee shops with bad wifi. Local Whisper doesn't care about your internet connection. Voice input is like a keyboard. You shouldn't have to rent it. The full local-vs-cloud argument, latency numbers included, is in [why GPU beats cloud for coding dictation](/learn/local-voice-to-text-coding/).
+
+## Switching from Wispr Flow: what changes
+
+If you've been on Wispr and the subscription or the cloud finally got to you, the transition is small:
+
+- **The interaction is identical.** Hold a key, talk, release, text appears at your cursor. Muscle memory transfers on day one.
+- **Latency drops.** No network round-trip means the text lands as you release the key instead of a beat later. On an NVIDIA card it's sub-second every time, VPN or no VPN.
+- **The "AI edits" concept gets deeper.** Wispr cleans up grammar generically. Invoke's reformatter reads your `CLAUDE.md`, `package.json`, and git history, so dictated prompts come out referencing your actual stack and files.
+- **The bill stops.** $49 once (or $79 with lifetime updates) instead of $144 every year. Five months in, you're ahead, permanently.
+
+The honest trade: Wispr's cloud does the compute, so it runs fine on a potato. Invoke wants an NVIDIA GPU for the sub-second experience (CPU mode works, just slower). Most Windows devs already have the card.
 
 ## The reformatter is what actually matters
 
@@ -63,5 +76,7 @@ Invoke's AI reformatter reads your project context, your stack, recent files, an
 ## Try it
 
 Invoke is $49 once. No subscription. Free 7-day trial. Windows now, macOS in development.
+
+Related comparisons if you're still shopping: [Willow](/learn/willow-voice-alternative-windows/) has the same cloud-and-subscription trade as Wispr, and [the no-subscription roundup](/learn/voice-to-text-no-subscription/) covers every one-time-price option including the free ones.
 
 [Download Invoke](/download/)
