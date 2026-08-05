@@ -38,7 +38,7 @@ This is where everyone loses twenty minutes. Ctrl+V pastes images in some termin
 | Windows Terminal | Fails, terminal grabs Ctrl+V as text paste | File path or drag-and-drop |
 | WSL2 | Fails silently | Alt+V on recent versions, or file path |
 | tmux | Flaky without extended-keys config | File path |
-| SSH session | Clipboard doesn't cross the wire | File path on the remote machine |
+| SSH session | Clipboard doesn't cross the wire | [File path on the remote machine](/learn/claude-code-paste-image-ssh/) |
 
 The Windows Terminal case is the one I hit personally. The terminal intercepts Ctrl+V and treats it as a text paste before Claude Code ever sees the keystroke. Your clipboard has a perfectly good screenshot on it and nothing happens.
 
@@ -64,7 +64,7 @@ I wrote up the full workflow in [how to paste screenshots into Claude Code from 
 
 ## Quick answers
 
-**Can Claude Code see images at all?** Yes. Screenshots, diagrams, mockups, photos of a whiteboard. It reads them fine, and it's one of the most useful things about it.
+**Can Claude Code see images at all?** Yes. Screenshots, diagrams, mockups, photos of a whiteboard. It reads them fine, and it's one of the most useful things about it. Full rundown of what it can and can't do: [Can Claude Code see images?](/learn/can-claude-code-see-images/)
 
 **Why does Ctrl+V do nothing?** Your terminal is eating the keystroke or the clipboard image can't cross into your environment. See the table above, or use a file path.
 
@@ -74,4 +74,4 @@ I wrote up the full workflow in [how to paste screenshots into Claude Code from 
 
 ## Try the fast version
 
-[Invoke](/download/) is my dictation app for developers. Local Whisper transcription on your GPU, push-to-talk, and the screenshot-to-path hotkey that makes image attachment a single keypress. $49 once, free 7-day trial, no credit card.
+[Invoke](/download/) is my [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/). Local Whisper transcription on your GPU, push-to-talk, and the screenshot-to-path hotkey that makes image attachment a single keypress. $49 once, free 7-day trial, no credit card.

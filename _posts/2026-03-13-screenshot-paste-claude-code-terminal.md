@@ -87,6 +87,6 @@ Voice plus a screenshot in two hotkey presses. I use this workflow constantly no
 
 ## Not just dictation anymore
 
-Invoke started as a voice-to-text tool. Screenshot-to-path was the second thing I added because I kept hitting the same wall. I'd snip a bug, then waste 30 seconds saving and typing a file path. Now it's one button.
+Invoke started as a [voice-to-text tool](/learn/whisper-desktop-app-windows/). Screenshot-to-path was the second thing I added because I kept hitting the same wall. I'd snip a bug, then waste 30 seconds saving and typing a file path. Now it's one button.
 
 $49 once. [Free 7-day trial](/download/).

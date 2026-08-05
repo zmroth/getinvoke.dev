@@ -54,7 +54,7 @@ Stop pasting the image. Claude Code reads image files straight off disk, so hand
 Look at /home/zach/screenshots/bug.png and tell me why the button is misaligned
 ```
 
-No terminal keybinding to fight, no clipboard boundary to cross, no format to decode. Works in WSL, over SSH, inside tmux, everywhere Ctrl+V lets you down.
+No terminal keybinding to fight, no clipboard boundary to cross, no format to decode. Works in WSL, [over SSH](/learn/claude-code-paste-image-ssh/), inside tmux, everywhere Ctrl+V lets you down.
 
 The catch is the manual work: save the snip, find it, type the path. I got tired of doing that dozens of times a day, so [Invoke](/download/) does it in one hotkey. Snip with Win+Shift+S, press your image key, and the file path lands at your cursor in Claude Code. You never touch Ctrl+V again.
 
@@ -73,4 +73,4 @@ If plain text won't paste either, check these:
 
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a dictation app for developers that also solves the paste problem for good. Snip, one hotkey, path in place. Then hold a key and speak your prompt: describe the bug out loud, release, and it lands in Claude Code. $49 once. [Free 7-day trial](/download/).
+[Invoke](/download/) is a [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/) that also solves the paste problem for good. Snip, one hotkey, path in place. Then hold a key and speak your prompt: describe the bug out loud, release, and it lands in Claude Code. $49 once. [Free 7-day trial](/download/).

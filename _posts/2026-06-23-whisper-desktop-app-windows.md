@@ -1,28 +1,58 @@
 ---
 title: "The Best Whisper Desktop App for Windows (2026)"
-date: 2026-06-23
+date: 2026-08-05
 author: Zach Roth
 topic: whisper
 layout: post
-excerpt: "OpenAI's Whisper is the best open speech-to-text model, but it ships as code, not an app. Here are the real ways to run Whisper on Windows, and the one I use every day."
+excerpt: "Whisper ships as code, not an app, so 'Whisper for Windows' means seven different tools depending on what you're doing. Here is every real option: const-me's WhisperDesktop, Whisper-Standalone-Win, whisper.cpp, Buzz, and the dictation apps."
 og_image: og-image.png
 ---
+
+> **TL;DR:** "Whisper desktop app" means two different things. If you're transcribing *files* (recordings, podcasts, subtitles), grab **Buzz** for a free GUI or **Whisper-Standalone-Win** for the fastest CLI. If you want *live dictation* (hold a key, talk, text appears at your cursor), the Windows options are thin: that's what [Invoke](/download/) is. Everything below is local and offline; the difference is packaging.
 
 ## Whisper is a model, not an app
 
 Whisper is OpenAI's open speech-to-text model, and it's genuinely good, better than most cloud dictation services, and it runs entirely offline. The problem is that "Whisper" ships as a Python library and a set of model weights. There's no install button. If you search for a "Whisper desktop app for Windows," you're really asking: *who wrapped this thing in something I can actually use?*
 
-Here are the honest options.
+Quite a few people, it turns out. The catch is that they built very different wrappers for very different jobs.
 
-## Option 1: Run it yourself
+## First decide which job you're doing
 
-If you're comfortable in a terminal, you can run Whisper directly. [`faster-whisper`](https://github.com/SYSTRAN/faster-whisper) and [`whisper.cpp`](https://github.com/ggerganov/whisper.cpp) are both excellent and free. You pip-install, point them at an audio file, and get a transcript.
+**Transcribing files.** You have audio (a meeting recording, a podcast, a video that needs subtitles) and want text out. Batch-friendly, latency doesn't matter.
 
-The catch is that this gives you *transcription*, not *dictation*. There's no hotkey, no live recording, no pasting into the app you're working in. You're transcribing files, not talking to your computer. For a one-off, it's perfect. For an all-day workflow, you'd be building the app around it yourself, which is exactly what I ended up doing.
+**Live dictation.** You want to hold a key, speak, and have the words land where your cursor is, in your editor, your terminal, a Claude Code prompt. Latency is everything and the transcription is only half the job; the hotkey and auto-paste are the other half.
 
-## Option 2: A desktop app that wraps it
+Most "Whisper for Windows" tools do the first job. Very few do the second.
 
-This is what most people actually want: hold a key, talk, and have the text appear where your cursor is. A few apps do this, but the Windows landscape is thin.
+## Every real option
+
+| Tool | Job | Interface | GPU | Price | Status |
+|---|---|---|---|---|---|
+| **Buzz** | Files | GUI | Partial | Free (OSS) | Active |
+| **Whisper-Standalone-Win** | Files | CLI | NVIDIA CUDA | Free (OSS) | Active |
+| **whisper.cpp** | Files | CLI | Yes (Vulkan/CUDA) | Free (OSS) | Active |
+| **WhisperDesktop (const-me)** | Files | GUI | Any (DirectCompute) | Free (OSS) | Stalled |
+| **Subtitle Edit** | Subtitles | GUI | Via backend | Free (OSS) | Active |
+| **faster-whisper** | Files (library) | Python | NVIDIA CUDA | Free (OSS) | Active |
+| **Invoke** | Live dictation | Desktop app | NVIDIA CUDA + CPU | $49 once | Active |
+
+## The file-transcription tools
+
+**Buzz** is the "just give me a GUI" answer. Open source, drag a file in, pick a model, get text or subtitles out. It can also record from a microphone. If you transcribe occasionally and don't want to touch a terminal, start here.
+
+**Whisper-Standalone-Win** (Purfview's builds) is faster-whisper compiled into standalone Windows executables, no Python environment needed. It's the workhorse of the subtitle community: point it at a folder of video files and let CUDA chew through them. CLI only, and that's the point.
+
+**whisper.cpp** is the famous C++ port. Prebuilt Windows binaries exist, it runs on almost anything, and it's the most portable of the bunch. You'll be typing commands and managing model files yourself. I compared it against faster-whisper in detail [here](/learn/whisper-cpp-vs-faster-whisper/).
+
+**WhisperDesktop (const-me)** deserves its reputation: a native Windows GUI using DirectCompute, which means GPU acceleration on AMD and Intel cards, not just NVIDIA. The catch is that development went quiet years ago, so it's stuck with older GGML models. Still fine for casual file transcription on a non-NVIDIA machine; not where I'd start today.
+
+**Subtitle Edit** isn't a Whisper app so much as a subtitle editor that can call Whisper for you. If subtitles are the end product, it wraps generation, timing, and editing in one place.
+
+**faster-whisper** is the Python library underneath several of the above (and underneath Invoke). If you're comfortable with pip and want to script your own pipeline, [here's how to run Whisper locally on Windows](/learn/run-whisper-locally-windows/).
+
+## The live-dictation apps
+
+This is the thin part of the Windows landscape. Hold-to-talk, instant transcription, auto-paste at the cursor:
 
 | App | Local? | Platform | Price | Built for devs? |
 |---|---|---|---|---|
@@ -32,7 +62,7 @@ This is what most people actually want: hold a key, talk, and have the text appe
 | Talon Voice | Yes | All | Free (Patreon) | Power users |
 | Cloud dictation apps | No | Mac/Win | Subscription | No |
 
-Most of the polished local-Whisper apps are Mac-first. On Windows, you're choosing between Mac apps with a half-finished Windows port, or power-user tools like Talon that have a steep learning curve. (I compared [Talon vs Invoke](/learn/talon-voice-vs-invoke/) and the [SuperWhisper Windows situation](/learn/superwhisper-alternative-windows/) separately.)
+Most of the polished local-Whisper dictation apps are Mac-first. On Windows, you're choosing between Mac apps with a half-finished Windows port, or power-user tools like Talon that have a steep learning curve. (I compared [Talon vs Invoke](/learn/talon-voice-vs-invoke/) and the [SuperWhisper Windows situation](/learn/superwhisper-alternative-windows/) separately.)
 
 {% include cta.html %}
 
@@ -44,10 +74,10 @@ On top of transcription it can reformat what you said into a clean prompt using 
 
 ## GPU matters more than you think
 
-This is the thing people miss. Whisper's accuracy is the same on CPU and GPU, but the *speed* isn't close. On CPU, a few seconds of speech takes a few seconds to transcribe, and that lag breaks the flow. On an NVIDIA GPU with CUDA, it's effectively instant.
+This is the thing people miss. Whisper's accuracy is the same on CPU and GPU, but the *speed* isn't close. On CPU, a few seconds of speech takes a few seconds to transcribe, and that lag breaks the flow. For file transcription, who cares, let it run. For dictation, it's the difference between a tool you use and a tool you uninstall.
 
 Invoke ships the CUDA runtime bundled, so if you have an NVIDIA card it just uses it, with no separate CUDA install. No GPU? It falls back to CPU and still works, just slower. More on the local-GPU setup in [local voice to text for coding](/learn/local-voice-to-text-coding/).
 
 ## Try it
 
-If you want Whisper on Windows without building the app yourself: 7-day free trial, no credit card. [Download here](/download/).
+If the job is transcribing files, grab Buzz or Whisper-Standalone-Win, they're free and good. If the job is talking to your computer all day: 7-day free trial, no credit card. [Download Invoke here](/download/).

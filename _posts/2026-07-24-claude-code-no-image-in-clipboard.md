@@ -14,6 +14,21 @@ og_image: og-image.png
 
 You snip a screenshot. You can paste it into Slack, into a Google Doc, into anything. Then you paste it into Claude Code and it says no image found in clipboard. The image is obviously in the clipboard. You just used it.
 
+The exact wording varies by version and platform. You'll see the short form:
+
+```
+No image found in clipboard
+```
+
+or the long one:
+
+```
+Failed to paste image: No image on clipboard: The clipboard contents were
+not available in the requested format or the clipboard is empty.
+```
+
+Same failure, same fixes.
+
 The error is technically telling the truth, though. Claude Code isn't lying, it's looking somewhere else. There are several clipboards in play on a modern dev machine (Windows has one, WSL has another, tmux keeps its own, a remote SSH box has none of yours), and the image is sitting in a clipboard Claude Code can't reach, or in a format it can't decode. Which fix you need depends on which wall you hit.
 
 ## Fix 1: On WSL, update and press Alt+V
@@ -65,10 +80,10 @@ The catch is speed. Saving a snip, finding where it saved, and typing the path t
 Two more things worth checking:
 
 - **Image too big.** Claude Code's limit is 5 MB per image. A huge PNG of a 4K desktop can blow past that. Crop to the relevant part, which gets you a better answer anyway.
-- **You're in tmux or SSH.** Clipboard forwarding through tmux needs extra config, and a remote machine can't see your local clipboard at all. File path on the machine where Claude Code runs. That's the move.
+- **You're in tmux or SSH.** Clipboard forwarding through tmux needs extra config, and a remote machine can't see your local clipboard at all. File path on the machine where Claude Code runs. That's the move, and [here's the full SSH workflow](/learn/claude-code-paste-image-ssh/).
 
 For the full picture of every way to get an image in, including drag-and-drop and the per-terminal support table, see [how to attach images in Claude Code](/learn/claude-code-attach-image/).
 
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a dictation app for developers that also fixes this. Snip, one hotkey, path in terminal. Add voice on top: hold a key, say what's wrong with what you snipped, release, and the whole prompt lands in Claude Code. $49 once. [Free 7-day trial](/download/).
+[Invoke](/download/) is a [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/) that also fixes this. Snip, one hotkey, path in terminal. Add voice on top: hold a key, say what's wrong with what you snipped, release, and the whole prompt lands in Claude Code. $49 once. [Free 7-day trial](/download/).
