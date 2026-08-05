@@ -110,7 +110,7 @@ The site can be screenshotted via headless Chrome with CDP on port 18800 for ver
 | `purchase` | transaction_id, product, value, currency, items[] | /thank-you/ page load (from `?p=` + `&o=`), deduped via localStorage |
 
 - **Location values in use:** `home_nav`, `home_hero`, `home_pricing`, `home_pricing_trial`, `home_bottom`, `dl_hero`, `dl_steps`, `dl_buy`, `dl_expired_strip`, `post_end`, `post_inline`, `post_inline_screenshot`, `listing_bottom`, `faq_bottom`, `nav`, `footer`, `body`
-- **GA4 admin state:** key events + custom dimensions (location/variant/product/dest) + `lemonsqueezy.com` unwanted-referral must be configured in the GA4 UI (owner task, not code)
+- **GA4 admin state:** key events, custom dimensions (location/variant/product/dest), and the `lemonsqueezy.com` unwanted-referral were configured in the GA4 UI by Zach on 2026-08-05. If events look wrong, suspect the site code first, not missing admin config.
 - **Ad-blocker caveat:** this audience runs uBlock — GA is a floor. Ground truth = GitHub asset download counts + LemonSqueezy orders
 
 ## Payment / Checkout
@@ -124,7 +124,7 @@ The site can be screenshotted via headless Chrome with CDP on port 18800 for ver
   - Invoke+: `https://getinvoke.lemonsqueezy.com/checkout/buy/cc4c5a99-b4fa-4a22-bb3d-35c64249b12f`
   - NOTE: App (`~/invoke` license.py) must accept product IDs 1152282 & 1152277 or live licenses won't activate.
 - **store.getinvoke.dev CNAME:** never went live — site still uses `getinvoke.lemonsqueezy.com` URLs. If it's ever swapped, update the checkout hrefs AND the href-inference string in `ga4-consent-head.html`.
-- **Thank-you redirects:** each LS product redirects to `https://getinvoke.dev/thank-you/?p=invoke` / `?p=invoke_plus` (optionally `&o=[order_id]`) — that's how the purchase event knows product + value. Configured in the LS dashboard per product.
+- **Thank-you redirects:** each LS product redirects to `https://getinvoke.dev/thank-you/?p=invoke` / `?p=invoke_plus` (optionally `&o=[order_id]`) — that's how the purchase event knows product + value. Configured in the LS dashboard per product (done 2026-08-05, via each product's Confirmation modal → Button link).
 - **Flow:** Buy → LS checkout → pays → redirect to /thank-you/?p=… (purchase event) → license key in email → paste key into the app they already installed (trial users) or download first
 
 ## Blog / Content (Jekyll)
