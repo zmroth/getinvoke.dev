@@ -44,6 +44,8 @@ The Windows Terminal case is the one I hit personally. The terminal intercepts C
 
 WSL is worse: the image crosses from Windows as a BMP encoding Claude Code couldn't read for a long time. A 2026 update added Alt+V as a dedicated workaround, so if you're on WSL, run `claude update` first and try Alt+V. If you're seeing a "no image found in clipboard" message instead of silence, that's a different failure with its own set of fixes: [here's the full breakdown](/learn/claude-code-no-image-in-clipboard/).
 
+The same walls exist in every terminal agent, by the way, with tool-specific escape hatches: [Codex CLI](/learn/codex-cli-attach-image/) has a first-class `-i` flag, [Gemini CLI](/learn/gemini-cli-paste-image/) auto-saves pastes to a folder, and [Cursor CLI](/learn/cursor-cli-paste-image/) leans on paths like everything else.
+
 {% include cta.html variant="screenshot" %}
 
 ## Formats and limits

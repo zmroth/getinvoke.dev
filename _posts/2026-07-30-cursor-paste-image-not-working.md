@@ -15,7 +15,7 @@ og_image: og-image.png
 People say "Cursor paste image not working" for two completely different situations, and they have different fixes. Sort out which one you're in first.
 
 1. **The chat pane** (Cmd+L or Ctrl+L). This is Cursor's AI sidebar. It does accept images. When paste fails here, it's a clipboard format problem.
-2. **The integrated terminal.** If you're running an agent CLI inside Cursor's terminal and trying to paste a screenshot into it, that's a terminal limitation, not a Cursor bug, and no keybinding fixes it.
+2. **The integrated terminal.** If you're running an agent CLI inside Cursor's terminal and trying to paste a screenshot into it, that's a terminal limitation, not a Cursor bug, and no keybinding fixes it. (Using Cursor's own terminal agent? [Cursor CLI has its own image guide](/learn/cursor-cli-paste-image/).)
 
 ## Fix 1: You copied a file, not pixels
 
