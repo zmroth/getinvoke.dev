@@ -6,20 +6,20 @@ layout: null
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Download for Windows | Invoke</title>
+<title>Download for Windows &amp; Mac | Invoke</title>
 
 {% include ga4-consent-head.html %}
-<meta name="description" content="Download Invoke for Windows. Local GPU voice-to-text for developers. Free 7-day trial, no credit card.">
+<meta name="description" content="Download Invoke for Windows or macOS (Apple Silicon). Local GPU voice-to-text for developers. Free 7-day trial, no credit card.">
 <link rel="canonical" href="https://getinvoke.dev/download/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://getinvoke.dev/download/">
-<meta property="og:title" content="Download Invoke for Windows">
-<meta property="og:description" content="Local GPU voice-to-text for developers. Download the .exe installer. Free 7-day trial, $49 once after that.">
+<meta property="og:title" content="Download Invoke for Windows &amp; Mac">
+<meta property="og:description" content="Local GPU voice-to-text for developers. Windows installer + macOS app (Apple Silicon). Free 7-day trial, $49 once after that.">
 <meta property="og:image" content="https://getinvoke.dev/og-download.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Download Invoke for Windows">
-<meta name="twitter:description" content="Hold a key, speak, release. Download the .exe installer. Free for 7 days, no credit card.">
+<meta name="twitter:title" content="Download Invoke for Windows &amp; Mac">
+<meta name="twitter:description" content="Hold a key, speak, release. Windows installer + macOS app. Free for 7 days, no credit card.">
 <meta name="twitter:image" content="https://getinvoke.dev/og-download.png">
 
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -136,7 +136,7 @@ nav .container {
 
 .platform-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 16px;
   margin-top: 8px;
 }
@@ -631,10 +631,25 @@ footer .container {
         </div>
       </div>
 
+      <!-- macOS -->
+      <div class="platform-card" id="card-mac">
+        <div class="platform-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+          </svg>
+        </div>
+        <div class="platform-name">macOS</div>
+        <div class="platform-version">Apple Silicon (M1 or newer)</div>
+        <a href="https://github.com/zmroth/invoke-releases/releases/download/v0.10.5/invoke-0.10.5-macos.dmg" class="platform-btn" id="dl-btn-mac" data-loc="dl_hero" data-variant="primary">Download .dmg</a>
+        <div class="platform-meta">
+          <span>arm64</span> <span id="dl-size-mac">~200 MB</span> <span>M-series GPU (MLX)</span>
+        </div>
+      </div>
+
     </div>
 
     <p class="dl-note">7-day free trial with all features. No license key needed to start.</p>
-    <p style="margin-top:12px;font-size:11px;color:var(--text-muted);font-weight:300;">Windows 10/11 (64-bit) &middot; NVIDIA GPU recommended for fastest transcription</p>
+    <p style="margin-top:12px;font-size:11px;color:var(--text-muted);font-weight:300;">Windows 10/11 (64-bit) &middot; macOS on Apple Silicon &middot; GPU-accelerated transcription on both</p>
   </div>
 
   <!-- Buy -->
@@ -663,6 +678,7 @@ footer .container {
   <div class="dl-section">
     <h2 class="dl-section-title">Getting started</h2>
 
+    <h3 class="dl-section-title" style="margin-top:16px;font-size:13px;color:var(--text-secondary);">Windows</h3>
     <ol class="steps-list">
       <li>Download the <code>.exe</code> from <a href="https://github.com/zmroth/invoke-releases/releases/latest" data-loc="dl_steps">GitHub Releases</a></li>
       <li>Run the installer. Windows may show a SmartScreen warning &mdash; click "More info" then "Run anyway."</li>
@@ -670,11 +686,19 @@ footer .container {
       <li>Hold your hotkey, speak, release. Free for 7 days.</li>
     </ol>
 
+    <h3 class="dl-section-title" style="margin-top:24px;font-size:13px;color:var(--text-secondary);">macOS (Apple Silicon)</h3>
+    <ol class="steps-list">
+      <li>Download the <code>.dmg</code>, open it, and drag <strong>Invoke</strong> into Applications.</li>
+      <li>Launch Invoke &mdash; it's signed and notarized by Apple, so it opens without warnings. Look for the icon in your menu bar.</li>
+      <li>Grant Accessibility and Microphone access when macOS asks &mdash; hotkeys and recording need them.</li>
+      <li>Follow the setup wizard, then hold <code>Ctrl+Shift+D</code>, speak, release. Free for 7 days.</li>
+    </ol>
+
     <h3 class="dl-section-title" style="margin-top:32px;font-size:13px;color:var(--text-secondary);">System requirements</h3>
     <ul class="req-list" style="margin-top:12px;">
-      <li><span class="req-label">OS</span><span class="req-value">Windows 10/11 (64-bit)</span></li>
+      <li><span class="req-label">Windows</span><span class="req-value">Windows 10/11 (64-bit) &middot; NVIDIA CUDA 12.x recommended, not required</span></li>
+      <li><span class="req-label">macOS</span><span class="req-value">Apple Silicon (M1 or newer) &middot; GPU transcription via MLX</span></li>
       <li><span class="req-label">RAM</span><span class="req-value">4 GB+</span></li>
-      <li><span class="req-label">GPU</span><span class="req-value">NVIDIA CUDA 12.x (recommended, not required)</span></li>
       <li><span class="req-label">Disk</span><span class="req-value">~3 GB (app + speech model)</span></li>
       <li><span class="req-label">Microphone</span><span class="req-value">Any input device</span></li>
     </ul>
@@ -713,13 +737,14 @@ function copyCommand(btn, text) {
   });
 }
 
-// Highlight Windows card
+// Highlight the visitor's platform card
 (function() {
-  var cardWin = document.getElementById('card-windows');
-  if (cardWin) cardWin.classList.add('detected');
+  var isMac = /Mac/i.test(navigator.platform || navigator.userAgent);
+  var card = document.getElementById(isMac ? 'card-mac' : 'card-windows');
+  if (card) card.classList.add('detected');
 })();
 
-// Auto-update version + .exe size from the latest GitHub release.
+// Auto-update version, sizes, and the dmg link from the latest GitHub release.
 // Static values above are the fallback if the API is unreachable.
 (function() {
   fetch('https://api.github.com/repos/zmroth/invoke-releases/releases/latest')
@@ -731,6 +756,11 @@ function copyCommand(btn, text) {
       var exe = (rel.assets || []).filter(function(a) { return /\.exe$/i.test(a.name); })[0];
       var sEl = document.getElementById('dl-size');
       if (sEl && exe && exe.size) sEl.textContent = '~' + Math.round(exe.size / 1048576) + ' MB';
+      var dmg = (rel.assets || []).filter(function(a) { return /\.dmg$/i.test(a.name); })[0];
+      var sMac = document.getElementById('dl-size-mac');
+      if (sMac && dmg && dmg.size) sMac.textContent = '~' + Math.round(dmg.size / 1048576) + ' MB';
+      var btnMac = document.getElementById('dl-btn-mac');
+      if (btnMac && dmg && dmg.browser_download_url) btnMac.href = dmg.browser_download_url;
     })
     .catch(function() {});
 })();

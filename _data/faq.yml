@@ -52,8 +52,9 @@
 
 - q: "What are the system requirements?"
   a: >-
-    For the Windows installer: Windows 10/11 (64-bit), 4 GB RAM, and a microphone. An NVIDIA
-    GPU with CUDA 12.x is recommended but not required — CPU mode works out of the box.
+    Windows: Windows 10/11 (64-bit), 4 GB RAM, and a microphone — an NVIDIA GPU with
+    CUDA 12.x is recommended but not required, CPU mode works out of the box. macOS:
+    any Apple Silicon Mac (M1 or newer); transcription runs on the M-series GPU via MLX.
     Internet needed for license activation and AI reformatter (unless you use Ollama or
     LM Studio). See <a href="/download/">full requirements</a>.
 
@@ -66,6 +67,7 @@
 
 - q: "What platforms does Invoke support?"
   a: >-
-    Invoke runs on Windows 10/11 (64-bit). An NVIDIA GPU is recommended for fastest
-    transcription but not required — CPU mode works on any machine. A macOS version is
-    in development.
+    Windows 10/11 (64-bit) and macOS on Apple Silicon (M1 or newer). Transcription is
+    GPU-accelerated on both — NVIDIA CUDA on Windows, the M-series GPU via MLX on Mac —
+    with CPU fallback on Windows. Grab either from the
+    <a href="/download/">download page</a>.
