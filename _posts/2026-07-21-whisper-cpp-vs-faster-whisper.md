@@ -1,5 +1,5 @@
 ---
-title: "whisper.cpp vs faster-whisper: Which Should You Use?"
+title: "whisper.cpp vs faster-whisper: Which to Use"
 date: 2026-07-21
 author: Zach Roth
 topic: whisper
@@ -12,7 +12,7 @@ og_image: og-image.png
 
 Start here, because it saves a lot of arguing. whisper.cpp and faster-whisper are both reimplementations of OpenAI's Whisper. Same model, same weights, same transcription. Neither one is more accurate than the other in any way you'll notice.
 
-What differs is the machinery underneath, and that determines which hardware they're fast on and how painful they are to ship. That's the entire decision.
+What differs is the machinery underneath, and that determines which hardware they're fast on and how painful they are to ship. That's the entire decision. Both are also still actively developed, which puts them in a minority, because [plenty of Whisper front ends have stalled out](/learn/voice-coding-tools/).
 
 I use faster-whisper in [Invoke](/download/). I'd use whisper.cpp for several other jobs, and I'll be specific about which.
 

@@ -1,5 +1,5 @@
 ---
-title: "Vibe Coding with Voice: Why Speaking Your Prompts Beats Typing Them"
+title: "Vibe Coding with Voice: Speaking Beats Typing"
 date: 2026-03-15
 author: Zach Roth
 topic: voice-coding

@@ -1,5 +1,5 @@
 ---
-title: "Can Claude Code See Images? Yes. Here's What It Can Actually Do"
+title: "Can Claude Code See Images? Yes, With Limits"
 date: 2026-08-05
 author: Zach Roth
 topic: voice-coding
@@ -53,7 +53,7 @@ If you've only ever used it for text, this is worth building into your workflow.
 
 Three ways, in order of reliability:
 
-1. **A file path in the prompt.** `Look at ./screenshots/bug.png and fix the layout`. Works in every terminal, over SSH, inside tmux. This is the method everything else is a shortcut for.
+1. **A file path in the prompt.** `Look at ./screenshots/bug.png and fix the layout`. Works in every terminal, over SSH, inside tmux. This is the method everything else is a shortcut for, and [the dedicated guide to screenshots in the terminal](/learn/screenshot-paste-claude-code-terminal/) walks through it.
 2. **Drag and drop** the file onto the terminal window.
 3. **Paste with Ctrl+V** (Ctrl+V on Mac too, not Cmd+V). This is the flaky one: Windows Terminal eats the keystroke, WSL needs Alt+V on recent versions, and it never survives SSH.
 

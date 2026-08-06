@@ -67,7 +67,7 @@ If you're on a Mac with Apple Silicon and you don't need reformatting, SuperWhis
 
 If you're on Windows, or you want your dictation reformatted into actual prompts with project context, that's what Invoke does.
 
-And if you're comparing the broader field rather than these two specifically, I keep a full roundup of [every way to run Whisper on Windows](/learn/whisper-desktop-app-windows/), including the free file-transcription tools.
+And if you're comparing the broader field rather than these two specifically, I keep a full roundup of [every way to run Whisper on Windows](/learn/whisper-desktop-app-windows/), including the free file-transcription tools. I also keep [a maintained map of the landscape](/learn/voice-coding-tools/), because a lot of the tools named in older comparison articles have been abandoned since they were written.
 
 ## Try it
 

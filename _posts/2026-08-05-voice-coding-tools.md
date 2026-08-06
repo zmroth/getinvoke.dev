@@ -1,5 +1,5 @@
 ---
-title: "Voice Coding Tools in 2026: What's Still Alive (And What Died)"
+title: "Voice Coding Tools in 2026: What's Alive, What Died"
 date: 2026-08-05
 author: Zach Roth
 topic: voice-coding

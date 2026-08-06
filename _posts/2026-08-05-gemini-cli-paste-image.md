@@ -1,5 +1,5 @@
 ---
-title: "How to Paste Images into Gemini CLI (Windows, WSL, Mac, Linux)"
+title: "How to Paste Images into Gemini CLI on Any Platform"
 date: 2026-08-05
 author: Zach Roth
 topic: voice-coding

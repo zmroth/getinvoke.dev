@@ -1,5 +1,5 @@
 ---
-title: "How I Dictate Code All Day: My Voice-First Dev Workflow"
+title: "How I Dictate Code All Day: A Voice-First Workflow"
 date: 2026-06-23
 author: Zach Roth
 topic: voice-coding

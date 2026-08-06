@@ -1,5 +1,5 @@
 ---
-title: "Talon Voice vs Invoke: Different Tools for Different Problems"
+title: "Talon Voice vs Invoke: Two Very Different Tools"
 date: 2026-03-13
 author: Zach Roth
 topic: comparisons

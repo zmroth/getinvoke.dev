@@ -1,5 +1,5 @@
 ---
-title: "How to Attach Images in Claude Code: Every Method That Works"
+title: "How to Attach Images in Claude Code: Every Method"
 date: 2026-07-24
 author: Zach Roth
 topic: voice-coding

@@ -23,7 +23,7 @@ faq:
 
 ## Why Ctrl+V can't work here
 
-When you SSH into a box and run Claude Code there, it can only read what exists on that box. Your screenshot is sitting on your laptop's clipboard. The remote machine is headless: it has no clipboard with your image on it, and SSH doesn't forward image data. Terminal clipboard integration (OSC 52) only covers *copying text out* of the remote session, not pasting images in.
+When you SSH into a box and run Claude Code there, it can only read what exists on that box. Your screenshot is sitting on your laptop's clipboard. The remote machine is headless: it has no clipboard with your image on it, and SSH doesn't forward image data. Terminal clipboard integration (OSC 52) only covers *copying text out* of the remote session, not pasting images in. Locally you're already fighting [why terminals can't take a clipboard image in the first place](/learn/screenshot-paste-claude-code-terminal/); SSH just adds a second wall behind it.
 
 So this isn't a bug you can fix with a keybinding. The image has to physically arrive on the remote machine as a file. Once it's there, Claude Code reads it happily:
 

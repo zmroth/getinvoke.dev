@@ -1,5 +1,5 @@
 ---
-title: "Voice Dictation on a Local GPU: What Hardware You Actually Need"
+title: "Voice Dictation on a Local GPU: Hardware You Need"
 date: 2026-07-24
 author: Zach Roth
 topic: whisper

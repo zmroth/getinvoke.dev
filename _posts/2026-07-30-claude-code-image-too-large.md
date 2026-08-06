@@ -1,5 +1,5 @@
 ---
-title: "Claude Code Image Too Large: How to Fix the 5MB Limit"
+title: "Claude Code Image Too Large: Fixing the 5MB Limit"
 date: 2026-07-30
 author: Zach Roth
 topic: voice-coding
@@ -62,7 +62,7 @@ Look at C:\Users\zach\Pictures\Screenshots\error.png and explain this stack trac
 
 you can crop, compress, or resize that file first, and you can see exactly what you're sending before you send it. Pasting straight from the clipboard gives you no chance to shrink it, so you only find out it's too large after it fails.
 
-This is part of why I default to file paths, and why [Invoke](/download/) saves each snip as a real PNG file you can inspect and reuse. Snip with Win+Shift+S, press one hotkey, and Invoke drops the file path into Claude Code. Because you snipped a region rather than the whole screen, the size problem usually never comes up in the first place.
+This is part of why I default to [file paths for every screenshot](/learn/screenshot-paste-claude-code-terminal/), and why [Invoke](/download/) saves each snip as a real PNG file you can inspect and reuse. Snip with Win+Shift+S, press one hotkey, and Invoke drops the file path into Claude Code. Because you snipped a region rather than the whole screen, the size problem usually never comes up in the first place.
 
 ## A quick sanity checklist
 

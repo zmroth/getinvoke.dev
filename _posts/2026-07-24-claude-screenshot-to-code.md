@@ -1,5 +1,5 @@
 ---
-title: "Claude Screenshot to Code: Turning UI Images into Working Code"
+title: "Claude Screenshot to Code: UI Images into Real Code"
 date: 2026-07-24
 author: Zach Roth
 topic: voice-coding

@@ -59,7 +59,7 @@ getinvoke.dev/
 
 ## The Landing Page (index.html)
 
-Single-file HTML with embedded CSS and JS. No framework, no build tools. Title: `Invoke — Voice to Text for Developers | $49 Once, No Subscription`. Sections in order:
+Single-file HTML with embedded CSS and JS. No framework, no build tools. Title: `Voice to Text for Developers, $49 Once | Invoke` (every page title on the site ends with ` | Invoke`; keep post titles <=51 chars so the total stays under 60). Sections in order:
 
 1. **Nav** — Logo (icon-nav.png + "invoke"), Learn, Features, Pricing, GitHub, "Download free" CTA
 2. **Hero** — h1, subtitle, primary "Download free" → `/download/` + ghost → `#pricing`, trial note

@@ -12,7 +12,7 @@ og_image: og-image.png
 
 faster-whisper is a reimplementation of OpenAI's Whisper that runs on [CTranslate2](https://github.com/OpenNMT/CTranslate2) instead of PyTorch. Same model weights, same transcription output, roughly four times the speed on less memory.
 
-That sounds like a minor optimization. It isn't. The gap between the reference implementation and this one decides whether local transcription feels instant or feels like waiting, and that difference is the whole reason local dictation is viable at all.
+That sounds like a minor optimization. It isn't. The gap between the reference implementation and this one decides whether local transcription feels instant or feels like waiting, and that difference is the whole reason local dictation is viable at all. It's also why the pre-Whisper open source stacks stopped mattering: DeepSpeech and Coqui are both archived now, two of [the engines Whisper replaced](/learn/voice-coding-tools/).
 
 I ship it inside Invoke, a paid Windows dictation app, so I've had to care about the parts that never come up in a quickstart. This is what I've learned.
 

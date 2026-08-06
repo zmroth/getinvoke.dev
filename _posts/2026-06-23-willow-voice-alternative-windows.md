@@ -1,5 +1,5 @@
 ---
-title: "Willow Voice Alternative for Windows (Local, One-Time Price)"
+title: "Willow Voice Alternative for Windows (2026)"
 date: 2026-06-23
 author: Zach Roth
 topic: comparisons

@@ -68,7 +68,7 @@ The honest caveat: Invoke is Windows right now, with macOS in development. Otter
 
 This comes up a lot and the comparison is slightly confused, so it's worth untangling.
 
-Whisper is not a product. It's an open speech recognition model OpenAI released, and you can run it yourself for free on your own hardware. Otter is a hosted service with an interface, an account, a searchable archive, and a bill.
+Whisper is not a product. It's an open speech recognition model OpenAI released, and you can run it yourself for free on your own hardware. It also outlasted the open alternatives, since Mozilla DeepSpeech and Coqui are both archived now, which I go through in [what's still alive in voice coding](/learn/voice-coding-tools/). Otter is a hosted service with an interface, an account, a searchable archive, and a bill.
 
 Comparing them is like comparing an engine to a car. Whisper is what a lot of these tools are running underneath. The thing you're paying Otter for is everything wrapped around the model.
 

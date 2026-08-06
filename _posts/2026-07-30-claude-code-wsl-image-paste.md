@@ -1,5 +1,5 @@
 ---
-title: "Claude Code on WSL: Fixing Image Paste and Clipboard for Good"
+title: "Claude Code on WSL: Fixing Image Paste"
 date: 2026-07-30
 author: Zach Roth
 topic: voice-coding
@@ -61,7 +61,7 @@ Look at /mnt/c/Users/zach/Pictures/Screenshots/bug.png and fix the CSS
 Check C:\Users\zach\Pictures\Screenshots\bug.png for the alignment issue
 ```
 
-WSLg can be broken, your terminal can be intercepting keys, none of it matters. The file is on disk and Claude Code opens it. This is the most reliable method on WSL, full stop.
+WSLg can be broken, your terminal can be intercepting keys, none of it matters. The file is on disk and Claude Code opens it. This is the most reliable method on WSL, full stop, and it's the same trick behind [getting screenshots into Claude Code from any terminal](/learn/screenshot-paste-claude-code-terminal/).
 
 The downside is the routine: snip, save, hunt for the file, copy its path, paste it in. Every single time. That got old fast for me, which is why [Invoke](/download/) does the whole thing in one hotkey. Snip with Win+Shift+S, press your image key, and Invoke saves the PNG and pastes the path straight into Claude Code, correctly formatted for your setup. On WSL specifically it grabs the image from the Windows clipboard with PowerShell, so it sidesteps the exact WSLg bug that breaks normal pasting.
 

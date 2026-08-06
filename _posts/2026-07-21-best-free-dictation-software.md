@@ -12,7 +12,7 @@ og_image: og-image.png
 
 I sell a paid dictation app, so treat the recommendations here with that in mind. But I'd rather tell you the truth, which is that several free options are good and a lot of people never need to spend anything.
 
-The catch is that "free" means different things. Some of these are free because they're open source. Some are free because you're paying with your audio. Some are free up to a cap. Those are very different deals and the difference matters more than the price tag.
+The catch is that "free" means different things. Some of these are free because they're open source. Some are free because you're paying with your audio. Some are free up to a cap. Those are very different deals and the difference matters more than the price tag. A fair number of the free tools named in older lists are also gone outright, so it's worth checking [the ones that have already been abandoned](/learn/voice-coding-tools/) before you spend an afternoon installing something.
 
 Here's what actually works, roughly in order of how many people it suits.
 

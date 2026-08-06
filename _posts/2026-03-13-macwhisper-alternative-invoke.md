@@ -1,5 +1,5 @@
 ---
-title: "MacWhisper vs Invoke: Which Local Whisper App Is Right for You"
+title: "MacWhisper vs Invoke: Which Whisper App to Use"
 date: 2026-03-13
 author: Zach Roth
 topic: comparisons
@@ -12,7 +12,7 @@ og_image: og-image.png
 
 ## MacWhisper is a nice transcription app
 
-It's a straightforward Mac app that runs Whisper locally. Drop in an audio file or record something, get a transcript. Clean UI, reasonable pricing, does what it says.
+It's a straightforward Mac app that runs Whisper locally. Drop in an audio file or record something, get a transcript. Clean UI, reasonable pricing, does what it says. It's also still actively developed, which is not a given in this category, so it's worth knowing [which of these tools are still alive](/learn/voice-coding-tools/) before you commit to one.
 
 But it's a transcription app, not a developer workflow tool. That distinction matters if you're trying to dictate prompts into Cursor or Claude Code fifty times a day.
 

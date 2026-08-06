@@ -1,5 +1,5 @@
 ---
-title: "Voice-to-Text for Developers That Doesn't Require a Subscription (2026)"
+title: "Voice to Text for Developers, No Subscription"
 date: 2026-03-15
 author: Zach Roth
 topic: comparisons

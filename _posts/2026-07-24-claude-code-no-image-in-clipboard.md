@@ -1,5 +1,5 @@
 ---
-title: "Claude Code No Image Found in Clipboard: Every Fix That Works"
+title: "Claude Code: No Image Found in Clipboard"
 date: 2026-07-24
 author: Zach Roth
 topic: voice-coding
@@ -84,7 +84,7 @@ Stop fighting the clipboard. Claude Code reads image files straight off disk:
 Look at C:\Users\zach\Pictures\Screenshots\bug.png and fix the layout
 ```
 
-No clipboard boundary, no terminal keybinding, no encoding problem. It works in WSL, over SSH, inside tmux, everywhere. Every clipboard fix above is just a shortcut for this.
+No clipboard boundary, no terminal keybinding, no encoding problem. It works in WSL, over SSH, inside tmux, everywhere. Every clipboard fix above is just a shortcut for [this same file-path workflow](/learn/screenshot-paste-claude-code-terminal/).
 
 The catch is speed. Saving a snip, finding where it saved, and typing the path takes half a minute, and you're doing it twenty times a day. That's the exact annoyance that made me add a screenshot hotkey to [Invoke](/download/): snip with Win+Shift+S, press one key, and Invoke saves the image and pastes its path into your terminal. The clipboard problem stops existing.
 

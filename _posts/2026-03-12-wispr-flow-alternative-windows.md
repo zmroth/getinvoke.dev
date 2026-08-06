@@ -36,6 +36,8 @@ Here's how things stack up if you're looking for a Wispr Flow alternative:
 | **AI reformatter** | Yes, project-context-aware | Basic formatting | Custom modes + external LLMs | Basic (ChatGPT/Ollama) |
 | **Push-to-talk** | Yes | Yes | Yes | Yes |
 
+Everything in that table is still actively developed, which is worth verifying before you buy anything, because plenty of names from older voice coding roundups are in [the full graveyard of dead voice tools](/learn/voice-coding-tools/).
+
 {% include cta.html %}
 
 ## SuperWhisper is good too, if you're on Mac

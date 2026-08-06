@@ -1,5 +1,5 @@
 ---
-title: "Cursor Paste Image Not Working: Fixes That Actually Work"
+title: "Cursor Paste Image Not Working: Every Fix"
 date: 2026-07-30
 author: Zach Roth
 topic: voice-coding
@@ -47,7 +47,7 @@ The Cursor chat pane accepts drag and drop. If paste is being stubborn, skip it:
 
 ## Fix 3: You're pasting into the terminal
 
-Here's the one that confuses everyone. If you run Claude Code, Codex, or any agent CLI *inside* Cursor's integrated terminal, pasting a screenshot into that terminal does nothing. Terminals handle paste as a text operation. When the clipboard holds an image, the terminal has nothing to hand over.
+Here's the one that confuses everyone. If you run Claude Code, Codex, or any agent CLI *inside* Cursor's integrated terminal, pasting a screenshot into that terminal does nothing. Terminals handle paste as a text operation. When the clipboard holds an image, the terminal has nothing to hand over. It's [the same wall you hit running Claude Code in any terminal](/learn/screenshot-paste-claude-code-terminal/).
 
 This isn't fixable with a shortcut. The image has to reach the CLI as a file path. That's fix 5.
 

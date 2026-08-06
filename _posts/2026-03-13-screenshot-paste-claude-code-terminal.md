@@ -1,5 +1,5 @@
 ---
-title: "How to Paste Screenshots into Claude Code from Any Terminal"
+title: "Paste Screenshots into Claude Code in Any Terminal"
 date: 2026-03-13
 author: Zach Roth
 topic: voice-coding

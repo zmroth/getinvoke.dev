@@ -1,5 +1,5 @@
 ---
-title: "Ctrl+V Not Working in Claude Code: Why Paste Fails and How to Fix It"
+title: "Ctrl+V Not Working in Claude Code: Why Paste Fails"
 date: 2026-07-30
 author: Zach Roth
 topic: voice-coding
@@ -67,7 +67,7 @@ Stop pasting the image. Claude Code reads image files straight off disk, so hand
 Look at /home/zach/screenshots/bug.png and tell me why the button is misaligned
 ```
 
-No terminal keybinding to fight, no clipboard boundary to cross, no format to decode. Works in WSL, [over SSH](/learn/claude-code-paste-image-ssh/), inside tmux, everywhere Ctrl+V lets you down.
+No terminal keybinding to fight, no clipboard boundary to cross, no format to decode. Works in WSL, [over SSH](/learn/claude-code-paste-image-ssh/), inside tmux, everywhere Ctrl+V lets you down. If you want it fast rather than just reliable, [the one-hotkey screenshot-to-path workflow](/learn/screenshot-paste-claude-code-terminal/) is the version worth setting up.
 
 The catch is the manual work: save the snip, find it, type the path. I got tired of doing that dozens of times a day, so [Invoke](/download/) does it in one hotkey. Snip with Win+Shift+S, press your image key, and the file path lands at your cursor in Claude Code. You never touch Ctrl+V again.
 

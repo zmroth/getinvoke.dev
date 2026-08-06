@@ -42,7 +42,7 @@ Invoke runs [faster-whisper](https://github.com/SYSTRAN/faster-whisper), a CTran
 
 When you hold your push-to-talk key and speak, Invoke records locally. When you release, the audio goes straight to the Whisper model in VRAM. No disk write, no network call. For a typical utterance, you get text back in under a second.
 
-It's the same Whisper model architecture the cloud services use. You're just running it locally on your own hardware.
+It's the same Whisper model architecture the cloud services use. You're just running it locally on your own hardware. Whisper won this category by attrition, too: Mozilla DeepSpeech was archived in 2021 and Coqui shut down in January 2024, so if you're weighing an older open source engine, check [what died and what replaced it](/learn/voice-coding-tools/) first.
 
 ## Same model, same accuracy
 

@@ -1,5 +1,5 @@
 ---
-title: "Why I Built Invoke"
+title: "Why I Built a Voice Dictation App for Developers"
 date: 2026-03-12
 author: Zach Roth
 topic: voice-coding

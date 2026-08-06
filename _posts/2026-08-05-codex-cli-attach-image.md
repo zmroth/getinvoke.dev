@@ -1,5 +1,5 @@
 ---
-title: "How to Attach Images in Codex CLI: Flag, Paste, and Paths"
+title: "How to Attach Images in Codex CLI: Every Method"
 date: 2026-08-05
 author: Zach Roth
 topic: voice-coding

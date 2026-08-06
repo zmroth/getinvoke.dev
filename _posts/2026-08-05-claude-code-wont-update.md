@@ -1,5 +1,5 @@
 ---
-title: "Claude Code Won't Update: How to Fix a Stuck or Failing Update"
+title: "Claude Code Won't Update: How to Fix a Stuck Update"
 date: 2026-08-05
 author: Zach Roth
 topic: voice-coding
