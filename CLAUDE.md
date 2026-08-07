@@ -159,7 +159,7 @@ The site can be screenshotted via headless Chrome with CDP on port 18800 for ver
 ## Platform Copy Policy
 
 - **Windows is shipping.** Say so plainly.
-- **macOS:** "in development" is the approved phrasing (build is real, in CI). Never "coming soon" with a date.
+- **macOS: SHIPPING as of v0.10.6 (2026-08-06).** Apple Silicon only (M1 or newer), arm64 — there is NO Intel Mac build, say so wherever a Mac user would otherwise be misled. Transcription runs on the M-series GPU via MLX (mlx-whisper); do NOT claim CPU fallback on Mac (that's Windows only). The .dmg is code-signed and notarized; first launch prompts for Accessibility, Input Monitoring, and Microphone. Approved phrasing: "Windows and macOS (Apple Silicon)" in prose, "Win / Mac (Apple Silicon)" in tables.
 - **Linux: never promise it.** No "Linux coming soon" anywhere — copy was scrubbed 2026-08-03; don't reintroduce it. (WSL2 mentions in the Claude Code posts are fine — that's Windows.)
 
 ## SEO Keywords (Target)
@@ -202,10 +202,10 @@ Invoke is a desktop app that:
 4. Optionally reformats via LLM (OpenRouter, Claude CLI, Ollama) using project context
 5. Auto-pastes at cursor
 
-**Trial:** genuine 7-day full-featured trial, no credit card. At expiry the app hard-blocks and shows an activation dialog whose "Buy a license" link points at `getinvoke.dev/download` (hardcoded in shipped v0.10.5 binaries) — that's why /download has the `#buy` section and trial-expired strip. Reinstall doesn't reset the trial. Settings/history survive activation. An expired update window never disables the app.
+**Trial:** genuine 7-day full-featured trial, no credit card. At expiry the app hard-blocks and shows an activation dialog whose "Buy a license" link points at `getinvoke.dev/download` (hardcoded in shipped binaries through v0.10.6) — that's why /download has the `#buy` section and trial-expired strip. Reinstall doesn't reset the trial. Settings/history survive activation. An expired update window never disables the app.
 
-**Current version:** v0.10.5 (opt-in autostart, live license activation, GPU build)
-**Stack:** Python 3.13, faster-whisper, pynput, pystray, tkinter, Nuitka + Inno Setup
+**Current version:** v0.10.6 (Windows .exe + macOS .dmg for Apple Silicon; shutdown watchdog, platform-aware updater with per-installer SHA-256)
+**Stack:** Python 3.13, faster-whisper (CUDA) / mlx-whisper (Apple Silicon), pynput, pystray, tkinter, Nuitka + Inno Setup (Win) / signed+notarized .dmg (Mac)
 **Target audience:** Developers who dictate prompts into AI coding tools (Claude, Cursor, Copilot)
 **Download:** github.com/zmroth/invoke-releases/releases
 
@@ -231,4 +231,4 @@ Invoke is a desktop app that:
 - **Favicon/icons come from the app** — use `installer/generate_icon.py` from the app repo if regenerating
 - **Track via data attributes, never inline onclick** — the delegated listener in `ga4-consent-head.html` is the only tracking code
 - **FAQ edits go in `_data/faq.yml`** — never edit rendered FAQ HTML directly
-- **Platform copy:** Windows shipping; "macOS in development" OK; never promise Linux
+- **Platform copy:** Windows AND macOS (Apple Silicon, M1+) both shipping; never claim Intel Mac or Mac CPU fallback; never promise Linux

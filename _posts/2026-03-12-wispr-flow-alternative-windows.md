@@ -29,8 +29,8 @@ Here's how things stack up if you're looking for a Wispr Flow alternative:
 | | **Invoke** | **Wispr Flow** | **SuperWhisper** | **MacWhisper** |
 |---|---|---|---|---|
 | **Price** | $49 one-time | $12/mo ($144/yr) | $8.49/mo or $250 lifetime | ~$60 one-time |
-| **Platform** | Windows (macOS in development) | Mac-first, Windows | Mac-first, Windows (limited) | Mac only |
-| **Processing** | Local GPU (CUDA) | Cloud | Local + Cloud options | Local |
+| **Platform** | Windows / macOS (Apple Silicon) | Mac-first, Windows | Mac-first, Windows (limited) | Mac only |
+| **Processing** | Local GPU (CUDA on Windows, MLX on Mac) | Cloud | Local + Cloud options | Local |
 | **Speed** | Sub-second (no network) | Network-dependent | Fast locally | Fast locally |
 | **Privacy** | Audio never leaves machine | Audio sent to cloud | Local option available | Local |
 | **AI reformatter** | Yes, project-context-aware | Basic formatting | Custom modes + external LLMs | Basic (ChatGPT/Ollama) |
@@ -42,9 +42,9 @@ Everything in that table is still actively developed, which is worth verifying b
 
 ## SuperWhisper is good too, if you're on Mac
 
-SuperWhisper runs Whisper locally, has decent transcription quality, and the $250 lifetime option avoids the subscription problem. If I were on a Mac, I'd probably use it.
+SuperWhisper runs Whisper locally, has decent transcription quality, and the $250 lifetime option avoids the subscription problem. It was the sensible Mac pick for a long time.
 
-But I'm not. And neither are a lot of developers. If you've searched for "superwhisper alternative windows," that's exactly why I built Invoke.
+But I work on Windows, and so do a lot of developers. If you've searched for "superwhisper alternative windows," that's exactly why I built Invoke. It runs on Apple Silicon now too, so the [SuperWhisper comparison](/learn/superwhisper-alternative-windows/) holds on either machine.
 
 ## Why local processing matters for developers
 
@@ -65,7 +65,7 @@ If you've been on Wispr and the subscription or the cloud finally got to you, th
 - **The "AI edits" concept gets deeper.** Wispr cleans up grammar generically. Invoke's reformatter reads your `CLAUDE.md`, `package.json`, and git history, so dictated prompts come out referencing your actual stack and files.
 - **The bill stops.** $49 once (or $79 with lifetime updates) instead of $144 every year. Five months in, you're ahead, permanently.
 
-The honest trade: Wispr's cloud does the compute, so it runs fine on a potato. Invoke wants an NVIDIA GPU for the sub-second experience (CPU mode works, just slower). Most Windows devs already have the card.
+The honest trade: Wispr's cloud does the compute, so it runs fine on a potato. Invoke wants an NVIDIA GPU for the sub-second experience on Windows (CPU mode works, just slower), and most Windows devs already have the card. On a Mac the M-series GPU does that work through MLX, though the build is Apple Silicon only, M1 or newer.
 
 ## The reformatter is what actually matters
 
@@ -77,7 +77,7 @@ Invoke's AI reformatter reads your project context, your stack, recent files, an
 
 ## Try it
 
-Invoke is $49 once. No subscription. Free 7-day trial. Windows now, macOS in development.
+Invoke is $49 once. No subscription. Free 7-day trial. Windows and macOS, Apple Silicon only on the Mac side.
 
 Related comparisons if you're still shopping: [Willow](/learn/willow-voice-alternative-windows/) has the same cloud-and-subscription trade as Wispr, and [the no-subscription roundup](/learn/voice-to-text-no-subscription/) covers every one-time-price option including the free ones.
 

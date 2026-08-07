@@ -40,7 +40,7 @@ Then two things happened in quick succession. OpenAI released Whisper in late 20
 | Tool | What it is | Platform | Status |
 |---|---|---|---|
 | [Talon](https://talonvoice.com/) + [Cursorless](https://www.cursorless.org/) | Full hands-free computer control and code editing | Win/Mac/Linux | Active |
-| [Invoke](/download/) | Local push-to-talk dictation for AI coding tools | Windows | Active (mine) |
+| [Invoke](/download/) | Local push-to-talk dictation for AI coding tools | Win / Mac (Apple Silicon) | Active (mine) |
 | [Wispr Flow](https://wisprflow.ai/) | Cloud dictation | Mac/Win/iOS | Active |
 | [SuperWhisper](https://superwhisper.com/) | Local dictation | Mac only | Active |
 | [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) | Local transcription | Mac only | Active |
@@ -140,7 +140,7 @@ Each entry: what it was, what happened, and what to use instead. Dates included 
 
 **Your hands are the problem (RSI, injury, disability).** Talon plus Cursorless, full stop. Budget real learning time, lean on the community Slack, and read [handsfreecoding.org](https://handsfreecoding.org/). This is the one case where the grammar approach is still the right answer, because you need to control everything, not just enter text.
 
-**You type fine but talk faster, and you drive AI coding tools.** You want push-to-talk dictation with an AI reformatter, not grammars. This is what I built [Invoke](/download/) for, hold a key, describe the feature, release, and a clean prompt lands in Claude Code or Cursor. [Here's what a day of that looks like](/learn/how-i-dictate-code-all-day/). On Mac, SuperWhisper is the strong local option.
+**You type fine but talk faster, and you drive AI coding tools.** You want push-to-talk dictation with an AI reformatter, not grammars. This is what I built [Invoke](/download/) for, hold a key, describe the feature, release, and a clean prompt lands in Claude Code or Cursor. [Here's what a day of that looks like](/learn/how-i-dictate-code-all-day/). Invoke runs on Apple Silicon Macs too, transcribing on the M-series GPU via MLX, so the Mac choice is no longer automatic: SuperWhisper is still the more mature Mac-native option and the better pick if you want a long track record on that platform, and MacWhisper is hard to beat if file transcription is most of what you do.
 
 **You're building software that needs speech-to-text.** faster-whisper on a GPU for accuracy and speed, whisper.cpp for portability, Vosk for tiny devices. Skip everything with a grave above, no matter how many tutorials link to it.
 
@@ -150,4 +150,4 @@ Each entry: what it was, what happened, and what to use instead. Dates included 
 
 I check every status on this page against the source repos and vendor sites. Last verified: August 5, 2026. If something here has died, revived, or shipped since, email [zach@scrn.co](mailto:zach@scrn.co) and I'll fix it, this page is meant to be the one that stays accurate.
 
-*Disclosure: Invoke is my product. Everything else on this page is judged on its merits, including the competitors I link to, because a resource page that hides the landscape isn't a resource page. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.*
+*Disclosure: Invoke is my product. Everything else on this page is judged on its merits, including the competitors I link to, because a resource page that hides the landscape isn't a resource page. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.*

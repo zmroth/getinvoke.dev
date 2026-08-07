@@ -8,7 +8,7 @@ excerpt: "Cloud transcription adds latency, costs money monthly, and sends your 
 og_image: og-local-voice-to-text.png
 ---
 
-> **TL;DR:** Cloud dictation adds 1-5 seconds of network latency per utterance, charges monthly forever, and ships every prompt (including your internal API paths and service names) to someone else's servers. The same Whisper model running on the NVIDIA GPU you already own is sub-second, free to run, and never uploads a byte. For developers dictating all day, local wins on every axis except "works on a laptop with no GPU."
+> **TL;DR:** Cloud dictation adds 1-5 seconds of network latency per utterance, charges monthly forever, and ships every prompt (including your internal API paths and service names) to someone else's servers. The same Whisper model running on the GPU you already own, NVIDIA on Windows or Apple Silicon on Mac, is sub-second, free to run, and never uploads a byte. For developers dictating all day, local wins on every axis except "works on a laptop with no GPU."
 
 ## Most voice-to-text sends your audio to the cloud
 
@@ -66,11 +66,9 @@ Compare that to $8-15/month for cloud alternatives. After about four months, a s
 
 ## System requirements
 
-On Windows, you need an NVIDIA card with CUDA support for GPU mode. 4GB+ VRAM is recommended. An RTX 3060 or better is ideal, and it works on cards as old as the GTX 1060.
+On Windows 10 or 11 (64-bit), an NVIDIA card with CUDA support gets you GPU mode. 4GB+ VRAM is recommended. An RTX 3060 or better is ideal, and it works on cards as old as the GTX 1060. If you don't have a dedicated GPU, CPU mode works on Windows. It's slower, maybe 2-4 seconds per transcription instead of sub-second, but it still runs entirely local.
 
-A macOS version is in development, same local approach on Apple Silicon.
-
-If you don't have a dedicated GPU, CPU mode works. It's slower, maybe 2-4 seconds per transcription instead of sub-second, but it still runs entirely local.
+On macOS, Invoke requires Apple Silicon, M1 or newer. Transcription runs on the M-series GPU through MLX, so it's the same local, sub-second story as CUDA. There's no Intel Mac build. The .dmg is code-signed and notarized by Apple, and on first launch macOS asks for Accessibility, Input Monitoring, and Microphone permissions, which the global hotkey and auto-paste need.
 
 Want to run the model yourself before buying anything? [Here's how to run Whisper locally on Windows](/learn/run-whisper-locally-windows/) with the raw tools, and [the full roundup of Whisper apps for Windows](/learn/whisper-desktop-app-windows/) if you want it packaged.
 

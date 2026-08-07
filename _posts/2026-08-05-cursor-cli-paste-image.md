@@ -66,4 +66,4 @@ Cursor CLI's headless mode makes it a natural over SSH, and SSH is exactly where
 
 ## The one-hotkey version
 
-The path method's only cost is the save-find-type detour, and that's the part [Invoke](/download/) deletes. Snip with Win+Shift+S, press the image hotkey, and the snip is saved as a PNG with its path pasted into your terminal, ready for `cursor-agent`, Claude Code, or whatever you're driving. Then hold the dictation key and say the actual request. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+The path method's only cost is the save-find-type detour, and that's the part [Invoke](/download/) deletes. Snip with Win+Shift+S, press the image hotkey, and the snip is saved as a PNG with its path pasted into your terminal, ready for `cursor-agent`, Claude Code, or whatever you're driving. Then hold the dictation key and say the actual request. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

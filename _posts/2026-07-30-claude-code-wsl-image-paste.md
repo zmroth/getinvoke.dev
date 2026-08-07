@@ -80,4 +80,4 @@ The downside is the routine: snip, save, hunt for the file, copy its path, paste
 
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a dictation app for developers, built on Windows and WSL first. It fixes the screenshot problem, then adds voice on top: hold a key, describe the bug out loud, release, and the prompt lands in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+[Invoke](/download/) is a dictation app for developers, built on Windows and WSL first. It fixes the screenshot problem, then adds voice on top: hold a key, describe the bug out loud, release, and the prompt lands in Claude Code. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

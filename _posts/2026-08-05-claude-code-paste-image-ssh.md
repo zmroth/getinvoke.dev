@@ -92,4 +92,4 @@ Notice that every fix starts with "save the screenshot as a file." That step is 
 
 ## Two hotkeys, then one command
 
-[Invoke](/download/) is a dictation app for developers. Snip, hotkey, path saved. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+[Invoke](/download/) is a dictation app for developers. Snip, hotkey, path saved. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

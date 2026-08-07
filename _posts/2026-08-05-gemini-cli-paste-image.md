@@ -53,4 +53,4 @@ Tab completion works on the path. This reads the file straight off disk, so it d
 
 ## The one-hotkey version
 
-The pattern across every platform: when in doubt, get the image on disk and reference the path. That save-and-locate step is the annoying part, so [Invoke](/download/) does it in one press: snip with Win+Shift+S, hit the image hotkey, and the PNG is saved with its path pasted into your terminal, ready for an `@` reference or any CLI agent. Add push-to-talk dictation on top and the whole prompt, words and image, takes a few seconds. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+The pattern across every platform: when in doubt, get the image on disk and reference the path. That save-and-locate step is the annoying part, so [Invoke](/download/) does it in one press: snip with Win+Shift+S, hit the image hotkey, and the PNG is saved with its path pasted into your terminal, ready for an `@` reference or any CLI agent. Add push-to-talk dictation on top and the whole prompt, words and image, takes a few seconds. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

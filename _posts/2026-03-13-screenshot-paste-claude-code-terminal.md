@@ -102,4 +102,4 @@ Voice plus a screenshot in two hotkey presses. I use this workflow constantly no
 
 Invoke started as a [voice-to-text tool](/learn/whisper-desktop-app-windows/). Screenshot-to-path was the second thing I added because I kept hitting the same wall. I'd snip a bug, then waste 30 seconds saving and typing a file path. Now it's one button.
 
-Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

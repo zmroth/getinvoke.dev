@@ -77,4 +77,4 @@ I wrote up the full workflow in [how to paste screenshots into Claude Code from 
 
 ## Try the fast version
 
-[Invoke](/download/) is my [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/). Local Whisper transcription on your GPU, push-to-talk, and the screenshot-to-path hotkey that makes image attachment a single keypress. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+[Invoke](/download/) is my [local Whisper dictation app](/learn/whisper-desktop-app-windows/), Windows first and now macOS on Apple Silicon. Push-to-talk transcription on your own GPU, plus the screenshot-to-path hotkey that makes image attachment a single keypress. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

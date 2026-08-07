@@ -47,7 +47,7 @@ The other thing worth knowing: the model loads into VRAM once, at startup, and t
 
 The local-GPU story is CUDA-shaped, and the alternatives are mixed:
 
-**Apple Silicon** is fine. Whisper runs well on the M-series GPU through Metal and MLX. It's the one non-NVIDIA platform where local dictation is genuinely first-class.
+**Apple Silicon** is fine. Whisper runs well on the M-series GPU through Metal and MLX, and unified memory means the numbers in the table above come out of system RAM rather than a separate 8 GB pool, so the 2 GB the model wants is rarely the constraint on a Mac. It's the one non-NVIDIA platform where local dictation is genuinely first-class, which is why Invoke's Mac build (Apple Silicon, M1 or newer) runs on MLX instead of CUDA.
 
 **AMD and Intel Arc** are rough for this specific workload. The fast Whisper runtimes are built on CUDA, and the workarounds (Vulkan builds of whisper.cpp, ROCm experiments) exist but you're off the paved road. If you have a Radeon card, expect to run the CPU path.
 
@@ -63,4 +63,4 @@ The deeper reasons a local GPU beats cloud transcription for developers (latency
 
 If you bought a gaming or workstation NVIDIA card any time since about 2016, you already own dictation hardware. The model is small, the clips are short, and the GPU spends 99% of its day idle waiting for you to talk.
 
-[Invoke](/download/) sets this up without the CUDA scavenger hunt: the libraries ship in the installer, the model loads warm at startup, and you find out in the first minute whether your card is up to it, because the trial is the full app. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+[Invoke](/download/) sets this up without the CUDA scavenger hunt: the libraries ship in the installer, the model loads warm at startup, and you find out in the first minute whether your card is up to it, because the trial is the full app. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

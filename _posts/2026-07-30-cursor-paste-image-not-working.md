@@ -80,4 +80,4 @@ For the Claude Code version of this same problem, see [no image found in clipboa
 
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a dictation app for developers that also kills the screenshot-paste problem. Snip, one hotkey, path in place. Then add voice: hold a key, describe what's wrong with what you snipped, release, and the whole prompt lands in Cursor. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+[Invoke](/download/) is a dictation app for developers that also kills the screenshot-paste problem. Snip, one hotkey, path in place. Then add voice: hold a key, describe what's wrong with what you snipped, release, and the whole prompt lands in Cursor. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

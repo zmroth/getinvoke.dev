@@ -24,7 +24,7 @@ I looked at every voice-to-text tool I could find that runs on Windows. Here's h
 
 ### Invoke (this is mine, so take it with a grain of salt)
 
-$49 one-time. Runs Whisper locally on your NVIDIA GPU. Sub-second transcription. Has an AI reformatter that reads your project files (CLAUDE.md, package.json, git log) and turns messy speech into structured prompts. Push-to-talk with auto-paste at your cursor.
+$49 one-time. Runs Whisper locally on your NVIDIA GPU on Windows, or on the M-series GPU via MLX on an Apple Silicon Mac. Sub-second transcription. Has an AI reformatter that reads your project files (CLAUDE.md, package.json, git log) and turns messy speech into structured prompts. Push-to-talk with auto-paste at your cursor.
 
 I built this because nothing else did what I wanted. More on the bias below.
 
@@ -54,15 +54,15 @@ One-time purchase (~$30). Offline dictation for Windows. Uses older speech model
 
 ## The comparison at a glance
 
-| Tool | Price | Local? | Push-to-talk | Dev vocabulary | Reformatter |
-|---|---|---|---|---|---|
-| **Invoke** | $49 once | Yes (GPU) | Yes | Whisper + custom vocab | Yes, project-aware |
-| Wispr Flow | $12/mo | No (cloud) | Yes | Good | Basic cleanup |
-| Dragon Pro | $699 once | Yes | Configurable | Weak for code | No |
-| Win+H Voice Typing | Free | No (cloud) | No | Weak | No |
-| Voicy | $8.49/mo | No (cloud) | Yes | Good | Basic |
-| JesType | ~$30 once | Yes (CPU) | Yes | Weak | No |
-| Talon Voice | Free | Yes | Command-driven | Via grammar | No |
+| Tool | Price | Platform | Local? | Push-to-talk | Dev vocabulary | Reformatter |
+|---|---|---|---|---|---|---|
+| **Invoke** | $49 once | Win / Mac (Apple Silicon) | Yes (GPU) | Yes | Whisper + custom vocab | Yes, project-aware |
+| Wispr Flow | $12/mo | Mac / Win / iOS | No (cloud) | Yes | Good | Basic cleanup |
+| Dragon Pro | $699 once | Windows | Yes | Configurable | Weak for code | No |
+| Win+H Voice Typing | Free | Windows | No (cloud) | No | Weak | No |
+| Voicy | $8.49/mo | Mac / web | No (cloud) | Yes | Good | Basic |
+| JesType | ~$30 once | Windows | Yes (CPU) | Yes | Weak | No |
+| Talon Voice | Free | Win / Mac / Linux | Yes | Command-driven | Via grammar | No |
 
 (Talon is a different animal, full voice control rather than dictation. [Compared it separately](/learn/talon-voice-vs-invoke/).)
 
@@ -82,10 +82,10 @@ And then there's the reformatter, which is the thing most people haven't conside
 
 ## My bias and a caveat
 
-I built Invoke. I'm not going to pretend I did an unbiased comparison here. I built it because I tried everything else and none of it worked the way I wanted. That said, if you're on a Mac and don't need reformatting, SuperWhisper is solid. If you want a subscription and don't mind cloud transcription, Wispr Flow works. If you need full voice control (not just dictation), Talon Voice is free and impressive.
+I built Invoke. I'm not going to pretend I did an unbiased comparison here. I built it because I tried everything else and none of it worked the way I wanted. That said, Invoke now runs on Apple Silicon Macs as well, and if you're on a Mac and don't need reformatting, SuperWhisper is still solid. If you want a subscription and don't mind cloud transcription, Wispr Flow works. If you need full voice control (not just dictation), Talon Voice is free and impressive.
 
 But if you're a Windows developer who wants local GPU transcription, push-to-talk, and a reformatter that actually knows your codebase, that's what I built Invoke for.
 
 ## Try it
 
-Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

@@ -60,6 +60,6 @@ $49 once, not a subscription, and that was a deliberate call, not a growth hack.
 
 ## What's next
 
-Invoke is available on Windows. A macOS version is in development.
+Invoke started Windows-only. The macOS build shipped in August 2026: Apple Silicon (M1 or newer), transcription on the M-series GPU through MLX, signed and notarized by Apple. Same $49, same 7-day trial, either platform.
 
 If you spend your day talking to AI dev tools, [try it free](/download/). 7-day trial, all features, no credit card. Worst case you go back to typing.

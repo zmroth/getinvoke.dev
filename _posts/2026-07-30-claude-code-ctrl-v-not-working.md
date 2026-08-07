@@ -88,4 +88,4 @@ If plain text won't paste either, check these:
 
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/) that also solves the paste problem for good. Snip, one hotkey, path in place. Then hold a key and speak your prompt: describe the bug out loud, release, and it lands in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+[Invoke](/download/) solves the paste problem for good. It's a [local Whisper dictation app](/learn/whisper-desktop-app-windows/) that runs on Windows and on M-series Macs. Snip, one hotkey, path in place. Then hold a key and speak your prompt: describe the bug out loud, release, and it lands in Claude Code. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

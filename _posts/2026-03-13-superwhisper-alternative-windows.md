@@ -12,7 +12,7 @@ og_image: og-image.png
 
 ## SuperWhisper is a good Mac app
 
-I want to be upfront about that. SuperWhisper runs Whisper locally, has solid transcription quality, and the lifetime pricing option means you're not locked into a subscription. If I were a Mac-only developer, I'd seriously consider it.
+I want to be upfront about that. SuperWhisper runs Whisper locally, has solid transcription quality, and the lifetime pricing option means you're not locked into a subscription. For years it was the obvious pick on a Mac, and it's still a good app.
 
 But I'm on Windows. And so are a lot of developers.
 
@@ -25,11 +25,11 @@ Both run Whisper locally. Both do push-to-talk. Both keep your audio on your mac
 | | Invoke | SuperWhisper |
 |---|---|---|
 | Price | $49 one-time | $8.49/mo or ~$250 lifetime |
-| Platform | Windows (macOS in development) | Mac-first, Windows (limited) |
-| GPU acceleration | NVIDIA CUDA (Apple Silicon coming) | Apple Silicon (Metal) |
+| Platform | Windows / macOS (Apple Silicon) | Mac-first, Windows (limited) |
+| GPU acceleration | NVIDIA CUDA on Windows, MLX on Apple Silicon | Apple Silicon (Metal) |
 | Push-to-talk | Yes | Yes |
 | AI reformatter | Yes, with project context | Yes, custom modes + external LLMs |
-| Auto-paste | Yes (Windows) | Yes |
+| Auto-paste | Yes, both platforms | Yes |
 | Offline | Yes | Yes |
 
 ## Where they differ
@@ -38,7 +38,9 @@ SuperWhisper added custom modes and external LLM support, so it does have AI ref
 
 Where Invoke's reformatter goes further is project context. It doesn't just clean up your speech. It reads your CLAUDE.md, package.json, git history, and understands your stack. So when you say "add a post endpoint for user off," Invoke knows you meant "authentication" because it can see your codebase. SuperWhisper's modes are general-purpose text processing. Invoke's reformatter is developer-specific.
 
-The other big difference is platform. SuperWhisper is Mac-first. They shipped a Windows version, but it's behind on features. I built Invoke on Windows because that's what I use. CUDA acceleration on NVIDIA cards, auto-paste via pynput, the whole stack works natively. If you have an NVIDIA GPU, it just uses it.
+The other big difference is platform, and it has moved. SuperWhisper is Mac-first, and the Windows version they shipped is still behind on features. I built Invoke on Windows because that's what I use: CUDA acceleration on NVIDIA cards, auto-paste via pynput, the whole stack native. If you have an NVIDIA GPU, it just uses it, and if you don't, it falls back to CPU.
+
+Invoke also ships on macOS now, Apple Silicon only, M1 or newer. The .dmg is signed and notarized by Apple, transcription runs on the M-series GPU through MLX, and on first launch macOS asks for Accessibility, Input Monitoring, and Microphone permissions because the global hotkey and auto-paste need them. That matters for this comparison specifically, because SuperWhisper is a Mac-first tool. The two apps now meet on Mac hardware as well, not just on Windows where SuperWhisper is playing away from home.
 
 {% include cta.html %}
 
@@ -52,7 +54,7 @@ I'm biased here, obviously. But the math is the math. If pricing is your main cr
 
 ## Switching from SuperWhisper: what maps to what
 
-If you've been using SuperWhisper on a Mac and just moved to (or back to) a Windows machine, here's the translation table:
+If you're coming off SuperWhisper, whether you moved to (or back to) a Windows machine or you're just switching apps on the same Mac, here's the translation table:
 
 - **Push-to-talk hotkey** → same concept. Bind Mouse5 or a key combo, hold to record, release to transcribe.
 - **Custom modes** → prompt modes. Invoke ships modes for Claude Code, Cursor, Windsurf, Copilot, and Codex, plus commit-message and PR-description modes. The difference is the reformatter also reads your `CLAUDE.md`, `package.json`, and git history, so the output references your real codebase instead of applying a generic text-processing prompt.
@@ -63,9 +65,9 @@ Settings live in a plain config, history is on disk, and the [7-day trial](/down
 
 ## When SuperWhisper is the better choice
 
-If you're on a Mac with Apple Silicon and you don't need reformatting, SuperWhisper is fine. It's a solid app with a clean Mac-native UI. I have no complaints about their transcription quality.
+If you want a Mac-native UI and you don't need project-aware reformatting, SuperWhisper is fine. I have no complaints about their transcription quality, and their custom modes cover a lot of ground.
 
-If you're on Windows, or you want your dictation reformatted into actual prompts with project context, that's what Invoke does.
+That recommendation used to be automatic on a Mac, because Invoke wasn't there to argue with. Now it's a real comparison on both platforms, and it comes down to two things: whether a reformatter that reads your codebase changes how you work, and whether you'd rather pay $49 once than $8.49 a month. On Windows there's a third thing, which is that Invoke is a native app and SuperWhisper's port is not the whole product.
 
 And if you're comparing the broader field rather than these two specifically, I keep a full roundup of [every way to run Whisper on Windows](/learn/whisper-desktop-app-windows/), including the free file-transcription tools. I also keep [a maintained map of the landscape](/learn/voice-coding-tools/), because a lot of the tools named in older comparison articles have been abandoned since they were written.
 

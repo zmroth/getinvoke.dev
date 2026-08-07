@@ -47,7 +47,7 @@ Most "Whisper for Windows" tools do the first job. Very few do the second.
 | **WhisperDesktop (const-me)** | Files | GUI | Any (DirectCompute) | Free (OSS) | Stalled |
 | **Subtitle Edit** | Subtitles | GUI | Via backend | Free (OSS) | Active |
 | **faster-whisper** | Files (library) | Python | NVIDIA CUDA | Free (OSS) | Active |
-| **Invoke** | Live dictation | Desktop app | NVIDIA CUDA + CPU | $49 once | Active |
+| **Invoke** | Live dictation | Desktop app | CUDA + CPU (Win), MLX (Mac) | $49 once | Active |
 
 ## The file-transcription tools
 
@@ -69,7 +69,7 @@ This is the thin part of the Windows landscape. Hold-to-talk, instant transcript
 
 | App | Local? | Platform | Price | Built for devs? |
 |---|---|---|---|---|
-| **Invoke** | Yes (GPU) | Windows | $49 once | Yes |
+| **Invoke** | Yes (GPU) | Win / Mac (Apple Silicon) | $49 once | Yes |
 | SuperWhisper | Yes | Mac-first, limited Windows | Subscription / lifetime | Partly |
 | MacWhisper | Yes | Mac only | Free / one-time | No |
 | Talon Voice | Yes | All | Free (Patreon) | Power users |
@@ -81,7 +81,7 @@ Most of the polished local-Whisper dictation apps are Mac-first. On Windows, you
 
 ## What I built and why
 
-Invoke is faster-whisper wrapped in a Windows app that's actually designed for the push-to-talk loop. You bind a hotkey, Mouse5 or `Ctrl+Shift+D` or whatever, then hold it, speak, release. It records while held, transcribes locally on your GPU, and pastes at your cursor. That's the whole loop, and it's sub-second on an NVIDIA card.
+Invoke is faster-whisper wrapped in a desktop app that's actually designed for the push-to-talk loop. You bind a hotkey, Mouse5 or `Ctrl+Shift+D` or whatever, then hold it, speak, release. It records while held, transcribes locally on your GPU, and pastes at your cursor. That's the whole loop, and it's sub-second on an NVIDIA card.
 
 On top of transcription it can reformat what you said into a clean prompt using your project context. That part is built for developers dictating into AI tools, and it's the reason I made it instead of just using `faster-whisper` from a script.
 
@@ -89,7 +89,7 @@ On top of transcription it can reformat what you said into a clean prompt using 
 
 This is the thing people miss. Whisper's accuracy is the same on CPU and GPU, but the *speed* isn't close. On CPU, a few seconds of speech takes a few seconds to transcribe, and that lag breaks the flow. For file transcription, who cares, let it run. For dictation, it's the difference between a tool you use and a tool you uninstall.
 
-Invoke ships the CUDA runtime bundled, so if you have an NVIDIA card it just uses it, with no separate CUDA install. No GPU? It falls back to CPU and still works, just slower. More on the local-GPU setup in [local voice to text for coding](/learn/local-voice-to-text-coding/).
+Invoke ships the CUDA runtime bundled, so if you have an NVIDIA card it just uses it, with no separate CUDA install. No GPU? It falls back to CPU and still works, just slower. (The Mac build, Apple Silicon only, runs on the M-series GPU through MLX instead, and the .dmg is signed and notarized.) More on the local-GPU setup in [local voice to text for coding](/learn/local-voice-to-text-coding/).
 
 {% include quick-answers.html %}
 

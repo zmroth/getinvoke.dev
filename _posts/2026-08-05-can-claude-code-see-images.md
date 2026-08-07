@@ -65,4 +65,4 @@ The full terminal-by-terminal support table is in [how to attach images in Claud
 
 ## The fast version
 
-The file path method always works, so the real problem is speed: save the snip, find it, type the path, twenty times a day. [Invoke](/download/) collapses that to one hotkey. Snip with Win+Shift+S, press the image key, and the saved PNG's path lands in your terminal ready to send. Add voice on top: hold a key, describe the bug, release, and the whole prompt is in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+The file path method always works, so the real problem is speed: save the snip, find it, type the path, twenty times a day. [Invoke](/download/) collapses that to one hotkey. Snip with Win+Shift+S, press the image key, and the saved PNG's path lands in your terminal ready to send. Add voice on top: hold a key, describe the bug, release, and the whole prompt is in Claude Code. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

@@ -8,7 +8,7 @@ excerpt: "Wispr Flow is $144/year. Voicy is $102/year. Here's what you can use i
 og_image: og-image.png
 ---
 
-> **TL;DR:** Dictation is an input method, and you shouldn't rent an input method. One-time options that actually work: [Invoke](/download/) ($49, Windows, local GPU Whisper, built for devs), SuperWhisper lifetime (~$250, Mac), MacWhisper (~$60, Mac, transcription-focused), and Talon (free, all platforms, steep learning curve). A $12/month subscription costs more than Invoke by month five and $720 over five years.
+> **TL;DR:** Dictation is an input method, and you shouldn't rent an input method. One-time options that actually work: [Invoke](/download/) ($49, Windows and macOS, local GPU Whisper, built for devs), SuperWhisper lifetime (~$250, Mac), MacWhisper (~$60, Mac, transcription-focused), and Talon (free, all platforms, steep learning curve). A $12/month subscription costs more than Invoke by month five and $720 over five years.
 
 ## I'm not paying monthly to use my own voice
 
@@ -37,7 +37,7 @@ I think about tools in terms of "how long until I've overpaid?" For dictation su
 
 ### Invoke ($49)
 
-This is what I built. Local Whisper transcription on your GPU (NVIDIA CUDA). Push-to-talk. Auto-paste at your cursor. AI reformatter that reads your project context and turns messy speech into clean prompts. Privacy mode for fully local operation. Windows now. macOS in development.
+This is what I built. Local Whisper transcription on your GPU (NVIDIA CUDA on Windows, MLX on the M-series GPU on Mac). Push-to-talk. Auto-paste at your cursor. AI reformatter that reads your project context and turns messy speech into clean prompts. Privacy mode for fully local operation. Windows and macOS (Apple Silicon, M1 or newer), same $49 and same trial on both.
 
 $49 gets you a year of updates. $79 for lifetime updates.
 
@@ -47,7 +47,7 @@ I'm obviously biased. I made this.
 
 Mac-only (they have a limited Windows version now). Runs Whisper locally on Apple Silicon. Good transcription quality. Has custom modes with external LLM support for text processing. $250 is steep but it's a one-time payment.
 
-If you're on a Mac and don't need project-aware reformatting, it works. I'd use it if I were a Mac developer who didn't need the reformatter. On Windows, [the SuperWhisper port is limited](/learn/superwhisper-alternative-windows/), which is a big part of why Invoke exists.
+If you're on a Mac and don't need project-aware reformatting, it works, though Invoke now runs on Apple Silicon too and costs a fifth as much. On Windows, [the SuperWhisper port is limited](/learn/superwhisper-alternative-windows/), which is a big part of why Invoke exists.
 
 ### Talon Voice (free)
 

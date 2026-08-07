@@ -145,7 +145,7 @@ Here's the honest limitation of everything above. What you have now is file tran
 
 That is not dictation. Dictation means holding a key, talking, and having the text land where your cursor already is. To get from one to the other you need audio capture, a global hotkey listener, a way to keep the model resident in VRAM so you're not paying the load cost every time, and clipboard or keystroke injection to place the result.
 
-That's a few hundred lines of glue, and it's exactly the wall I hit. I wrote that glue, kept adding to it, and it turned into [Invoke](/download/). It runs faster-whisper on your GPU with the CUDA libraries already bundled, so the error above never happens. You hold a hotkey, speak, release, and the text appears at your cursor in under a second.
+That's a few hundred lines of glue, and it's exactly the wall I hit. I wrote that glue, kept adding to it, and it turned into [Invoke](/download/). It runs faster-whisper on your GPU with the CUDA libraries already bundled, so the error above never happens. (There's a Mac build too, Apple Silicon only, which runs the MLX Whisper stack on the M-series GPU.) You hold a hotkey, speak, release, and the text appears at your cursor in under a second.
 
 If you'd rather not build it, I compared [the Whisper desktop apps for Windows](/learn/whisper-desktop-app-windows/) separately. If you want the reasoning behind running any of this locally instead of in the cloud, that's in [local voice to text for coding](/learn/local-voice-to-text-coding/).
 

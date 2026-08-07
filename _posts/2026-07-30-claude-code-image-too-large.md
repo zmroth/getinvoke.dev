@@ -80,4 +80,4 @@ This is part of why I default to [file paths for every screenshot](/learn/screen
 
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a dictation app for developers that also smooths out the screenshot workflow. Snip a tight region, one hotkey, path in place, no size errors. Then add voice: hold a key, say what you need, release, and the prompt lands in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+[Invoke](/download/) is a dictation app for developers that also smooths out the screenshot workflow. Snip a tight region, one hotkey, path in place, no size errors. Then add voice: hold a key, say what you need, release, and the prompt lands in Claude Code. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

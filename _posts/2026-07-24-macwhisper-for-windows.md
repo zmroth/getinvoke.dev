@@ -20,7 +20,9 @@ So the search "macwhisper for windows" has no literal answer. The useful questio
 
 MacWhisper's dictation mode is push-to-talk: hold a key, speak, and the text lands where your cursor is, transcribed locally so nothing leaves the machine.
 
-That's the half I rebuilt for Windows, because I wanted it and it didn't exist. [Invoke](/download/) is push-to-talk dictation with local Whisper running on your NVIDIA GPU. Hold a hotkey, talk, release, and the text pastes at your cursor in under a second. It goes further than MacWhisper on the developer side: an AI reformatter can read your project files and turn rambling speech into a structured prompt for Claude Code, Cursor, or whatever tool you're driving.
+That's the half I rebuilt, and I started on Windows because that's what I use and nothing there did it properly. [Invoke](/download/) is push-to-talk dictation with local Whisper running on your NVIDIA GPU, with a CPU fallback if you don't have a card. Hold a hotkey, talk, release, and the text pastes at your cursor in under a second. It goes further than MacWhisper on the developer side: an AI reformatter can read your project files and turn rambling speech into a structured prompt for Claude Code, Cursor, or whatever tool you're driving.
+
+It has since come back around to the Mac. There's a signed and notarized build for Apple Silicon, M1 or newer, that transcribes on the M-series GPU through MLX. That doesn't change anything if you're reading this on a Windows machine, but if you kept the MacBook around, it's the same app and the same $49.
 
 $49 once, same one-time-price philosophy, 7-day free trial.
 
@@ -52,7 +54,7 @@ The acceleration point matters more than it looks. MacWhisper is fast because it
 
 ## Already comparing the two directly?
 
-If you're weighing MacWhisper against Invoke because you use both platforms, I wrote a straight feature-by-feature comparison: [MacWhisper vs Invoke](/learn/macwhisper-alternative-invoke/). Short version: MacWhisper wins for long recordings and subtitle work, Invoke wins for dictating into dev tools all day.
+If you're weighing MacWhisper against Invoke directly, which is now a real question on a Mac and not just on Windows, I wrote a straight feature-by-feature comparison: [MacWhisper vs Invoke](/learn/macwhisper-alternative-invoke/). Short version: MacWhisper wins for long recordings and subtitle work, Invoke wins for dictating into dev tools all day.
 
 ## Try the dictation half free
 

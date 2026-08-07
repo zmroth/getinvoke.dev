@@ -64,4 +64,4 @@ Large captures get downscaled before the model reads them, and a full 4K desktop
 
 ## The two-keystroke version
 
-Whichever method you use, the slow part is the same: save the snip, find it, type the path. [Invoke](/download/) turns that into one hotkey — snip with Win+Shift+S, press the image key, and the saved PNG's path lands in your terminal ready for `codex -i` or a mid-session prompt. Hold the dictation key and speak the request itself, and the whole report takes seconds. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+Whichever method you use, the slow part is the same: save the snip, find it, type the path. [Invoke](/download/) turns that into one hotkey — snip with Win+Shift+S, press the image key, and the saved PNG's path lands in your terminal ready for `codex -i` or a mid-session prompt. Hold the dictation key and speak the request itself, and the whole report takes seconds. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.

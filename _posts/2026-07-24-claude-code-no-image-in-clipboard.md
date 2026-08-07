@@ -101,4 +101,4 @@ For the full picture of every way to get an image in, including drag-and-drop an
 
 ## The two-keystroke workflow
 
-[Invoke](/download/) is a [local Whisper dictation app for Windows](/learn/whisper-desktop-app-windows/) that also fixes this. Snip, one hotkey, path in terminal. Add voice on top: hold a key, say what's wrong with what you snipped, release, and the whole prompt lands in Claude Code. Local Whisper on your GPU, Windows, $49 once. [Free 7-day trial](/download/), no credit card.
+[Invoke](/download/) is a [local Whisper dictation app](/learn/whisper-desktop-app-windows/) that also fixes this, on Windows and on Apple Silicon Macs. Snip, one hotkey, path in terminal. Add voice on top: hold a key, say what's wrong with what you snipped, release, and the whole prompt lands in Claude Code. Local Whisper on your GPU, Windows and Mac, $49 once. [Free 7-day trial](/download/), no credit card.
