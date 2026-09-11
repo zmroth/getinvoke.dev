@@ -19,7 +19,7 @@ faq:
     a: "No. Paste, drag, or path."
 ---
 
-> **TL;DR:** Yes. Claude Code accepts JPEG, PNG, GIF, and WebP up to 5 MB, and it genuinely reads them: screenshots of broken UI, error dialogs, design mockups, whiteboard photos, architecture diagrams. What it can't do is take a screenshot itself or watch your screen live. You provide the image, by paste, drag-and-drop, or a file path.
+> **TL;DR:** Yes. Claude Code accepts JPEG, PNG, GIF, and WebP up to 5 MB, and it genuinely reads them: screenshots of broken UI, error dialogs, design mockups, whiteboard photos, architecture diagrams. What it can't do is take a screenshot itself or watch your screen live. You provide the image, by paste, drag-and-drop, or a file path. The fastest way to hand it one is [Invoke](/download/): snip, one hotkey, the path is in your prompt.
 
 ## The short answer
 

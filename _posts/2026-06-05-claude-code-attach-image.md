@@ -17,7 +17,7 @@ faq:
     a: "Only in iTerm2. Everywhere else it's Ctrl+V."
 ---
 
-> **TL;DR:** Claude Code accepts images four ways: Ctrl+V paste, drag-and-drop, a file path typed into the prompt, or a screenshot hotkey that pastes the path for you. Paste is the flaky one. It works in VS Code and iTerm2, fails silently in Windows Terminal and WSL (use Alt+V there), and never survives SSH. The file path method works everywhere, every time.
+> **TL;DR:** Claude Code accepts images four ways: Ctrl+V paste, drag-and-drop, a file path typed into the prompt, or a screenshot hotkey that pastes the path for you. Paste is the flaky one. It works in VS Code and iTerm2, fails silently in Windows Terminal and WSL (use Alt+V there), and never survives SSH. The file path method works everywhere, every time. The hotkey that does it for you is [Invoke](/download/), free for 7 days.
 
 ## The four methods
 

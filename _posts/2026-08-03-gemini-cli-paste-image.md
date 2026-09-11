@@ -17,7 +17,7 @@ faq:
     a: "Same family. Terminals and clipboard boundaries fail the same way for every CLI agent; [here's the general map](/learn/claude-code-attach-image/)."
 ---
 
-> **TL;DR:** Recent Gemini CLI builds paste clipboard images with **Ctrl+V** (Windows builds also added **Alt+V**): the image is saved into `.gemini-clipboard/`, shown as `[image #N]`, and turned into a file reference on submit. When paste fails, and it does on WSL, over SSH, and on some macOS setups, the `@` file syntax always works: `@screenshots/bug.png` attaches the file directly.
+> **TL;DR:** Recent Gemini CLI builds paste clipboard images with **Ctrl+V** (Windows builds also added **Alt+V**): the image is saved into `.gemini-clipboard/`, shown as `[image #N]`, and turned into a file reference on submit. When paste fails, and it does on WSL, over SSH, and on some macOS setups, the `@` file syntax always works: `@screenshots/bug.png` attaches the file directly. [Invoke](/download/) does the save-and-paste-the-path step in one hotkey.
 
 ## How paste actually works in Gemini CLI
 

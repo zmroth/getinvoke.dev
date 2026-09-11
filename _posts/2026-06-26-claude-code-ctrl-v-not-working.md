@@ -21,7 +21,7 @@ faq:
     a: "Try right-click or Shift+Insert, since some terminals only paste that way. Also check that the pane has focus, and break very large pastes into smaller pieces."
 ---
 
-> **TL;DR:** Ctrl+V usually fails in Claude Code because your terminal grabs the keystroke before Claude Code sees it, or because your screenshot is on a clipboard Claude Code can't reach. On WSL, update Claude Code and try **Alt+V**. On Mac, it's **Ctrl+V**, never Cmd+V. When nothing works, save the image and give Claude Code the file path. That path always works.
+> **TL;DR:** Ctrl+V usually fails in Claude Code because your terminal grabs the keystroke before Claude Code sees it, or because your screenshot is on a clipboard Claude Code can't reach. On WSL, update Claude Code and try **Alt+V**. On Mac, it's **Ctrl+V**, never Cmd+V. When nothing works, save the image and give Claude Code the file path. That path always works. [Invoke](/download/) turns it into one hotkey: snip, press the key, the path lands in your terminal. Free for 7 days.
 
 ## First, what kind of paste is failing?
 

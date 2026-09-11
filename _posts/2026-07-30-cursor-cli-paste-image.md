@@ -19,7 +19,7 @@ faq:
     a: "The file has to exist on the machine where the agent runs, so `scp` it over and reference the remote path. [Full set of remote workflows here](/learn/claude-code-paste-image-ssh/)."
 ---
 
-> **TL;DR:** Cursor CLI (`cursor-agent`) takes image input, but getting one in from the terminal follows terminal rules, not editor rules. The reliable method is a file path in your prompt: `look at ./shots/bug.png and fix the layout`. Ctrl+V paste works or fails depending on your terminal (Windows Terminal eats it, WSL and SSH break it), and drag-and-drop usually just inserts the path for you, which is fine, because the path is what works.
+> **TL;DR:** Cursor CLI (`cursor-agent`) takes image input, but getting one in from the terminal follows terminal rules, not editor rules. The reliable method is a file path in your prompt: `look at ./shots/bug.png and fix the layout`. Ctrl+V paste works or fails depending on your terminal (Windows Terminal eats it, WSL and SSH break it), and drag-and-drop usually just inserts the path for you, which is fine, because the path is what works. [Invoke](/download/) does the save-and-paste-the-path step in one hotkey, free for 7 days.
 
 ## The editor and the CLI are different worlds
 

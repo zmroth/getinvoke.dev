@@ -19,7 +19,7 @@ faq:
     a: "Stay under about 5 MB and crop to the region you're asking about. Large captures get downscaled before the model reads them."
 ---
 
-> **TL;DR:** Three ways in: launch with `codex -i screenshot.png "fix this"`, paste in the TUI with **Ctrl+V** (Ctrl, not Cmd, even on a Mac), or put a file path in the prompt. The flag and the path always work; paste depends on your terminal and breaks in WSL and over SSH. Keep images small and cropped, big captures get downscaled.
+> **TL;DR:** Three ways in: launch with `codex -i screenshot.png "fix this"`, paste in the TUI with **Ctrl+V** (Ctrl, not Cmd, even on a Mac), or put a file path in the prompt. The flag and the path always work; paste depends on your terminal and breaks in WSL and over SSH. Keep images small and cropped, big captures get downscaled. [Invoke](/download/) makes the path method one hotkey: snip, press the key, the path lands in your Codex prompt.
 
 ## Method 1: the `-i` / `--image` flag
 

@@ -21,7 +21,7 @@ faq:
     a: "Pasting gives you no chance to shrink the image, so you only find out it's too large after it fails. Point Claude Code at a file on disk and you can crop, compress, and inspect it first."
 ---
 
-> **TL;DR:** Claude Code caps images at 5 MB, and a full-screen 4K PNG can be double that. The fastest fix is to snip only the region you care about instead of the whole screen. If you need the whole thing, save it as JPG instead of PNG, or resize it below 2000 pixels wide. Smaller, focused images also get you better answers.
+> **TL;DR:** Claude Code caps images at 5 MB, and a full-screen 4K PNG can be double that. The fastest fix is to snip only the region you care about instead of the whole screen. If you need the whole thing, save it as JPG instead of PNG, or resize it below 2000 pixels wide. Smaller, focused images also get you better answers. [Invoke](/download/) saves your snip to disk and pastes its path with one hotkey, so the cropped region is all Claude Code ever sees.
 
 ## Why you're hitting the limit
 

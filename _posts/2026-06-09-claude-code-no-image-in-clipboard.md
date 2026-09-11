@@ -21,7 +21,7 @@ faq:
     a: "Yes, 5 MB per image. A full 4K desktop PNG can blow past it, so crop to the relevant part, which gets you a better answer anyway."
 ---
 
-> **TL;DR:** The screenshot is on your *Windows* or *macOS* clipboard, but Claude Code is reading a different clipboard, or your terminal ate the paste before Claude Code saw it. On WSL, update Claude Code and press **Alt+V** instead of Ctrl+V. On Mac, press **Ctrl+V**, not Cmd+V. If nothing works, skip the clipboard entirely: save the image as a file and give Claude Code the path. That fix has never failed me once.
+> **TL;DR:** The screenshot is on your *Windows* or *macOS* clipboard, but Claude Code is reading a different clipboard, or your terminal ate the paste before Claude Code saw it. On WSL, update Claude Code and press **Alt+V** instead of Ctrl+V. On Mac, press **Ctrl+V**, not Cmd+V. If nothing works, skip the clipboard entirely: save the image as a file and give Claude Code the path. That fix has never failed me once. [Invoke](/download/) does it with one hotkey, free for 7 days.
 
 ## Why this error is so maddening
 

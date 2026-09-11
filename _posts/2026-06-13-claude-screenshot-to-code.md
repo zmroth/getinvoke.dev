@@ -8,7 +8,7 @@ excerpt: "Claude Code can look at a screenshot of a UI and build it, or look at 
 og_image: og-image.png
 ---
 
-Claude Code can look at an image and write code from it. A mockup becomes a component. A screenshot of a competitor's pricing page becomes your pricing page. A photo of a whiteboard becomes a schema. I build most UI this way now, and the workflow is worth getting right: the difference between a lazy screenshot prompt and a good one is about three rounds of rework.
+Claude Code can look at an image and write code from it. A mockup becomes a component. A screenshot of a competitor's pricing page becomes your pricing page. A photo of a whiteboard becomes a schema. I build most UI this way now, and the workflow is worth getting right: the difference between a lazy screenshot prompt and a good one is about three rounds of rework. (Getting the screenshot into the terminal is its own problem; [Invoke](/download/) makes it one hotkey.)
 
 ## Why screenshots beat describing UI in words
 

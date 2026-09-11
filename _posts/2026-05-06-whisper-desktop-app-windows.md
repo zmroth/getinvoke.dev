@@ -1,5 +1,5 @@
 ---
-title: "The Best Whisper Desktop App for Windows (2026)"
+title: "Best Whisper Desktop App and GUI for Windows (2026)"
 date: 2026-05-06
 author: Zach Roth
 topic: whisper
@@ -17,6 +17,10 @@ faq:
     a: "Whisper-Standalone-Win, Purfview's faster-whisper builds packaged as standalone executables with CUDA. CLI only, and no Python environment needed."
   - q: "Can Whisper do live dictation on Windows?"
     a: "Not on its own. Transcription is only half the job; the hotkey and auto-paste at your cursor are the other half, which is the thin part of the Windows landscape and why I built [Invoke](/download/)."
+  - q: "Is there a Whisper GUI for Windows?"
+    a: "Several. Buzz and Easy Whisper UI are the two actively maintained free GUIs, const-me's WhisperDesktop is the older native one, and Subtitle Edit wraps Whisper for subtitle work. For dictation rather than files, [Invoke](/download/) is the GUI."
+  - q: "Where do I download WhisperDesktop?"
+    a: "From the Releases page of the Const-me/Whisper repo on GitHub, as WhisperDesktop.zip. You also need a GGML model file (ggml-medium.bin or similar) from the whisper.cpp model repo on Hugging Face. Full walkthrough in [WhisperDesktop (const-me): still worth it in 2026?](/learn/whisperdesktop-const-me/)."
   - q: "Do I need a GPU to run Whisper?"
     a: "No. Accuracy is the same on CPU, but speed isn't close, and for dictation that lag breaks the flow. For file transcription it doesn't matter."
 ---
@@ -44,6 +48,7 @@ Most "Whisper for Windows" tools do the first job. Very few do the second.
 | **Buzz** | Files | GUI | Partial | Free (OSS) | Active |
 | **Whisper-Standalone-Win** | Files | CLI | NVIDIA CUDA | Free (OSS) | Active |
 | **whisper.cpp** | Files | CLI | Yes (Vulkan/CUDA) | Free (OSS) | Active |
+| **Easy Whisper UI** | Files | GUI | Any (Vulkan) | Free (OSS) | Active |
 | **WhisperDesktop (const-me)** | Files | GUI | Any (DirectCompute) | Free (OSS) | Stalled |
 | **Subtitle Edit** | Subtitles | GUI | Via backend | Free (OSS) | Active |
 | **faster-whisper** | Files (library) | Python | NVIDIA CUDA | Free (OSS) | Active |
@@ -57,11 +62,29 @@ Most "Whisper for Windows" tools do the first job. Very few do the second.
 
 **whisper.cpp** is the famous C++ port. Prebuilt Windows binaries exist, it runs on almost anything, and it's the most portable of the bunch. You'll be typing commands and managing model files yourself. I compared it against faster-whisper in detail [here](/learn/whisper-cpp-vs-faster-whisper/).
 
-**WhisperDesktop (const-me)** deserves its reputation: a native Windows GUI using DirectCompute, which means GPU acceleration on AMD and Intel cards, not just NVIDIA. The catch is that development went quiet years ago, so it's stuck with older GGML models. Still fine for casual file transcription on a non-NVIDIA machine; not where I'd start today.
+**Easy Whisper UI** is the newer free GUI: a thin Windows front end over whisper.cpp with Vulkan acceleration, so it uses AMD and Intel GPUs as well as NVIDIA. It downloads models for you, takes drag-and-drop files, and writes text or subtitles. If Buzz feels heavy, try this one.
+
+**WhisperDesktop (const-me)** deserves its reputation: a native Windows GUI using DirectCompute, which means GPU acceleration on AMD and Intel cards, not just NVIDIA. The catch is that development went quiet years ago, so it's stuck with older GGML models. Still fine for casual file transcription on a non-NVIDIA machine; not where I'd start today. I wrote up [what still works and what doesn't](/learn/whisperdesktop-const-me/) separately, since a lot of people arrive here looking for the WhisperDesktop.zip download.
 
 **Subtitle Edit** isn't a Whisper app so much as a subtitle editor that can call Whisper for you. If subtitles are the end product, it wraps generation, timing, and editing in one place.
 
 **faster-whisper** is the Python library underneath several of the above (and underneath Invoke). If you're comfortable with pip and want to script your own pipeline, [here's how to run Whisper locally on Windows](/learn/run-whisper-locally-windows/).
+
+## Where to download each one
+
+None of these are on the Microsoft Store. They all live on GitHub, and most need a model file on top of the app itself.
+
+| Tool | Download | Model files |
+|---|---|---|
+| Buzz | [github.com/chidiwilliams/buzz](https://github.com/chidiwilliams/buzz/releases) | Downloads them in-app |
+| Whisper-Standalone-Win | [github.com/Purfview/whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win/releases) | Downloads on first run |
+| whisper.cpp | [github.com/ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) | GGML files, fetched by script |
+| Easy Whisper UI | [github.com/mehtabmahir/easy-whisper-ui](https://github.com/mehtabmahir/easy-whisper-ui/releases) | Downloads in-app |
+| WhisperDesktop (const-me) | [github.com/Const-me/Whisper](https://github.com/Const-me/Whisper/releases), WhisperDesktop.zip | GGML files from Hugging Face, manual |
+| Subtitle Edit | [github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit/releases) | Prompts to download a backend |
+| Invoke | [getinvoke.dev/download](/download/) | Bundled, CUDA runtime included |
+
+If a download page asks you to pick a model: `medium` is the sweet spot for English on a mid-range GPU, `large-v3` if you have the VRAM and care about accuracy over speed, `small` or `base` on CPU.
 
 ## The live-dictation apps
 
