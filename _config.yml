@@ -6,6 +6,7 @@ baseurl: ""
 # Don't process these as Jekyll
 exclude:
   - CNAME
+  - README.md
   - INVOKE-PRODUCT-PLAN.md
   - .superpowers
 
